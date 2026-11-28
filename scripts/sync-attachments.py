@@ -15,7 +15,7 @@ URL. Some local law systems refuse connections from outside Taiwan. Files can be
 --import <dir>: a directory of bundles {url: base64} (as a browser on a Taiwan connection saves them) or plain files
 named by sha1(url). A file already extracted is kept when its URL cannot be fetched again.
 """
-import argparse, base64, hashlib, html, json, os, re, shutil, subprocess, sys, tempfile, time, urllib.parse, urllib.request
+import argparse, base64, hashlib, html, json, unicodedata, os, re, shutil, subprocess, sys, tempfile, time, urllib.parse, urllib.request
 from datetime import datetime, timezone
 from pathlib import Path
 
@@ -314,6 +314,28 @@ def main():
     print(json.dumps({**stats, 'unreachableHosts': sorted(unreachable_hosts), 'listingFailures': listing_failures}, ensure_ascii=False))
 
 
+LABEL = re.compile(r'(?:第[一二三四五六七八九十百零〇\d]+條(?:之[一二三四五六七八九十\d]+)?)?(附表|附件|附圖|附錄)[\s]*([一二三四五六七八九十百零〇\d]+(?:之[一二三四五六七八九十\d]+)?)')
+
+
+def labels_of(att):
+    """The names an article may use for this attachment: 附表一 in its file title and in the heading of its first page.
+    A county may upload the table an article calls 附表一 under the file name 附件一 (都市計畫法桃園市施行細則)."""
+    found = []
+    def add(m):
+        label = m.group(1) + m.group(2)
+        if label not in found:
+            found.append(label)
+    for m in LABEL.finditer(unicodedata.normalize('NFKC', att.get('title') or '').replace(' ', '')):
+        add(m)
+    # the page heading only: a label opening one of the first two lines (a reference such as 「依附表二」 elsewhere does not count)
+    lines = [l for l in ((att.get('pages') or [{}])[0].get('text') or '').split('\n') if l.strip()][:2]
+    for line in lines:
+        m = LABEL.match(unicodedata.normalize('NFKC', line).replace(' ', '').replace('\u3000', ''))
+        if m:
+            add(m)
+    return found
+
+
 def write_index():
     laws = {}
     for p in sorted(OUT.glob('*.json')):
@@ -321,6 +343,17 @@ def write_index():
             continue
         d = json.loads(p.read_text(encoding='utf-8'))
         att = d['attachments']
+        changed = False
+        for x in att:
+            lab = labels_of(x)
+            if lab != x.get('labels', []):
+                if lab:
+                    x['labels'] = lab
+                else:
+                    x.pop('labels', None)
+                changed = True
+        if changed:
+            p.write_text(json.dumps(d, ensure_ascii=False, separators=(',', ':')) + '\n', encoding='utf-8')
         laws[d['law']] = {'name': d['name'], 'region': d['region'], 'file': p.name,
                           'attachments': len(att),
                           'withText': sum(1 for x in att if x.get('pages')),
@@ -331,6 +364,12 @@ def write_index():
               for i, x in enumerate(att) if x.get('transcription')]
         if tr:
             laws[d['law']]['transcriptions'] = tr
+        by_label = {}
+        for i, x in enumerate(att):
+            for lab in x.get('labels', []):
+                by_label.setdefault(lab, []).append(i)
+        if by_label:
+            laws[d['law']]['labels'] = by_label
     (OUT / 'index.json').write_text(json.dumps({'schemaVersion': 1, 'laws': laws}, ensure_ascii=False,
                                                separators=(',', ':')) + '\n', encoding='utf-8')
     write_search()

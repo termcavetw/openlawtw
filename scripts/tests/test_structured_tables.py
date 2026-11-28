@@ -16,7 +16,7 @@ class Tables(unittest.TestCase):
     def test_every_table_names_its_source(self):
         laws = json.loads((ROOT / 'public/data/laws.json').read_text(encoding='utf-8'))
         files = sorted(T.glob('*.json'))
-        self.assertGreaterEqual(len(files), 7)
+        self.assertGreaterEqual(len(files), 9)
         for p in files:
             t = json.loads(p.read_text(encoding='utf-8'))
             with self.subTest(table=p.stem):
@@ -74,6 +74,15 @@ class Tables(unittest.TestCase):
                 seen.setdefault((r['landuse'], r['item']), []).append(int(m.group(1)))
         for k, nos in seen.items():
             self.assertEqual(nos, list(range(1, len(nos) + 1)), k)
+
+    def test_taoyuan_coverage(self):
+        t = load('taoyuan-urban-zoning-coverage')
+        z = {r['zone']: r for r in t['rows']}
+        self.assertEqual((z['住宅區']['coverage'], z['商業區']['coverage'], z['工業區']['floorArea']), (60, 80, 210))
+        self.assertEqual(z['保存區、古蹟保存區']['coverageBase'], 60)
+        p = {r['zone']: r for r in load('taoyuan-public-facility-coverage')['rows']}
+        self.assertEqual(p['學校用地']['floorAreaByUse'], {'國中以下': 150, '高中（職）': 200, '大專以上': 250})
+        self.assertEqual(p['停車場用地']['floorAreaByUse']['立體使用'], 960)
 
 
 if __name__ == '__main__':

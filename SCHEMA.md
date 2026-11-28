@@ -91,6 +91,7 @@ data/structured-tables/<id>.json 是人工對照官方原文整理的大表，�
 - change-of-use-principles：建築物使用類組及變更使用辦法附表三變更使用原則表。rows {from 原類組, to 變更類組, value ☆○◎※△}，legend 是摘要，說明全文在 notes。
 - change-of-use-review-items：同辦法附表四。rows {group 變更後類組, no 項次, item 規定項目, standard 檢討標準原文}；每類組 20 項，H-1、H-2 為 22 項。
 - change-of-use-subordinate：同辦法附表五主從用途關係表。rows {subordinate 從屬用途, main 主用途, value ○△╳}。
+- taoyuan-urban-zoning-coverage／taoyuan-public-facility-coverage：都市計畫法桃園市施行細則附表一（第 35 條，土地使用分區）與第四十四條附表二（公共設施用地）的建蔽率、容積率。每分區一列：zone、coverageText／floorAreaText（原文）、coverage／floorArea（上限 %，原文有但書或另訂時為 null）、coverageBase／floorAreaBase（「百分之 N，但…」的 N）、coverageByUse／floorAreaByUse（依用途分列，如停車場平面／立體、學校國中以下／高中（職）／大專以上）。都市計畫書或土管要點另有較嚴格規定者從其規定。
 - nonurban-permitted-uses：非都市土地使用管制規則附表一。一個細目一列：landuseNo、landuse、item（容許使用項目）、free（免經申請許可使用細目）、permit（需經許可使用細目）、condition（附帶條件原文）、sameAs（原表寫「同○○用地」時照錄）、pages（原檔頁碼）。
 每張表的 source 記取材的條文或附件（kind、article 或 title／url）與當時原文的 sha256；表格在附件時另記 source.table。建置時比對現行條文或附件的 sha256，不符就在發布的檔與 manifest 標 stale: true、sourceCheck 列出比對結果：表示原文已變、整理可能過時，請改讀官方原文並更新整理。
 
@@ -108,12 +109,14 @@ scripts/sync-attachments.py 下載每部法規列出的官方附件（附表、�
 index.json 每部法規的 transcriptions 列出有整理的附件（attachment 序號、title、kind、rows 數）。搜尋合併檔也收整理文字：method＝transcription 的列，page 為 null，依行切成不超過 4000 字的 part／parts。
 臺南市、宜蘭縣、南投縣、嘉義市、臺東縣、彰化縣的免辦變更使用規模寫在條文本身，沒有附表；花蓮縣辦法提到附表，但官方附件只有書表格式，本庫未收到該附表。整理只是方便查詢，以官方原檔為準。
 
+附件標籤（labels）：條文以「附表一」「附件二」稱呼附件，但檔名不一定相同（都市計畫法桃園市施行細則第 35 條的附表一，官方檔名是「附件一.pdf」）。附件的 labels 收檔名裡的標籤，以及第一頁開頭一、二行的標題（如「附表一 土地使用分區建蔽率及容積率規定表」、「第四十四條附表二」）；內文中的「依附表一」不算。index.json 每部法規的 labels 是 {標籤: [附件序號]}，條文提到附表幾時用它找檔案。
+
 搜尋用合併檔：public/data/attachments/search/all.json（全部）與 search/<地區>.json，manifest.attachments.search 列出網址。每頁一列 {law, name, attachment（該法規附件檔的第幾個附件）, title, page, method, engine, text, truncated}；text 把連續空白併成一個，超過 4000 字截斷並標 truncated，完整內容回該法規的附件檔讀。
 
 部分縣市法規網拒絕國外連線（GitHub 上的每週同步連不到）：可用臺灣網路的瀏覽器把頁面與附件存成 {url: base64} 包，再用 scripts/import-local-pages.py（法規頁，交給 sync-laws.py --add-only --only-laws 解析）與 sync-attachments.py --import（附件）匯入。抓不到時保留上次擷取的內容。
 
 ## 最近變更與各地同步狀態
-manifest.recentChanges：最近 90 天內本庫觀測到有變動的法規，依版本封存（data/history.json、data/versions）比對每部法規最新兩次封存，[{id, name, region, modified（現行修正日期）, recordedAt（本庫觀測時間，不是官方日期）, kinds, changedArticles}]。kinds：條文修正（條文與修正日期都變）、條文差異（修正日期未變，多為官方勘誤或本庫重新解析）、註記移除／註記新增（如「函告…無效」註記）、附件更新、修正日期、名稱；只有空白差異的不列。manifest.regionSync：各地區法規數、最近與最久一次向官方核對的時間（newestRetrieved、oldestRetrieved）、最近一次每週同步連不到或需人工確認的筆數（failedLastWeeklyRun），以及該次同步時間 lastWeeklyRun。兩者都只在 public manifest。
+manifest.recentChanges：最近 90 天內本庫觀測到有變動的法規，依版本封存（data/history.json、data/versions）比對每部法規最新兩次封存，[{id, name, region, modified（現行修正日期）, recordedAt（本庫觀測時間，不是官方日期）, kinds, changedArticles}]。kinds：條文修正（條文與修正日期都變）、條文差異（修正日期未變，多為官方勘誤或本庫重新解析）、註記移除／註記新增（如「函告…無效」註記）、附件更新、修正日期、名稱；只有空白差異的不列。manifest.regionSync：各地區法規數、最近與最久一次向官方核對的時間（newestRetrieved、oldestRetrieved）、最近一次每週同步連不到或需人工確認的筆數（failedLastWeeklyRun），以及該次同步時間 lastWeeklyRun；有失敗的地區另有 refreshedSinceRun（之後已從臺灣補抓核對，retrieved 晚於該次同步）、notRefreshed（仍未核對、且仍在本庫的筆數）與 failureReason（一則原因）。每週同步在 GitHub（國外）執行，拒絕國外連線的縣市網站一定失敗，要看 notRefreshed 判斷資料是否過時。連線失敗的原因會附上逐位址的 TCP 結果（如「IPv4 …: timed out」），手動檢查可跑 .github/workflows/probe.yml 或 scripts/probe-hosts.py。兩者都只在 public manifest。
 
 ## 查找與離線
 索引只儲存文件位置與 CJK 字元、雙字的 delta-varint/base64 posting lists，沒有再次複製整段原文。候選交集後才載入對應法規／函釋，並用精確條號、別名、全部關鍵字及原文再驗證。
