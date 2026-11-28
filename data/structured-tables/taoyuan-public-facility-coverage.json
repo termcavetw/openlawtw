@@ -1,0 +1,148 @@
+{
+ "schemaVersion": 1,
+ "id": "taoyuan-public-facility-coverage",
+ "title": "都市計畫法桃園市施行細則 第四十四條附表二 公共設施用地建蔽率及容積率規定表",
+ "law": "桃園市-GL001628",
+ "lawName": "都市計畫法桃園市施行細則",
+ "source": {
+  "kind": "article",
+  "article": "第 44 條",
+  "sha256": "b4a47cde8f05d5ee2cfa476befbcee226cd905a1bce7bcadacedab911da6df01",
+  "lawModified": "民國 115 年 01 月 06 日",
+  "table": {
+   "kind": "attachment",
+   "title": "附表二.pdf",
+   "url": "https://law.tycg.gov.tw/Download.ashx?FileID=7857&id=GL001628&type=LAW",
+   "sha256": "cf8e78d56b8a411a8e087d2fd42f23fa3578ccd7ff97491ab99f9d0c94779a02",
+   "lawModified": "民國 115 年 01 月 06 日"
+  }
+ },
+ "method": "人工對照原檔整理（2026-11-28）",
+ "note": "以官方原文為準；source.sha256 與現行原文不同時，本表可能已過時。",
+ "columns": {
+  "zone": "分區（原表文字）",
+  "coverageText": "建蔽率（原文）",
+  "coverage": "建蔽率上限（%）；原文有條件或另訂時為 null",
+  "coverageBase": "原文「百分之N，但…」的 N",
+  "coverageByUse": "依用途分列的建蔽率（%）",
+  "floorAreaText": "容積率（原文）",
+  "floorArea": "容積率上限（%）；原文有條件或另訂時為 null",
+  "floorAreaBase": "原文「百分之N。但…」的 N",
+  "floorAreaByUse": "依用途分列的容積率（%）"
+ },
+ "rows": [
+  {
+   "zone": "公園、兒童遊樂場用地",
+   "coverageText": "百分之十五",
+   "coverage": 15,
+   "floorAreaText": "百分之四十五",
+   "floorArea": 45
+  },
+  {
+   "zone": "社教機構、機關及醫療（事）衛生機構用地",
+   "coverageText": "百分之五十",
+   "coverage": 50,
+   "floorAreaText": "百分之二百五十",
+   "floorArea": 250
+  },
+  {
+   "zone": "停車場用地",
+   "coverageText": "平面使用：百分之十立體使用：百分之八十",
+   "coverage": null,
+   "floorAreaText": "平面使用：其附屬設施為百分之二十立體使用：百分之九百六十",
+   "floorArea": null,
+   "coverageByUse": {
+    "平面使用": 10,
+    "立體使用": 80
+   },
+   "floorAreaByUse": {
+    "平面使用": 20,
+    "立體使用": 960
+   }
+  },
+  {
+   "zone": "車站用地",
+   "coverageText": "百分之七十",
+   "coverage": 70,
+   "floorAreaText": "百分之二百",
+   "floorArea": 200
+  },
+  {
+   "zone": "郵政、電信、變電所、自來水事業用地",
+   "coverageText": "百分之六十",
+   "coverage": 60,
+   "floorAreaText": "百分之二百五十",
+   "floorArea": 250
+  },
+  {
+   "zone": "港埠用地",
+   "coverageText": "百分之七十",
+   "coverage": 70,
+   "floorAreaText": "百分之二百十",
+   "floorArea": 210
+  },
+  {
+   "zone": "學校用地",
+   "coverageText": "百分之五十",
+   "coverage": 50,
+   "floorAreaText": "國中以下：百分之一百五十高中（職）：百分之二百大專以上：百分之二百五十",
+   "floorArea": null,
+   "floorAreaByUse": {
+    "國中以下": 150,
+    "高中（職）": 200,
+    "大專以上": 250
+   }
+  },
+  {
+   "zone": "市場用地",
+   "coverageText": "百分之八十",
+   "coverage": 80,
+   "floorAreaText": "零售市場：百分之二百四十批發市場：百分之一百二十",
+   "floorArea": null,
+   "floorAreaByUse": {
+    "零售市場": 240,
+    "批發市場": 120
+   }
+  },
+  {
+   "zone": "加油站、瓦斯加壓站用地",
+   "coverageText": "百分之四十",
+   "coverage": 40,
+   "floorAreaText": "百分之一百二十",
+   "floorArea": 120
+  },
+  {
+   "zone": "火化場、殯儀館用地",
+   "coverageText": "百分之六十",
+   "coverage": 60,
+   "floorAreaText": "百分之一百八十",
+   "floorArea": 180
+  },
+  {
+   "zone": "墳墓用地",
+   "coverageText": "百分之十（作為納骨塔使用）",
+   "coverage": null,
+   "floorAreaText": "百分之四十",
+   "floorArea": 40,
+   "coverageBase": 10
+  },
+  {
+   "zone": "體育場用地",
+   "coverageText": "百分之六十",
+   "coverage": 60,
+   "floorAreaText": "百分之二百五十",
+   "floorArea": 250
+  },
+  {
+   "zone": "其他公共設施用地",
+   "coverageText": "依實際發展及需求，於都市計畫書中訂定",
+   "coverage": null,
+   "floorAreaText": "依實際發展及需求，於都市計畫書中訂定",
+   "floorArea": null,
+   "note": "原表建蔽率與容積率兩欄合併為一格"
+  }
+ ],
+ "notes": [
+  "第四十四條：公共設施用地之建蔽率及容積率，除都市計畫書有規定者外，不得超過附表二之規定。"
+ ]
+}

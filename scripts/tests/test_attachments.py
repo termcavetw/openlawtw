@@ -75,5 +75,17 @@ class Listing(unittest.TestCase):
         self.assertTrue(all(f['index'] == 3 and f['listedOn'] == item['url'] for f in files))
 
 
+class Labels(unittest.TestCase):
+    def test_label_from_title_and_heading(self):
+        att = {'title': '附件一.pdf', 'pages': [{'text': '附表一 土地使用分區建蔽率及容積率規定表\n 土地使用分區 建蔽率'}]}
+        self.assertEqual(at.labels_of(att), ['附件一', '附表一'])
+        att = {'title': '第四十四條附表二.pdf', 'pages': [{'text': '第四十四條附表二 公共設施用地建蔽率及容積率規定表'}]}
+        self.assertEqual(at.labels_of(att), ['附表二'])
+
+    def test_reference_inside_text_is_not_a_label(self):
+        att = {'title': '修正總說明.pdf', 'pages': [{'text': '修正總說明\n本細則依附表一規定辦理'}]}
+        self.assertEqual(at.labels_of(att), [])
+
+
 if __name__ == '__main__':
     unittest.main()

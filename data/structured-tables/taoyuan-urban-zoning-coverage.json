@@ -1,0 +1,169 @@
+{
+ "schemaVersion": 1,
+ "id": "taoyuan-urban-zoning-coverage",
+ "title": "都市計畫法桃園市施行細則 附表一 土地使用分區建蔽率及容積率規定表",
+ "law": "桃園市-GL001628",
+ "lawName": "都市計畫法桃園市施行細則",
+ "source": {
+  "kind": "article",
+  "article": "第 35 條",
+  "sha256": "dacf64ced724ee432e62b9375bc6f3e20724d07b12a6783003386d61f95cf9b9",
+  "lawModified": "民國 115 年 01 月 06 日",
+  "table": {
+   "kind": "attachment",
+   "title": "附件一.pdf",
+   "url": "https://law.tycg.gov.tw/Download.ashx?FileID=7856&id=GL001628&type=LAW",
+   "sha256": "6cf91b687d637befa313debe30c500287979a1dbae919d54425ec8dbc6b0d382",
+   "lawModified": "民國 115 年 01 月 06 日"
+  }
+ },
+ "method": "人工對照原檔整理（2026-11-28）",
+ "note": "以官方原文為準；source.sha256 與現行原文不同時，本表可能已過時。",
+ "columns": {
+  "zone": "分區（原表文字）",
+  "coverageText": "建蔽率（原文）",
+  "coverage": "建蔽率上限（%）；原文有條件或另訂時為 null",
+  "coverageBase": "原文「百分之N，但…」的 N",
+  "coverageByUse": "依用途分列的建蔽率（%）",
+  "floorAreaText": "容積率（原文）",
+  "floorArea": "容積率上限（%）；原文有條件或另訂時為 null",
+  "floorAreaBase": "原文「百分之N。但…」的 N",
+  "floorAreaByUse": "依用途分列的容積率（%）"
+ },
+ "rows": [
+  {
+   "zone": "住宅區",
+   "coverageText": "百分之六十",
+   "coverage": 60,
+   "floorAreaText": "依實際發展及需求，於都市計畫書中訂定",
+   "floorArea": null
+  },
+  {
+   "zone": "商業區",
+   "coverageText": "百分之八十",
+   "coverage": 80,
+   "floorAreaText": "依實際發展及需求，於都市計畫書中訂定",
+   "floorArea": null
+  },
+  {
+   "zone": "工業區",
+   "coverageText": "百分之七十",
+   "coverage": 70,
+   "floorAreaText": "百分之二百十",
+   "floorArea": 210
+  },
+  {
+   "zone": "行政區",
+   "coverageText": "百分之六十",
+   "coverage": 60,
+   "floorAreaText": "百分之二百五十",
+   "floorArea": 250
+  },
+  {
+   "zone": "文教區",
+   "coverageText": "百分之五十",
+   "coverage": 50,
+   "floorAreaText": "百分之二百五十",
+   "floorArea": 250
+  },
+  {
+   "zone": "宗教專用區",
+   "coverageText": "百分之六十",
+   "coverage": 60,
+   "floorAreaText": "百分之一百六十",
+   "floorArea": 160
+  },
+  {
+   "zone": "風景區",
+   "coverageText": "百分之二十",
+   "coverage": 20,
+   "floorAreaText": "百分之六十",
+   "floorArea": 60
+  },
+  {
+   "zone": "保護區",
+   "coverageText": "百分之十",
+   "coverage": 10,
+   "floorAreaText": "依本細則相關規定辦理",
+   "floorArea": null
+  },
+  {
+   "zone": "農業區",
+   "coverageText": "百分之十",
+   "coverage": 10,
+   "floorAreaText": "依本細則相關規定辦理",
+   "floorArea": null
+  },
+  {
+   "zone": "保存區、古蹟保存區",
+   "coverageText": "百分之六十，但區內原有建築物已超過者，不在此限",
+   "coverage": null,
+   "floorAreaText": "百分之一百六十。但區內原有建築物已超過者，不在此限",
+   "floorArea": null,
+   "coverageBase": 60,
+   "floorAreaBase": 160
+  },
+  {
+   "zone": "車站專用區",
+   "coverageText": "百分之七十",
+   "coverage": 70,
+   "floorAreaText": "百分之二百",
+   "floorArea": 200
+  },
+  {
+   "zone": "加油（氣）站專用區",
+   "coverageText": "百分之四十",
+   "coverage": 40,
+   "floorAreaText": "百分之一百二十",
+   "floorArea": 120
+  },
+  {
+   "zone": "郵政、電信、變電所、電力專用區",
+   "coverageText": "百分之五十",
+   "coverage": 50,
+   "floorAreaText": "百分之二百五十",
+   "floorArea": 250
+  },
+  {
+   "zone": "港埠、漁港（專用）區",
+   "coverageText": "百分之七十",
+   "coverage": 70,
+   "floorAreaText": "百分之二百十",
+   "floorArea": 210
+  },
+  {
+   "zone": "醫療（醫院）專用區",
+   "coverageText": "百分之六十",
+   "coverage": 60,
+   "floorAreaText": "百分之三百",
+   "floorArea": 300
+  },
+  {
+   "zone": "旅館區",
+   "coverageText": "百分之六十",
+   "coverage": 60,
+   "floorAreaText": "依實際發展及需求，於都市計畫書中訂定",
+   "floorArea": null
+  },
+  {
+   "zone": "漁業專用區、農會專用區",
+   "coverageText": "百分之六十",
+   "coverage": 60,
+   "floorAreaText": "百分之二百五十",
+   "floorArea": 250
+  },
+  {
+   "zone": "其他使用分區",
+   "coverageText": "依實際發展及需求，於都市計畫書中訂定",
+   "coverage": null,
+   "floorAreaText": "依實際發展及需求，於都市計畫書中訂定",
+   "floorArea": null,
+   "note": "原表建蔽率與容積率兩欄合併為一格"
+  }
+ ],
+ "notes": [
+  "第三十五條：都市計畫地區各土地使用分區之建蔽率不得超過附表一之規定。但本細則另有規定者外，不在此限。前項各使用分區之建蔽率，都市計畫書另有較嚴格之規定者，從其規定。住宅區依都市危險及老舊建築物加速重建條例申請合法建築物重建時，其建蔽率得增加百分之十。但不得超過原合法建築物之建蔽率。",
+  "容積率另見第三十六條：住宅區、商業區等應於都市計畫書內訂定容積管制；各計畫區的土地使用分區管制要點另有規定者，依其規定。",
+  "官方網站此檔名為「附件一.pdf」，檔案標題為「附表一 土地使用分區建蔽率及容積率規定表」。"
+ ]
+}

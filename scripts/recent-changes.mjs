@@ -48,13 +48,25 @@ export async function recentChanges(root,laws,{days=90}={}){
 
 export async function regionSync(root,laws){
  let report={};try{report=JSON.parse(await readFile(join(root,'data/sync-report.json'),'utf8'));}catch{}
- const failed={};for(const f of report.localFailures||[]){const region=laws[f.id]?.region||String(f.id).split('-')[0];failed[region]=(failed[region]||0)+1;}
+ const run=report.fetchedAt||'';
+ const failed={},present={},refreshed={},reason={};
+ for(const f of report.localFailures||[]){
+  const region=laws[f.id]?.region||String(f.id).split('-')[0];failed[region]=(failed[region]||0)+1;
+  // Sites that refuse connections from abroad are refreshed afterwards through a browser in Taiwan (--import);
+  // a law retrieved after the weekly run is current even though the run itself could not reach it.
+  if(laws[f.id])present[region]=(present[region]||0)+1;
+  if(run&&(laws[f.id]?.retrieved||'')>run)refreshed[region]=(refreshed[region]||0)+1;
+  if(!reason[region]&&f.reason)reason[region]=String(f.reason).replace(/^https?:\/\/\S+?: /,'').slice(0,300);
+ }
  const regions={};
  for(const law of Object.values(laws)){
   const r=regions[law.region]??={laws:0,newestRetrieved:'',oldestRetrieved:''};r.laws++;
   const t=law.retrieved||'';if(!t)continue;
   if(t>r.newestRetrieved)r.newestRetrieved=t;if(!r.oldestRetrieved||t<r.oldestRetrieved)r.oldestRetrieved=t;
  }
- for(const [region,r] of Object.entries(regions))r.failedLastWeeklyRun=failed[region]||0;
- return {lastWeeklyRun:report.fetchedAt||'',note:'newestRetrieved／oldestRetrieved 是該地區法規最近／最久一次向官方核對的時間；failedLastWeeklyRun 是最近一次每週同步連不到或需人工確認的法規數。',regions};
+ for(const [region,r] of Object.entries(regions)){
+  r.failedLastWeeklyRun=failed[region]||0;
+  if(r.failedLastWeeklyRun){r.refreshedSinceRun=refreshed[region]||0;r.notRefreshed=(present[region]||0)-r.refreshedSinceRun;r.failureReason=reason[region]||'';}
+ }
+ return {lastWeeklyRun:run,note:'newestRetrieved／oldestRetrieved 是該地區法規最近／最久一次向官方核對的時間；failedLastWeeklyRun 是最近一次每週同步（GitHub，在國外）連不到或需人工確認的法規數，其中 refreshedSinceRun 是之後已從臺灣補抓核對的數量，notRefreshed 才是仍未核對的（不含已不在本庫的法規）；failureReason 是一則失敗原因。',regions};
 }
