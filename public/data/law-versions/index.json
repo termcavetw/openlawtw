@@ -1739,7 +1739,7 @@
    "current": "2026-11-04",
    "unknownEffective": 0,
    "unsplit": 0,
-   "bytes": 2247072
+   "bytes": 2248321
   },
   "J0030043": {
    "name": "工廠管理輔導法",
@@ -2820,6 +2820,30 @@
    "unknownEffective": 0,
    "unsplit": 0,
    "bytes": 31051
+  },
+  "南投縣-FL021896": {
+   "name": "南投縣畸零地使用自治條例",
+   "region": "南投縣",
+   "source": "https://glrs.nantou.gov.tw/glrsout/LawContentHistoryList.aspx?id=FL021896",
+   "file": "南投縣-FL021896.json",
+   "versions": 1,
+   "oldest": "2020-05-05",
+   "current": "2020-05-05",
+   "unknownEffective": 0,
+   "unsplit": 0,
+   "bytes": 16980
+  },
+  "南投縣-FL021919": {
+   "name": "南投縣建築管理自治條例",
+   "region": "南投縣",
+   "source": "https://glrs.nantou.gov.tw/glrsout/LawContentHistoryList.aspx?id=FL021919",
+   "file": "南投縣-FL021919.json",
+   "versions": 1,
+   "oldest": "2023-09-28",
+   "current": "2023-09-28",
+   "unknownEffective": 0,
+   "unsplit": 0,
+   "bytes": 50602
   },
   "嘉義市-FL022468": {
    "name": "嘉義市畸零地使用規則",
