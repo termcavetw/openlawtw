@@ -31,8 +31,8 @@
           "value": "openlawtw.vercel.app"
         }
       ],
-      "destination": "/migrate.html?to=/laws/$1",
-      "permanent": false
+      "destination": "https://law.termcavetw.com/laws/$1",
+      "permanent": true
     },
     {
       "source": "/((?!data/|sw\\.js|migrate\\.html).*)",
