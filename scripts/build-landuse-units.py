@@ -1,0 +1,219 @@
+#!/usr/bin/env python3
+"""土管要點整編（現行版）: one file per plan unit (一個細部計畫或主要計畫的土地使用分區管制要點).
+
+Input  data/landuse-units/<id>.json   hand-checked config: which announcement is the latest full text (base),
+                                       later partial amendments, how every other announcement of the area relates
+                                       to it, OCR corrections, the zone table and open questions.
+       public/data/landuse.json        the archive of every announced 土管要點 (scripts/sync-landuse.py).
+Output public/data/landuse-units/<id>.json and index.json: the points in force, each with the announcement it
+       comes from, plus the zone table and the review list.
+
+The point text is cut from the archived page text, never retyped: only the corrections listed in the config
+(each one checked against the page image) are applied, so a rerun after the archive changes shows at once whether
+the base text moved (sourceSha256 differs) and the unit needs another look.
+"""
+import argparse, difflib, hashlib, json, re, sys, unicodedata
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[1]
+UNITS = ROOT / 'data/landuse-units'
+ARCHIVE = ROOT / 'public/data/landuse.json'
+OUT = ROOT / 'public/data/landuse-units'
+
+CN = '零一二三四五六七八九十百'
+
+
+def fixcjk(s):
+    return ''.join(unicodedata.normalize('NFKC', c) if 0xF900 <= ord(c) <= 0xFAFF or 0x2E80 <= ord(c) <= 0x2FDF else c
+                   for c in s)
+
+
+def cn2int(s):
+    s = s.replace('〇', '零')
+    if not s or any(c not in CN for c in s):
+        return None
+    n = cur = 0
+    for c in s:
+        if c == '百':
+            n += (cur or 1) * 100; cur = 0
+        elif c == '十':
+            n += (cur or 1) * 10; cur = 0
+        else:
+            cur = CN.index(c)
+    return n + cur
+
+
+POINT = re.compile(r'^\s{0,2}(?:第\s*([一二三四五六七八九十百零〇]+)\s*點\s*|([一二三四五六七八九十百零〇]+)\s*(?:之\s*([一二三四五六七八九十]+)\s*)?、)\s*(.*)$')
+CHAPTER = re.compile(r'^\s*第\s*([一二三四五六七八九十]+)\s*章\s*(.*)$')
+PAGENO = re.compile(r'^\s*[-－]?\s*\d+\s*[-－]?\s*$')
+
+
+def split_points(pages, first_page=None, last_page=None, start_no=1):
+    """Cut the pages into points 「一、」「二、」… (or 「第一點」), accepting a number only when it is the next one,
+    so numbered sub-items inside a point do not cut it. Returns [{no, chapter, text, pages}]."""
+    points, cur, chapter, expect = [], None, None, start_no
+    for p in pages:
+        if first_page and p['n'] < first_page or last_page and p['n'] > last_page:
+            continue
+        for line in fixcjk(p['text']).split('\n'):
+            if PAGENO.match(line):
+                continue
+            m = CHAPTER.match(line)
+            if m and len(m.group(2).strip()) < 40:
+                chapter = f"第{m.group(1)}章 {m.group(2).strip()}".strip()
+                continue
+            m = POINT.match(line)
+            if m and not m.group(3):
+                n = cn2int(m.group(1) or m.group(2))
+                if n == expect:
+                    cur = {'no': str(n), 'chapter': chapter, 'lines': [m.group(4)], 'pages': [p['n']]}
+                    points.append(cur); expect = n + 1
+                    continue
+            if cur is not None:
+                cur['lines'].append(line)
+                if p['n'] not in cur['pages']:
+                    cur['pages'].append(p['n'])
+    for x in points:
+        x['text'] = '\n'.join(l.rstrip() for l in x.pop('lines')).strip()
+    return points
+
+
+def sha(text):
+    return hashlib.sha256(text.encode()).hexdigest()
+
+
+def page_hash(doc):
+    # The same hash scripts/landuse-units.mjs recomputes at build time to see whether the archived text moved.
+    return sha('\n\f\n'.join(p['text'] for p in doc['pages']))
+
+
+def build(cfg, items):
+    base = items[cfg['base']['id']]
+    pages = base['pages']
+    ocr_pages = {p['n'] for p in pages if p.get('ocr')}
+    pts = split_points(pages, cfg['base'].get('firstPage'), cfg['base'].get('lastPage'))
+    expected = cfg['base'].get('points')
+    if expected and len(pts) != expected:
+        raise SystemExit(f"{cfg['id']}: expected {expected} points in {cfg['base']['id']}, found {len(pts)}")
+    by_no = {p['no']: p for p in pts}
+    for fix in cfg.get('corrections', []):
+        p = by_no[str(fix['point'])]
+        if fix['from'] not in p['text']:
+            raise SystemExit(f"{cfg['id']}: correction for point {fix['point']} does not match: {fix['from']!r}")
+        p['text'] = p['text'].replace(fix['from'], fix['to'])
+        p.setdefault('corrections', []).append(fix.get('note', '對照原檔圖面修正 OCR'))
+    for cut in cfg.get('cuts', []):
+        p = by_no[str(cut['point'])]
+        i = p['text'].find(cut['before'])
+        if i < 0:
+            raise SystemExit(f"{cfg['id']}: cut marker for point {cut['point']} not found")
+        p['text'] = p['text'][:i].rstrip()
+    for no, note in cfg.get('tables', {}).items():
+        by_no[str(no)]['table'] = note
+    src = {'id': base['id'], 'date': base['date'], 'docNo': base['docNo'], 'title': base['title'], 'url': base['url']}
+    for p in pts:
+        p['source'] = base['id']
+        p['ocr'] = any(n in ocr_pages for n in p['pages'])
+        if p['ocr']:
+            p['ocrChecked'] = p['no'] in {str(x) for x in cfg['base'].get('ocrChecked', [])}
+    # what the base changed: compare each point with the previous full text of the same unit
+    prev_cfg = cfg['base'].get('previous')
+    if prev_cfg:
+        prev_doc = items[prev_cfg['id']]
+        prev_pts = split_points(prev_doc['pages'], prev_cfg.get('firstPage'), prev_cfg.get('lastPage'))
+        norm = lambda t: re.sub(r'\s+', '', unicodedata.normalize('NFKC', t))
+        matches = []
+        for p in pts:
+            best, ratio = None, 0.0
+            for q in prev_pts:
+                r = difflib.SequenceMatcher(None, norm(p['text']), norm(q['text'])).ratio()
+                if r > ratio:
+                    best, ratio = q, r
+            if p['no'] in cfg.get('tables', {}) and best is not None:
+                # table layouts come out of the text layer in a different order each time
+                a, b2 = sorted(norm(p['text'])), sorted(norm(best['text']))
+                ratio = max(ratio, difflib.SequenceMatcher(None, a, b2).ratio())
+            matches.append((p, best, ratio))
+        taken = {best['no'] for _, best, ratio in matches if best is not None and ratio >= 0.5}
+        for p, best, ratio in matches:
+            if ratio >= 0.98:
+                continue
+            p['changedInBase'] = True
+            if ratio < 0.5:
+                # a rewritten point keeps its number; a new point has no counterpart
+                best = next((q for q in prev_pts if q['no'] == p['no'] and q['no'] not in taken), None)
+            if best is not None:
+                p['previous'] = {'source': prev_doc['id'], 'no': best['no'], 'text': best['text']}
+    # later partial amendments replace or add points
+    for am in cfg.get('amendments', []):
+        doc = items[am['id']]
+        for change in am['points']:
+            no = str(change['no'])
+            new = {'no': no, 'chapter': change.get('chapter') or (by_no[no]['chapter'] if no in by_no else None),
+                   'text': change['text'], 'pages': change.get('pages', []), 'source': doc['id'],
+                   'replaces': by_no[no]['source'] if no in by_no else None}
+            if no in by_no:
+                pts[pts.index(by_no[no])] = new
+            else:
+                pts.append(new)
+            by_no[no] = new
+    docs = {base['id']: src}
+    if prev_cfg:
+        d = items[prev_cfg['id']]
+        docs[d['id']] = {'id': d['id'], 'date': d['date'], 'docNo': d['docNo'], 'title': d['title'], 'url': d['url']}
+    for am in cfg.get('amendments', []):
+        d = items[am['id']]
+        docs[d['id']] = {'id': d['id'], 'date': d['date'], 'docNo': d['docNo'], 'title': d['title'], 'url': d['url']}
+    accounted = {cfg['base']['id'], *(a['id'] for a in cfg.get('amendments', [])), *(r['id'] for r in cfg.get('related', []))}
+    prev = cfg['base'].get('previous')
+    known = sorted(accounted | set(cfg.get('areaDocs', [])) | ({prev['id']} if prev else set()))
+    related = []
+    for r in cfg.get('related', []):
+        d = items[r['id']]
+        related.append({'id': d['id'], 'date': d['date'], 'docNo': d['docNo'], 'title': d['title'], 'url': d['url'],
+                        'relation': r['relation'], 'note': r.get('note', '')})
+    related.sort(key=lambda r: r['date'])
+    return {
+        'schemaVersion': 1, 'id': cfg['id'], 'area': cfg['area'], 'unit': cfg['unit'], 'scope': cfg['scope'],
+        'method': cfg['method'], 'checked': cfg['checked'],
+        'note': '整編是方便閱讀的現行版本：以最新一次完整公告為底，套用之後的部分修訂；條文文字取自原檔文字層，'
+                'OCR 頁經對照原檔圖面修正。數字表是依條文整理，個案仍以原公告書圖與主管機關認定為準。',
+        'base': src | {'sourceSha256': page_hash(base)},
+        'documents': docs,
+        'points': [{k: v for k, v in p.items() if v not in (None, [], '')} for p in pts],
+        'zones': cfg.get('zones', []),
+        'setbacks': cfg.get('setbacks', []),
+        'overlays': cfg.get('overlays', []),
+        'related': related,
+        'needsReview': cfg.get('needsReview', []),
+        'known': known,
+    }
+
+
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument('--only', nargs='*')
+    a = ap.parse_args()
+    archive = json.loads(ARCHIVE.read_text(encoding='utf-8'))
+    items = {i['id']: i for i in archive['items']}
+    OUT.mkdir(parents=True, exist_ok=True)
+    index = {}
+    for path in sorted(UNITS.glob('*.json')):
+        cfg = json.loads(path.read_text(encoding='utf-8'))
+        if a.only and cfg['id'] not in a.only:
+            continue
+        unit = build(cfg, items)
+        (OUT / f"{cfg['id']}.json").write_text(json.dumps(unit, ensure_ascii=False, indent=1) + '\n', encoding='utf-8')
+        index[cfg['id']] = {'area': unit['area'], 'unit': unit['unit'], 'file': f"{cfg['id']}.json",
+                            'base': {k: unit['base'][k] for k in ('id', 'date', 'docNo')},
+                            'points': len(unit['points']), 'zones': len(unit['zones']),
+                            'needsReview': len(unit['needsReview']), 'checked': unit['checked'],
+                            'sourceSha256': unit['base']['sourceSha256'], 'known': unit['known']}
+        print(cfg['id'], len(unit['points']), 'points', len(unit['zones']), 'zones')
+    if not a.only:
+        (OUT / 'index.json').write_text(json.dumps({'schemaVersion': 1, 'units': index}, ensure_ascii=False, indent=1) + '\n',
+                                        encoding='utf-8')
+
+
+if __name__ == '__main__':
+    main()
