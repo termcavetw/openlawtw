@@ -12,7 +12,7 @@
  },
  "zones": [
   {
-   "zone": "農會專用區為供農會相關設施使用而劃定",
+   "zone": "農會專用區",
    "coverage": 60,
    "floorArea": 240,
    "point": "6"

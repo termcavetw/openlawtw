@@ -168,7 +168,7 @@
    "point": "3"
   },
   {
-   "zone": "本計畫工業區為乙種工業區",
+   "zone": "乙種工業區",
    "coverage": 70,
    "floorArea": 210,
    "point": "4"
@@ -216,13 +216,7 @@
    "point": "9"
   },
   {
-   "zone": "惟供立體使用時",
-   "coverage": 80,
-   "floorArea": 240,
-   "point": "9"
-  },
-  {
-   "zone": "停車場用地作立體使用時",
+   "zone": "停車場用地（立體）",
    "coverage": 80,
    "floorArea": 240,
    "point": "10"

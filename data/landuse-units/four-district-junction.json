@@ -66,13 +66,13 @@
    "point": "10"
   },
   {
-   "zone": "停車場用地平面使用時",
+   "zone": "停車場用地（平面）",
    "coverage": 10,
    "floorArea": 20,
    "point": "11"
   },
   {
-   "zone": "停車場用地作為立體停車場所使用時",
+   "zone": "停車場用地（立體）",
    "coverage": 80,
    "floorArea": 240,
    "point": "11"

@@ -237,7 +237,7 @@
    "point": "4"
   },
   {
-   "zone": "工業區為乙種工業區",
+   "zone": "乙種工業區",
    "coverage": 70,
    "floorArea": 140,
    "point": "5"
@@ -255,7 +255,7 @@
    "point": "7"
   },
   {
-   "zone": "車站專用區內",
+   "zone": "車站專用區",
    "coverage": 50,
    "floorArea": 200,
    "point": "8"
@@ -273,7 +273,7 @@
    "point": "10"
   },
   {
-   "zone": "郵政事業用地內",
+   "zone": "郵政事業用地",
    "coverage": 50,
    "floorArea": 200,
    "point": "11"
@@ -295,12 +295,6 @@
    "coverage": 50,
    "floorArea": 150,
    "point": "14"
-  },
-  {
-   "zone": "以立體方式興建使用時",
-   "coverage": 80,
-   "floorArea": 200,
-   "point": "15"
   }
  ],
  "setbacks": [],

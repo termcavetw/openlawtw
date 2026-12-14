@@ -246,6 +246,9 @@ def main():
                             'ocrUnchecked': sum(1 for p in unit['points'] if p.get('ocr') and not p.get('ocrChecked'))}
         print(cfg['id'], len(unit['points']), 'points', len(unit['zones']), 'zones')
     if not a.only:
+        for stale in OUT.glob('*.json'):
+            if stale.stem not in index and stale.name not in ('index.json', 'areas.json'):
+                stale.unlink()  # a unit whose config was removed
         # Coverage per plan area: which units exist and which announcements no unit accounts for yet, and why.
         manual = json.loads((ROOT / 'data/landuse-units-pending.json').read_text(encoding='utf-8')) \
             if (ROOT / 'data/landuse-units-pending.json').exists() else {}

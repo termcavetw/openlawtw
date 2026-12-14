@@ -257,13 +257,13 @@
    "point": "7"
   },
   {
-   "zone": "電信專用區為促進電信事業之發展而劃定",
+   "zone": "電信專用區",
    "coverage": 50,
    "floorArea": 200,
    "point": "8"
   },
   {
-   "zone": "電信專用區(附)為促進電信事業之發展而劃定",
+   "zone": "電信專用區(附)",
    "coverage": 50,
    "floorArea": 200,
    "point": "9"
@@ -287,7 +287,7 @@
    "point": "13"
   },
   {
-   "zone": "停車場用地做立體使用時",
+   "zone": "停車場用地（立體）",
    "coverage": 80,
    "floorArea": 240,
    "point": "14"

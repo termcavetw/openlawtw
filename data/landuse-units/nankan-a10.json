@@ -18,12 +18,6 @@
  },
  "zones": [
   {
-   "zone": "第一之一種住宅區土地原",
-   "coverage": 50,
-   "floorArea": 120,
-   "point": "2"
-  },
-  {
    "zone": "第一種住宅區",
    "coverage": 50,
    "floorArea": 120,

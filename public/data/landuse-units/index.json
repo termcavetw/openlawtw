@@ -363,7 +363,7 @@
     "docNo": "府都計1110238278號"
    },
    "points": 14,
-   "zones": 12,
+   "zones": 11,
    "needsReview": 0,
    "checked": "2026-12-14",
    "sourceSha256": "bb8da58e9c57c7071c30d00f013f50becb4debc9c47ab8403c0fbd21bdc1d35c",
@@ -628,7 +628,7 @@
     "docNo": "府都計1150330504號"
    },
    "points": 65,
-   "zones": 44,
+   "zones": 43,
    "needsReview": 2,
    "checked": "2026-12-14",
    "sourceSha256": "1e9e3cfbacb8bf1e01723561e0c13d31df8d01f888543f8f458d794c0ffde852",
@@ -900,7 +900,7 @@
     "docNo": "府都計1140346261號"
    },
    "points": 16,
-   "zones": 8,
+   "zones": 7,
    "needsReview": 0,
    "checked": "2026-12-14",
    "sourceSha256": "b65d1fd04b3857777a4db9fd7fc93c910efeea710afd878b89a38ca3fa0a0b2d",
@@ -1279,7 +1279,7 @@
     "docNo": "府都計1110237070號"
    },
    "points": 19,
-   "zones": 13,
+   "zones": 12,
    "needsReview": 0,
    "checked": "2026-12-14",
    "sourceSha256": "4f6bb5fd1014e050e3368e73907333cb5dc7a0b7f1ef853ebc31e35b1cadba87",

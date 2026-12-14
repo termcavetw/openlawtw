@@ -908,12 +908,6 @@
    "point": "21"
   },
   {
-   "zone": "（附）",
-   "coverage": 70,
-   "floorArea": 420,
-   "point": "21"
-  },
-  {
    "zone": "第四種產業專用區",
    "coverage": 60,
    "floorArea": 210,
@@ -1058,7 +1052,7 @@
    "point": "37"
   },
   {
-   "zone": "自來水事業專用區土地及建築物供自來水及有關之附屬建築物使用",
+   "zone": "自來水事業專用區",
    "coverage": 50,
    "floorArea": 250,
    "point": "40"
@@ -1070,7 +1064,7 @@
    "point": "41"
   },
   {
-   "zone": "機關用地建築物",
+   "zone": "機關用地",
    "coverage": 50,
    "floorArea": 250,
    "point": "42"
@@ -1100,7 +1094,7 @@
    "point": "45"
   },
   {
-   "zone": "社會福利設施用地（特）土地及建築物",
+   "zone": "社會福利設施用地（特）",
    "coverage": 60,
    "floorArea": 300,
    "point": "46"
@@ -1112,7 +1106,7 @@
    "point": "48"
   },
   {
-   "zone": "自來水事業用地建築物",
+   "zone": "自來水事業用地",
    "coverage": 50,
    "floorArea": 250,
    "point": "49"

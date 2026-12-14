@@ -12,19 +12,19 @@
  },
  "zones": [
   {
-   "zone": "商業區內",
+   "zone": "商業區",
    "coverage": 60,
    "floorArea": 150,
    "point": "3"
   },
   {
-   "zone": "墓地用地其建築物",
+   "zone": "墓地用地",
    "coverage": 10,
    "floorArea": 40,
    "point": "12"
   },
   {
-   "zone": "加油站用地其建築物",
+   "zone": "加油站用地",
    "coverage": 40,
    "floorArea": 120,
    "point": "16"

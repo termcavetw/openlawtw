@@ -232,14 +232,14 @@
    "ocr": true
   },
   {
-   "zone": "工業區為乙種工業區",
+   "zone": "乙種工業區",
    "coverage": 70,
    "floorArea": 210,
    "point": "4",
    "ocr": true
   },
   {
-   "zone": "宗教專用區以興建寺廟及其有關設施使用",
+   "zone": "宗教專用區",
    "coverage": 60,
    "floorArea": 120,
    "point": "5",
