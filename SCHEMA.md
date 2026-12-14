@@ -93,6 +93,13 @@ data/structured-tables/<id>.json 是人工對照官方原文整理的大表，�
 - change-of-use-subordinate：同辦法附表五主從用途關係表。rows {subordinate 從屬用途, main 主用途, value ○△╳}。
 - taoyuan-urban-zoning-coverage／taoyuan-public-facility-coverage：都市計畫法桃園市施行細則附表一（第 35 條，土地使用分區）與第四十四條附表二（公共設施用地）的建蔽率、容積率。每分區一列：zone、coverageText／floorAreaText（原文）、coverage／floorArea（上限 %，原文有但書或另訂時為 null）、coverageBase／floorAreaBase（「百分之 N，但…」的 N）、coverageByUse／floorAreaByUse（依用途分列，如停車場平面／立體、學校國中以下／高中（職）／大專以上）。都市計畫書或土管要點另有較嚴格規定者從其規定。
 - nonurban-permitted-uses：非都市土地使用管制規則附表一。一個細目一列：landuseNo、landuse、item（容許使用項目）、free（免經申請許可使用細目）、permit（需經許可使用細目）、condition（附帶條件原文）、sameAs（原表寫「同○○用地」時照錄）、pages（原檔頁碼）。
+- taoyuan-urban-zoning-coverage／taoyuan-public-facility-coverage 另有 history：106 年 6 月 16 日至 108 年 1 月 18 日的舊版附表（官方歷史法規頁的附件、sha256、與現行的差異）。附表一自 106 年起未變；附表二舊版沒有體育場用地。
+- use-groups：建築物使用類組及變更使用辦法附表一。每組別一列：category、categoryName、categoryDefinition、group（A-1…I）、definition。
+- use-group-examples：同辦法附表二（使用項目舉例）。每項一列：group、no、item（原文）、condition（「樓地板面積在五百平方公尺以上之下列場所」等前提，沒有時為 null）、places（依頓號拆開的場所名稱，括號說明照錄）。表列只是舉例。
+- taoyuan-zoning-uses：都市計畫法桃園市施行細則各使用分區的使用限制。每條一列：zone、article、mode（banned 不得為下列使用、allowedOnly 以下列使用為限、approval 經核准得為下列使用、prohibitedActs 禁止行為、allowed 得為下列使用）、intro（前言原文）、以 mode 為名的款目清單 [{ref, text, subs}]、exception（前言但書）、moreParagraphs（第二項以下原文）、conditional [{item, condition, article}]（各款目但書與另條例外，如第十五條大型商場及飲食店）。
+- fire-place-classes：各類場所消防安全設備設置標準第十二條。每目一列：class（甲、乙、丙、丁、戊類）、ref（第十二條第N款第M目）、item、places。
+- fire-equipment-places：同標準第十四條至第三十條之一，應設置各種消防安全設備的場所。每條一列：equipment、article、intro、places [{ref, text, subs, classes}]、conditional、moreParagraphs；classes 是該款引用的第十二條類別與目（如「甲類第6目」），自動擷取，以原文為準。第十八條為表格，未收。
+多條文的表在 source.articles 列出其他來源條文與 sha256，任一條文變動都會標 stale。
 每張表的 source 記取材的條文或附件（kind、article 或 title／url）與當時原文的 sha256；表格在附件時另記 source.table。建置時比對現行條文或附件的 sha256，不符就在發布的檔與 manifest 標 stale: true、sourceCheck 列出比對結果：表示原文已變、整理可能過時，請改讀官方原文並更新整理。
 
 ## 土管要點整編（桃園市）
