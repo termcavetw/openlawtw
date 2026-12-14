@@ -161,8 +161,8 @@
     "date": "2015-09-15",
     "docNo": "府都計1040235172號"
    },
-   "points": 19,
-   "zones": 6,
+   "points": 12,
+   "zones": 5,
    "needsReview": 0,
    "checked": "2026-12-14",
    "sourceSha256": "e7c43dc95753af3b78f8f4ccb048fa563156faa7259e0f40e34b1c67cba0e53a",
@@ -182,8 +182,8 @@
     "date": "2017-01-06",
     "docNo": "府都計1050317272號"
    },
-   "points": 19,
-   "zones": 6,
+   "points": 12,
+   "zones": 5,
    "needsReview": 0,
    "checked": "2026-12-14",
    "sourceSha256": "a6595552262f4bcabe7d8de43ce3021a5ced39110ebe168a606e92ad1e7023cd",
@@ -202,7 +202,7 @@
     "date": "2018-01-04",
     "docNo": "府都計1060309080號"
    },
-   "points": 19,
+   "points": 12,
    "zones": 5,
    "needsReview": 0,
    "checked": "2026-12-14",
@@ -222,7 +222,7 @@
     "date": "2018-01-04",
     "docNo": "府都計1060309081號"
    },
-   "points": 19,
+   "points": 14,
    "zones": 6,
    "needsReview": 0,
    "checked": "2026-12-14",
@@ -774,8 +774,8 @@
     "date": "2026-05-22",
     "docNo": "府都綜1150132475號"
    },
-   "points": 9,
-   "zones": 0,
+   "points": 14,
+   "zones": 15,
    "needsReview": 1,
    "checked": "2026-12-14",
    "sourceSha256": "a75c60d7e76934ba9800bd61dd26a2eb326bb83688f09c7933589c0f5b34017a",
@@ -785,7 +785,7 @@
     "PF000005000520",
     "PF000005000522"
    ],
-   "ocrUnchecked": 1
+   "ocrUnchecked": 0
   },
   "longshou-huilong": {
    "area": "龍壽、迴龍地區都市計畫",
@@ -1177,7 +1177,7 @@
     "date": "2025-09-22",
     "docNo": "府都計1140262257號"
    },
-   "points": 10,
+   "points": 8,
    "zones": 1,
    "needsReview": 0,
    "checked": "2026-12-14",

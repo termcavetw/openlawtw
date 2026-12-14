@@ -7,7 +7,7 @@
  "checked": "2026-12-14",
  "base": {
   "id": "PF000005000304",
-  "points": 19,
+  "points": 12,
   "ocrChecked": []
  },
  "zones": [
@@ -40,12 +40,6 @@
    "coverage": 60,
    "floorArea": 240,
    "point": "6"
-  },
-  {
-   "zone": "低密度住宅區",
-   "coverage": 40,
-   "floorArea": 120,
-   "point": "12"
   }
  ],
  "setbacks": [],
