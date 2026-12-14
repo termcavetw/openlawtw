@@ -14,6 +14,7 @@
    "zones": 12,
    "needsReview": 0,
    "checked": "2026-12-14",
+   "laterPlans": [],
    "sourceSha256": "f0fc2d978ac5ab242084068ac43f7c94709ced646cac7b182c828b01d035c4a4",
    "known": [
     "PF000005000068",
@@ -39,6 +40,7 @@
    "zones": 3,
    "needsReview": 0,
    "checked": "2026-12-15",
+   "laterPlans": [],
    "sourceSha256": "ac66ed4e877d505879bb36229a1b4846fece6ed4259c39f27d9ef0111c61a78a",
    "known": [
     "PF000005000004",
@@ -60,6 +62,7 @@
    "zones": 12,
    "needsReview": 1,
    "checked": "2026-12-14",
+   "laterPlans": [],
    "sourceSha256": "4ed5bed64334f153a5bd7c87df8bad649ef2d2aa4b3576bf1c469e97a571b555",
    "known": [
     "PF000005000051",
@@ -83,6 +86,7 @@
    "zones": 3,
    "needsReview": 0,
    "checked": "2026-12-14",
+   "laterPlans": [],
    "sourceSha256": "99e1e1ae654cb9831a32d0a48e6e7c6afc01d3ab80abad5b36c0e09880c7f756",
    "known": [
     "PF000005000322"
@@ -102,6 +106,7 @@
    "zones": 10,
    "needsReview": 0,
    "checked": "2026-12-14",
+   "laterPlans": [],
    "sourceSha256": "1ed352c2183d02ac385d47f0c886083db6e1ac8ca16a177445517e9410fa35d0",
    "known": [
     "PF000005000006",
@@ -125,11 +130,32 @@
    "zones": 0,
    "needsReview": 0,
    "checked": "2026-12-14",
+   "laterPlans": [],
    "sourceSha256": "3466f9c8110cebee81fa3192b806f2404a2fa46bb883e60183be7127e5c9dd83",
    "known": [
     "PF000005000005",
     "PF000005000312",
     "PF000005000444"
+   ],
+   "ocrUnchecked": 0
+  },
+  "bade-danan-ji6": {
+   "area": "八德(大湳地區)都市計畫",
+   "unit": "八德（大湳地區）都市計畫（配合機關用地（機六）暨周邊土地開發計畫）（第一階段）細部計畫 土地使用分區管制要點",
+   "file": "bade-danan-ji6.json",
+   "base": {
+    "id": "PF000002001427",
+    "date": "2026-01-12",
+    "docNo": "府都綜1140373859號"
+   },
+   "points": 7,
+   "zones": 3,
+   "needsReview": 1,
+   "checked": "2026-12-15",
+   "laterPlans": [],
+   "sourceSha256": "510c035c39122d3e79e1bb9d578ff005cc72d44f1370faa17cd69b59c9a3f750",
+   "known": [
+    "PF000002001427"
    ],
    "ocrUnchecked": 0
   },
@@ -146,6 +172,7 @@
    "zones": 4,
    "needsReview": 0,
    "checked": "2026-12-14",
+   "laterPlans": [],
    "sourceSha256": "e2e0d911f21888d4f3dfcdbd9f38c54ea6bc00954b849fe03570483a374756bd",
    "known": [
     "PF000005000316"
@@ -165,6 +192,7 @@
    "zones": 5,
    "needsReview": 0,
    "checked": "2026-12-14",
+   "laterPlans": [],
    "sourceSha256": "7201b5f2f4b321eda6dd8ccd51c38fc08b2a083147487c601161b79cf1674479",
    "known": [
     "PF000005000314"
@@ -184,6 +212,7 @@
    "zones": 3,
    "needsReview": 0,
    "checked": "2026-12-14",
+   "laterPlans": [],
    "sourceSha256": "8c8c1d41f6d26ed613e5b3496921253374640f385f47c18695e7c54579e51b2b",
    "known": [
     "PF000005000224",
@@ -206,6 +235,7 @@
    "zones": 5,
    "needsReview": 0,
    "checked": "2026-12-14",
+   "laterPlans": [],
    "sourceSha256": "e7c43dc95753af3b78f8f4ccb048fa563156faa7259e0f40e34b1c67cba0e53a",
    "known": [
     "PF000005000080",
@@ -227,6 +257,7 @@
    "zones": 6,
    "needsReview": 0,
    "checked": "2026-12-14",
+   "laterPlans": [],
    "sourceSha256": "c1ac566721dd43062ac0987d66a9459aebe7142a05c9b39b9ef3f6eac4feda5a",
    "known": [
     "PF000005000345"
@@ -246,6 +277,7 @@
    "zones": 5,
    "needsReview": 0,
    "checked": "2026-12-14",
+   "laterPlans": [],
    "sourceSha256": "a6595552262f4bcabe7d8de43ce3021a5ced39110ebe168a606e92ad1e7023cd",
    "known": [
     "PF000005000080",
@@ -266,6 +298,7 @@
    "zones": 5,
    "needsReview": 0,
    "checked": "2026-12-14",
+   "laterPlans": [],
    "sourceSha256": "c2012cf66675f3c6b534874a80e99a5dd57aad284660bbd594424c279d9817c7",
    "known": [
     "PF000005000080",
@@ -286,6 +319,7 @@
    "zones": 6,
    "needsReview": 0,
    "checked": "2026-12-14",
+   "laterPlans": [],
    "sourceSha256": "cec27f3d6493cf758e8fbdf863eb546cd2147e723acad785a801cd7ad1fff307",
    "known": [
     "PF000005000080",
@@ -306,6 +340,7 @@
    "zones": 3,
    "needsReview": 0,
    "checked": "2026-12-14",
+   "laterPlans": [],
    "sourceSha256": "64efd238fa98f0829dddae251c3515ee6cb40645a7dc967f485cd839a4878244",
    "known": [
     "PF000005000080",
@@ -326,6 +361,7 @@
    "zones": 2,
    "needsReview": 0,
    "checked": "2026-12-14",
+   "laterPlans": [],
    "sourceSha256": "a120f738ba2e3cc84314442a50e93a625cebbaf71cc4ede8b462ec44f92c56cf",
    "known": [
     "PF000005000449"
@@ -345,6 +381,7 @@
    "zones": 16,
    "needsReview": 0,
    "checked": "2026-12-14",
+   "laterPlans": [],
    "sourceSha256": "bc3d2732dede2aee5e0f2d8e15a127d87d1e125b60a7b005b3ff9e6a673ec7d1",
    "known": [
     "PF000005000073",
@@ -367,6 +404,7 @@
    "zones": 13,
    "needsReview": 0,
    "checked": "2026-12-15",
+   "laterPlans": [],
    "sourceSha256": "5726ba98aa2cb37a91011d02ec0d067cf7216b9b9740156bb6edef79ad8dc7eb",
    "known": [
     "PF000005000074",
@@ -389,6 +427,7 @@
    "zones": 1,
    "needsReview": 0,
    "checked": "2026-12-14",
+   "laterPlans": [],
    "sourceSha256": "94d4d959c2f7502edd1e5b948acd7da081d907db864807c42ea429b116a0d166",
    "known": [
     "PF000005000311",
@@ -409,6 +448,7 @@
    "zones": 1,
    "needsReview": 0,
    "checked": "2026-12-14",
+   "laterPlans": [],
    "sourceSha256": "32cad7c3d2ca98e355fa5884310ebbf585c164805ea918e1f1079debfe0fe8b1",
    "known": [
     "PF000005000258",
@@ -429,6 +469,7 @@
    "zones": 1,
    "needsReview": 0,
    "checked": "2026-12-14",
+   "laterPlans": [],
    "sourceSha256": "ff211d349fd4b78331497d44f3a081f01dd82f170ba9a77bced048f3e06f1f32",
    "known": [
     "PF000005000353"
@@ -448,6 +489,7 @@
    "zones": 11,
    "needsReview": 0,
    "checked": "2026-12-14",
+   "laterPlans": [],
    "sourceSha256": "bb8da58e9c57c7071c30d00f013f50becb4debc9c47ab8403c0fbd21bdc1d35c",
    "known": [
     "PF000005000076",
@@ -469,6 +511,7 @@
    "zones": 5,
    "needsReview": 1,
    "checked": "2026-12-14",
+   "laterPlans": [],
    "sourceSha256": "0e0e5ead49d21cde84a5a4ee280ce8e0552afad1b26c83235fc2c89982e55e70",
    "known": [
     "PF000005000057",
@@ -489,6 +532,7 @@
    "zones": 11,
    "needsReview": 0,
    "checked": "2026-12-14",
+   "laterPlans": [],
    "sourceSha256": "8924bdff64b12d660715d542d0252e59d7e5e2122a5cadc44f927825f6ec5c4a",
    "known": [
     "PF000005000265",
@@ -509,6 +553,7 @@
    "zones": 12,
    "needsReview": 0,
    "checked": "2026-12-14",
+   "laterPlans": [],
    "sourceSha256": "2ce01ffaefb0fd8e58b2b11169d11acf86bfb44b81d8fcb651ef6393773cfebe",
    "known": [
     "PF000005000142",
@@ -531,6 +576,7 @@
    "zones": 8,
    "needsReview": 0,
    "checked": "2026-12-14",
+   "laterPlans": [],
    "sourceSha256": "7dfa124d1912a084313ddcbd27749e8e44e7381541ce2ffebf5c88bd44393f47",
    "known": [
     "PF000005000474",
@@ -551,6 +597,7 @@
    "zones": 12,
    "needsReview": 0,
    "checked": "2026-12-14",
+   "laterPlans": [],
    "sourceSha256": "1e41bdefb99095771572802b2bbe082b2bcc36c7fc8595b3c05f3c03a956d07c",
    "known": [
     "PF000005000305",
@@ -573,6 +620,7 @@
    "zones": 13,
    "needsReview": 1,
    "checked": "2026-12-14",
+   "laterPlans": [],
    "sourceSha256": "e2f44f1409e28f4459043203f1561613a6bf402105548374867b3a38f5c8c65a",
    "known": [
     "PF000005000113",
@@ -595,6 +643,7 @@
    "zones": 2,
    "needsReview": 0,
    "checked": "2026-12-14",
+   "laterPlans": [],
    "sourceSha256": "0ca6e69957ec37a917df9ce41e88be262709d6933a662bbc9f45238974f2d88e",
    "known": [
     "PF000005000120",
@@ -616,6 +665,7 @@
    "zones": 0,
    "needsReview": 0,
    "checked": "2026-12-14",
+   "laterPlans": [],
    "sourceSha256": "4c80273fa27e89e3204f3d8d43c10450442884d9363eac749212f432d1b0007d",
    "known": [
     "PF000005000122"
@@ -635,6 +685,7 @@
    "zones": 1,
    "needsReview": 0,
    "checked": "2026-12-14",
+   "laterPlans": [],
    "sourceSha256": "1a9f6bc1104c9c0b6e03c46d31fc7c464089874018e9764951221ea4192493ff",
    "known": [
     "PF000005000115"
@@ -654,6 +705,7 @@
    "zones": 2,
    "needsReview": 0,
    "checked": "2026-12-14",
+   "laterPlans": [],
    "sourceSha256": "4c1e3a57da4f1665b8661229fb49ab5f48d6ff2e52b38d32d2ce41b915027a88",
    "known": [
     "PF000005000390"
@@ -672,7 +724,15 @@
    "points": 60,
    "zones": 35,
    "needsReview": 2,
-   "checked": "2026-12-14",
+   "checked": "2026-12-15",
+   "laterPlans": [
+    {
+     "book": "PF000002001454",
+     "date": "2026-09-24",
+     "docNo": "府都計1150268006號",
+     "sameAsBase": true
+    }
+   ],
    "sourceSha256": "14daec2c878d7aa57fff28c4b57644cc1d1c7503c74b36399c671e1b4cc72287",
    "known": [
     "PF000005000184",
@@ -713,6 +773,7 @@
    "zones": 3,
    "needsReview": 0,
    "checked": "2026-12-14",
+   "laterPlans": [],
    "sourceSha256": "ce02f4210e82508995137a586b808c8bf8ee96a0eefec34f264a637393a6ebfa",
    "known": [
     "PF000005000172",
@@ -735,6 +796,7 @@
    "zones": 0,
    "needsReview": 0,
    "checked": "2026-12-14",
+   "laterPlans": [],
    "sourceSha256": "fe5da0c592e2b92ec67c750143b0a2166a5fc1005c8c42121c0b149940c08828",
    "known": [
     "PF000005000174"
@@ -754,6 +816,7 @@
    "zones": 1,
    "needsReview": 0,
    "checked": "2026-12-14",
+   "laterPlans": [],
    "sourceSha256": "4965361826326e0440ebc95fdcd03c66b219d35088a80b57d89e9ca8fbf68912",
    "known": [
     "PF000005000527",
@@ -774,6 +837,7 @@
    "zones": 43,
    "needsReview": 2,
    "checked": "2026-12-14",
+   "laterPlans": [],
    "sourceSha256": "1e9e3cfbacb8bf1e01723561e0c13d31df8d01f888543f8f458d794c0ffde852",
    "known": [
     "PF000005000168",
@@ -802,6 +866,7 @@
    "zones": 0,
    "needsReview": 0,
    "checked": "2026-12-14",
+   "laterPlans": [],
    "sourceSha256": "28d1149989362c036762a636b1e6959260d04d279de69c0bbd78012ec8a2188b",
    "known": [
     "PF000005000150",
@@ -822,6 +887,7 @@
    "zones": 0,
    "needsReview": 0,
    "checked": "2026-12-14",
+   "laterPlans": [],
    "sourceSha256": "fc710c62d63f733c7ea0d1420f4fe4c27e4a06e0321cbccb5ee83933e58d3657",
    "known": [
     "PF000005000176"
@@ -841,6 +907,7 @@
    "zones": 1,
    "needsReview": 0,
    "checked": "2026-12-14",
+   "laterPlans": [],
    "sourceSha256": "99690c095c239d5d6506c536a5a793cda7c4f6b1c9212433b389bbf2974774c0",
    "known": [
     "PF000005000526"
@@ -860,6 +927,7 @@
    "zones": 11,
    "needsReview": 0,
    "checked": "2026-12-14",
+   "laterPlans": [],
    "sourceSha256": "068c7b53a0c0fb57f41d81926efb098fd36b31ae7630942336b5de08eb43ba31",
    "known": [
     "PF000005000128",
@@ -882,6 +950,7 @@
    "zones": 1,
    "needsReview": 0,
    "checked": "2026-12-14",
+   "laterPlans": [],
    "sourceSha256": "dd399fc74420d3d673d5dceeac72da689720ba6c361041cf1fe95c786c5015db",
    "known": [
     "PF000005000368"
@@ -901,6 +970,7 @@
    "zones": 1,
    "needsReview": 0,
    "checked": "2026-12-14",
+   "laterPlans": [],
    "sourceSha256": "97290e9f28fe2497bff02fd2c791e8e50c964eb49baeb6911b7879b1c164b7c1",
    "known": [
     "PF000005000129",
@@ -921,6 +991,7 @@
    "zones": 15,
    "needsReview": 1,
    "checked": "2026-12-14",
+   "laterPlans": [],
    "sourceSha256": "a75c60d7e76934ba9800bd61dd26a2eb326bb83688f09c7933589c0f5b34017a",
    "known": [
     "PF000005000357",
@@ -943,6 +1014,7 @@
    "zones": 11,
    "needsReview": 0,
    "checked": "2026-12-14",
+   "laterPlans": [],
    "sourceSha256": "b99fa7aacbd05d0f4f217070eb4e826acee45ef7f6225dd4199322bb03bb32b2",
    "known": [
     "PF000005000087",
@@ -963,6 +1035,7 @@
    "zones": 5,
    "needsReview": 0,
    "checked": "2026-12-14",
+   "laterPlans": [],
    "sourceSha256": "7cd77bcb5fd13fc2c8287cdb3908f1c8a64590d720a91e255b030e1adba4e69b",
    "known": [
     "PF000005000135"
@@ -982,6 +1055,7 @@
    "zones": 8,
    "needsReview": 0,
    "checked": "2026-12-14",
+   "laterPlans": [],
    "sourceSha256": "77aaf8fe795cc416040981e2b0dd289c2e902c4a02ae18253712ee97b9319988",
    "known": [
     "PF000005000134",
@@ -1003,6 +1077,7 @@
    "zones": 7,
    "needsReview": 0,
    "checked": "2026-12-14",
+   "laterPlans": [],
    "sourceSha256": "664b07d4b6752e9809491859d4c7fee6a7f50822e5851d601e949c5266b9351b",
    "known": [
     "PF000005000301",
@@ -1016,16 +1091,18 @@
    "unit": "桃園航空客運園區（大園南港地區）特定區細部計畫 土地使用分區管制要點",
    "file": "nangang-air-passenger.json",
    "base": {
-    "id": "PF000005000499",
-    "date": "2025-08-25",
-    "docNo": "府都計1140235722號"
+    "id": "PF000002001456",
+    "date": "2026-09-24",
+    "docNo": "府都計1150262406號"
    },
    "points": 13,
-   "zones": 0,
+   "zones": 19,
    "needsReview": 0,
-   "checked": "2026-12-14",
-   "sourceSha256": "79b9ee7902d7cb22f2af29a7d2e87d07191047c48d30f40bf0677457833bec03",
+   "checked": "2026-12-15",
+   "laterPlans": [],
+   "sourceSha256": "ddaa10581cd16d8c306899afc7a635cfab00e8ead7ac90b12c122f47ee1f7999",
    "known": [
+    "PF000002001456",
     "PF000005000181",
     "PF000005000284",
     "PF000005000434",
@@ -1046,6 +1123,7 @@
    "zones": 7,
    "needsReview": 0,
    "checked": "2026-12-14",
+   "laterPlans": [],
    "sourceSha256": "b65d1fd04b3857777a4db9fd7fc93c910efeea710afd878b89a38ca3fa0a0b2d",
    "known": [
     "PF000005000254",
@@ -1069,6 +1147,7 @@
    "zones": 2,
    "needsReview": 0,
    "checked": "2026-12-14",
+   "laterPlans": [],
    "sourceSha256": "d68b4c59f371125e40acfa4624cfd20f99cd7454c8ba231f36d859a7f1e4d688",
    "known": [
     "PF000005000009",
@@ -1093,6 +1172,7 @@
    "zones": 3,
    "needsReview": 1,
    "checked": "2026-12-14",
+   "laterPlans": [],
    "sourceSha256": "18b475d3b11023ecf7ae196960ad221c135cb8d12276a8f33b0d36a46bb30aa9",
    "known": [
     "PF000005000010",
@@ -1117,6 +1197,7 @@
    "zones": 14,
    "needsReview": 1,
    "checked": "2026-12-15",
+   "laterPlans": [],
    "sourceSha256": "3c63ac735e19dc87715891ff13fc7f0f66b1c700faf60b072cb40ba0bb1f8f89",
    "known": [
     "PF000005000281",
@@ -1137,6 +1218,7 @@
    "zones": 18,
    "needsReview": 1,
    "checked": "2026-12-14",
+   "laterPlans": [],
    "sourceSha256": "59ed4b2dfb59000e48ef457895d045d8171d21df5b7d1065e3ef0132668ddd82",
    "known": [
     "PF000005000014",
@@ -1161,6 +1243,7 @@
    "zones": 16,
    "needsReview": 0,
    "checked": "2026-12-14",
+   "laterPlans": [],
    "sourceSha256": "bfbc349dc88daa3db0b4e815908c24e30139d24c36f0d731406f626ef2a1fde2",
    "known": [
     "PF000005000248",
@@ -1181,6 +1264,7 @@
    "zones": 2,
    "needsReview": 0,
    "checked": "2026-12-14",
+   "laterPlans": [],
    "sourceSha256": "b498b1fff6180c4a99e2a3922b28a2239653bf3a3eb598f564323b62a533a224",
    "known": [
     "PF000005000252",
@@ -1201,6 +1285,7 @@
    "zones": 9,
    "needsReview": 0,
    "checked": "2026-12-14",
+   "laterPlans": [],
    "sourceSha256": "64d1e3cb67c2f92283bfd68ff816f36f89653342044cd7ccaff1eff39dd9c70a",
    "known": [
     "PF000005000282",
@@ -1222,6 +1307,7 @@
    "zones": 12,
    "needsReview": 0,
    "checked": "2026-12-14",
+   "laterPlans": [],
    "sourceSha256": "1bdcb41860eb25d9fb3d1abc1b0ae22b9b416b36ca540683a1e2625df7971468",
    "known": [
     "PF000005000015",
@@ -1244,6 +1330,7 @@
    "zones": 0,
    "needsReview": 0,
    "checked": "2026-12-14",
+   "laterPlans": [],
    "sourceSha256": "a9709bf4fdb91fb521df28c8b2853be7dbef22a2fa376e52a7e5a81db080ddb7",
    "known": [
     "PF000005000132"
@@ -1263,6 +1350,7 @@
    "zones": 14,
    "needsReview": 0,
    "checked": "2026-12-15",
+   "laterPlans": [],
    "sourceSha256": "28abed72d2842773db57a8b4dd41174cb93fcba4216fa09131f5fa4798274df4",
    "known": [
     "PF000005000131",
@@ -1286,6 +1374,7 @@
    "zones": 10,
    "needsReview": 1,
    "checked": "2026-12-14",
+   "laterPlans": [],
    "sourceSha256": "9ab3cc08fbffcada742680c429e1a968e05168a74f3c2b67146395784cb7773d",
    "known": [
     "PF000005000140",
@@ -1308,6 +1397,7 @@
    "zones": 0,
    "needsReview": 0,
    "checked": "2026-12-15",
+   "laterPlans": [],
    "sourceSha256": "c86c789dbe6ec7488ae7c4b74db937e515426f2d0f9271d18b335f6903e16c96",
    "known": [
     "PF000005000220"
@@ -1327,6 +1417,7 @@
    "zones": 1,
    "needsReview": 0,
    "checked": "2026-12-14",
+   "laterPlans": [],
    "sourceSha256": "114c3d39952a8797cae4217e9be9099d902d1ae587ddf89d6f5825fd91610857",
    "known": [
     "PF000005000218"
@@ -1346,6 +1437,7 @@
    "zones": 9,
    "needsReview": 1,
    "checked": "2026-12-14",
+   "laterPlans": [],
    "sourceSha256": "7e489eb529510f82628688e4a5c89c4626df6a1ff8ac864c597b68fb46a176c9",
    "known": [
     "PF000005000405",
@@ -1367,6 +1459,7 @@
    "zones": 17,
    "needsReview": 2,
    "checked": "2026-12-14",
+   "laterPlans": [],
    "sourceSha256": "0dc9a63e286af0beaa8601246465adb952ebcdac03cf24d679806e595f1f69a1",
    "known": [
     "PF000005000227",
@@ -1389,6 +1482,7 @@
    "zones": 0,
    "needsReview": 0,
    "checked": "2026-12-14",
+   "laterPlans": [],
    "sourceSha256": "e8d97836b83a224bb1c07088493c89f9d1bb5ccf279f427c0b25d4445d0b3359",
    "known": [
     "PF000005000330"
@@ -1408,6 +1502,7 @@
    "zones": 1,
    "needsReview": 0,
    "checked": "2026-12-14",
+   "laterPlans": [],
    "sourceSha256": "c34439a42c1aab4463ad75ac0f27c4a7ad8c45dd7ea6ae4c67247bdb1a6ba82d",
    "known": [
     "PF000005000329",
@@ -1428,6 +1523,7 @@
    "zones": 7,
    "needsReview": 0,
    "checked": "2026-12-14",
+   "laterPlans": [],
    "sourceSha256": "b24901e5cdcb6facd6eb659c2dc3146182a1c491f75f739fc1d6f9c60fd5b75c",
    "known": [
     "PF000005000232",
@@ -1452,6 +1548,7 @@
    "zones": 2,
    "needsReview": 0,
    "checked": "2026-12-14",
+   "laterPlans": [],
    "sourceSha256": "c19f959ab6207202a5ab0a2b0d677f83bc1523b7919b77b26bbab1fab8fd142c",
    "known": [
     "PF000005000235"
@@ -1471,6 +1568,7 @@
    "zones": 1,
    "needsReview": 0,
    "checked": "2026-12-14",
+   "laterPlans": [],
    "sourceSha256": "0d66812ceba28cb757cd4fddaeb1873d492545923d100c9b296d2e5900a74e6d",
    "known": [
     "PF000005000391"
@@ -1490,6 +1588,7 @@
    "zones": 1,
    "needsReview": 0,
    "checked": "2026-12-14",
+   "laterPlans": [],
    "sourceSha256": "1e2f6105bc5b80978e24211508789df7a5710abfaff1d68e6765601ef40c5da4",
    "known": [
     "PF000005000238"
@@ -1498,19 +1597,21 @@
   },
   "xiaowulai": {
    "area": "小烏來風景特定區計畫",
-   "unit": "小烏來風景特定區計畫 土地使用分區管制要點",
+   "unit": "小烏來風景特定區細部計畫 土地使用分區管制要點",
    "file": "xiaowulai.json",
    "base": {
-    "id": "PF000005000262",
-    "date": "2005-09-22",
-    "docNo": "府城鄉09402536981號"
+    "id": "PF000002001244",
+    "date": "2023-02-06",
+    "docNo": "府都計1120010326號"
    },
-   "points": 24,
+   "points": 28,
    "zones": 18,
    "needsReview": 1,
    "checked": "2026-12-15",
-   "sourceSha256": "6afde8842658967056028a5fbe95561cd8a115b8a487729f654960cae6148659",
+   "laterPlans": [],
+   "sourceSha256": "be0b205bc02caea2184d916ebdb90569c6297340332da333317e521f36a1c066",
    "known": [
+    "PF000002001244",
     "PF000005000221",
     "PF000005000222",
     "PF000005000261",
@@ -1531,6 +1632,7 @@
    "zones": 12,
    "needsReview": 0,
    "checked": "2026-12-14",
+   "laterPlans": [],
    "sourceSha256": "4f6bb5fd1014e050e3368e73907333cb5dc7a0b7f1ef853ebc31e35b1cadba87",
    "known": [
     "PF000005000346",
@@ -1551,6 +1653,7 @@
    "zones": 14,
    "needsReview": 0,
    "checked": "2026-12-14",
+   "laterPlans": [],
    "sourceSha256": "7d5974f9cd5f1b656cca3475b798c7a9d30e655419dab6446f467b650c2dfc96",
    "known": [
     "PF000005000062",
@@ -1572,6 +1675,7 @@
    "zones": 0,
    "needsReview": 0,
    "checked": "2026-12-14",
+   "laterPlans": [],
    "sourceSha256": "f7b012252f93be0d5e6018b841a3ddf5282e3134101c8bd5095be0ed453d9d52",
    "known": [
     "PF000005000124",
@@ -1592,8 +1696,9 @@
    },
    "points": 8,
    "zones": 2,
-   "needsReview": 0,
+   "needsReview": 1,
    "checked": "2026-12-15",
+   "laterPlans": [],
    "sourceSha256": "b37d7bdbc2944ef859fb6f6d52bcd20de0aad75201e2ada2c596aa341e88935d",
    "known": [
     "PF000005000216",
@@ -1614,6 +1719,7 @@
    "zones": 1,
    "needsReview": 0,
    "checked": "2026-12-14",
+   "laterPlans": [],
    "sourceSha256": "61efe7e147fe07413cb3986bb1015c2bb2eac0074668fc17b6a43e1d6281e226",
    "known": [
     "PF000005000481"
@@ -1633,6 +1739,7 @@
    "zones": 4,
    "needsReview": 0,
    "checked": "2026-12-14",
+   "laterPlans": [],
    "sourceSha256": "07ac8e61f9233bccb237339c6fce639427163f365aa6317402591f3723c6e542",
    "known": [
     "PF000005000060"
@@ -1652,6 +1759,7 @@
    "zones": 0,
    "needsReview": 0,
    "checked": "2026-12-14",
+   "laterPlans": [],
    "sourceSha256": "8ab67b5c1d47ec083b14fb87e59743863d3f1082308af871e6b1b0eaac143afa",
    "known": [
     "PF000005000067"
@@ -1671,6 +1779,7 @@
    "zones": 1,
    "needsReview": 0,
    "checked": "2026-12-14",
+   "laterPlans": [],
    "sourceSha256": "5e133ff922c1c9dfa85545c30e9a401e7755f34cad50ccffee910b25fc6777ce",
    "known": [
     "PF000005000355"
@@ -1690,6 +1799,7 @@
    "zones": 5,
    "needsReview": 0,
    "checked": "2026-12-14",
+   "laterPlans": [],
    "sourceSha256": "58434c394e7050c5ecb10232d39586422f75e987d4c0076295b5d824e2bf54fa",
    "known": [
     "PF000005000476"
@@ -1709,6 +1819,7 @@
    "zones": 13,
    "needsReview": 1,
    "checked": "2026-12-14",
+   "laterPlans": [],
    "sourceSha256": "c40b875f0bed749b7b5c93f51ca5ddfc88ca5317e21709c35449975cbc743518",
    "known": [
     "PF000005000354",
@@ -1731,6 +1842,7 @@
    "zones": 7,
    "needsReview": 0,
    "checked": "2026-12-14",
+   "laterPlans": [],
    "sourceSha256": "ca30b5e2729761d50460e7e8cef87e9a61a95e8b6a6baf02f9aecac562da9c93",
    "known": [
     "PF000005000407",
@@ -1751,6 +1863,7 @@
    "zones": 3,
    "needsReview": 0,
    "checked": "2026-12-14",
+   "laterPlans": [],
    "sourceSha256": "956969e9d56b0982f34468650a5981200493c63379705aab01ed12fe332d68fd",
    "known": [
     "PF000005000200",
@@ -1771,6 +1884,7 @@
    "zones": 2,
    "needsReview": 0,
    "checked": "2026-12-14",
+   "laterPlans": [],
    "sourceSha256": "4f788d63846bca04c7816507757c535910e8ec2d59b8991565d5041a7cea0614",
    "known": [
     "PF000005000340"
@@ -1790,6 +1904,7 @@
    "zones": 4,
    "needsReview": 0,
    "checked": "2026-12-14",
+   "laterPlans": [],
    "sourceSha256": "e90392a1748f12d82d9443882fac540f52b4a87afbeae97ce2ddc88ebae4fe4b",
    "known": [
     "PF000005000202",
@@ -1810,6 +1925,7 @@
    "zones": 3,
    "needsReview": 0,
    "checked": "2026-12-14",
+   "laterPlans": [],
    "sourceSha256": "a6666cad883896135450862a4b02645b1e46c8b2a2b0315705971643377cbd35",
    "known": [
     "PF000005000210",
@@ -1831,6 +1947,7 @@
    "zones": 18,
    "needsReview": 1,
    "checked": "2026-12-15",
+   "laterPlans": [],
    "sourceSha256": "ca119b64b0025b8698158ccd13ca5f7b0b055578ab2380ae6d34403eb5436bc4",
    "known": [
     "PF000005000213",
@@ -1855,6 +1972,7 @@
    "zones": 8,
    "needsReview": 0,
    "checked": "2026-12-15",
+   "laterPlans": [],
    "sourceSha256": "e568fb8481d9838e4d7a8f3855e29f204f4a00367addd3c5310851defa1625e8",
    "known": [
     "PF000005000199",
@@ -1876,6 +1994,7 @@
    "zones": 1,
    "needsReview": 0,
    "checked": "2026-12-14",
+   "laterPlans": [],
    "sourceSha256": "5bbb3a3b3964e9e3727e9ef269764d2727a87d9274e85cbcf316c20e7b7eaf94",
    "known": [
     "PF000005000389",
@@ -1896,6 +2015,7 @@
    "zones": 7,
    "needsReview": 0,
    "checked": "2026-12-15",
+   "laterPlans": [],
    "sourceSha256": "f0e2b2b7b8d445342a8a7b8b10f3dc9b90944be3f45209b1792c1d97df3e96fc",
    "known": [
     "PF000005000199",
@@ -1917,6 +2037,7 @@
    "zones": 11,
    "needsReview": 1,
    "checked": "2026-12-14",
+   "laterPlans": [],
    "sourceSha256": "dd62ca87793207552d3947af4eea58f4f245035ef8ecb56ba74c73980f8834f7",
    "known": [
     "PF000005000406",
@@ -1937,6 +2058,7 @@
    "zones": 22,
    "needsReview": 2,
    "checked": "2026-12-14",
+   "laterPlans": [],
    "sourceSha256": "ec7113f103cfb48e343caf8d4e9b59a534fdcf64b8a5fa968b7c9de856b8abe7",
    "known": [
     "PF000005000041",
@@ -1971,6 +2093,7 @@
    "zones": 3,
    "needsReview": 0,
    "checked": "2026-12-14",
+   "laterPlans": [],
    "sourceSha256": "2a353cb88710ec9bfb2338ceedae8408c182c6c5f63ee076b53e547f0b9a3d34",
    "known": [
     "PF000005000451"
@@ -1990,6 +2113,7 @@
    "zones": 2,
    "needsReview": 0,
    "checked": "2026-12-14",
+   "laterPlans": [],
    "sourceSha256": "5e274c9368519f865a6a26f1c544cb2f35a413732dc93f87a861ed15804cf0d3",
    "known": [
     "PF000005000408"
@@ -2009,6 +2133,7 @@
    "zones": 2,
    "needsReview": 1,
    "checked": "2026-12-14",
+   "laterPlans": [],
    "sourceSha256": "f6f27304396058fa9b132ef1329e75fb6ea296cc1a8ddb3b9d6779e568d6289e",
    "known": [
     "PF000005000031",
@@ -2031,6 +2156,7 @@
    "zones": 2,
    "needsReview": 0,
    "checked": "2026-12-14",
+   "laterPlans": [],
    "sourceSha256": "305ee75362d906b38fef9824c7adbe5b4d92b20cbd524018b2789b3132c2abea",
    "known": [
     "PF000005000479"
@@ -2050,6 +2176,7 @@
    "zones": 14,
    "needsReview": 1,
    "checked": "2026-12-14",
+   "laterPlans": [],
    "sourceSha256": "f9826009e071154203348d6a369745878a74ddd07ab33bcf13ff9d0fe4e5dadf",
    "known": [
     "PF000005000358",
@@ -2072,6 +2199,7 @@
    "zones": 1,
    "needsReview": 2,
    "checked": "2026-12-14",
+   "laterPlans": [],
    "sourceSha256": "4654b03185d63995471cbf45bf37aa24c4e2a7ce8618eb9cc238e1f0c827f670",
    "known": [
     "PF000005000393",
@@ -2098,6 +2226,7 @@
    "zones": 1,
    "needsReview": 0,
    "checked": "2026-12-14",
+   "laterPlans": [],
    "sourceSha256": "a618555bdbb7dd2a31a6c0a826738182708a47fbe8fbabc01f82e9a01a564229",
    "known": [
     "PF000005000409"
@@ -2117,6 +2246,7 @@
    "zones": 2,
    "needsReview": 1,
    "checked": "2026-12-15",
+   "laterPlans": [],
    "sourceSha256": "3a59323d041656b99f52f9d1f0aecb1f7c5c7ddca97fc997e716192b4c84b8dc",
    "known": [
     "PF000005000029",
@@ -2138,6 +2268,7 @@
    "zones": 5,
    "needsReview": 1,
    "checked": "2026-12-14",
+   "laterPlans": [],
    "sourceSha256": "1c173bee65017e93c75aee49f28c2fe2b28f10de3baf3f16c74925244901c1ff",
    "known": [
     "PF000005000464",
@@ -2159,6 +2290,7 @@
    "zones": 2,
    "needsReview": 0,
    "checked": "2026-12-14",
+   "laterPlans": [],
    "sourceSha256": "a438a72702c8a8273da657c7e5adb4473b7d563fe7aad9f81265a2a36a49a644",
    "known": [
     "PF000005000351",
@@ -2179,6 +2311,7 @@
    "zones": 15,
    "needsReview": 0,
    "checked": "2026-12-14",
+   "laterPlans": [],
    "sourceSha256": "f17729aa2732e2b16cfcd50b1e51b7e2950056cde605f8a647fb95bbad051281",
    "known": [
     "PF000005000089",
@@ -2201,6 +2334,7 @@
    "zones": 0,
    "needsReview": 0,
    "checked": "2026-12-14",
+   "laterPlans": [],
    "sourceSha256": "f3fde4025d8e2d39cd4292ed2f2a9f308a6c9e9fa4bb834eb36bda7a0453c570",
    "known": [
     "PF000005000401"
@@ -2220,6 +2354,7 @@
    "zones": 3,
    "needsReview": 1,
    "checked": "2026-12-14",
+   "laterPlans": [],
    "sourceSha256": "03008b55812160935219ba15aaa550d692b7c927476e564070b7e12707410a2d",
    "known": [
     "PF000005000094",
@@ -2241,6 +2376,7 @@
    "zones": 16,
    "needsReview": 2,
    "checked": "2026-12-14",
+   "laterPlans": [],
    "sourceSha256": "cf45eb3f3f2f00b2304a64313d8856432a3e903db6e97d5b521a80ccb443ce3f",
    "known": [
     "PF000005000095",
