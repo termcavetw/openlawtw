@@ -24,7 +24,7 @@ for(const [id,source] of Object.entries(provenance.sources).filter(([,source])=>
 }
 const counts=await loadRulingCounts();assert.equal(calls,4);
 assert(!requests.some(url=>/\/(related|ruling-heads|rulings)-/.test(url)),'Reading laws and counts does not fetch ruling summaries or bodies');
-assert(manifest.rulingCounts.bytes<64*1024,'Keep the shared count table below 64 KiB');
+assert(manifest.rulingCounts.bytes<96*1024,'Keep the shared count table below 96 KiB (about 58 bytes a law, 1,127 laws in 2026-12)');
 assert.equal(Object.keys(counts).length,Object.keys(manifest.laws).length);
 for(const id of Object.keys(manifest.laws)){
  const records=archive.items.filter(r=>r.refs.some(ref=>ref.law===id));
