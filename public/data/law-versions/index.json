@@ -1739,7 +1739,7 @@
    "current": "2026-11-04",
    "unknownEffective": 0,
    "unsplit": 0,
-   "bytes": 2248321
+   "bytes": 2250130
   },
   "J0030043": {
    "name": "工廠管理輔導法",
@@ -2010,12 +2010,12 @@
    "region": "中央",
    "source": "https://law.moj.gov.tw/LawClass/LawOldVerList.aspx?pcode=J0130041",
    "file": "J0130041.json",
-   "versions": 13,
+   "versions": 14,
    "oldest": "2010-04-30",
-   "current": "2026-03-11",
+   "current": "2026-11-30",
    "unknownEffective": 0,
    "unsplit": 0,
-   "bytes": 190082
+   "bytes": 207255
   },
   "J0130042": {
    "name": "設置再生能源設施免請領雜項執照標準",
@@ -2844,6 +2844,222 @@
    "unknownEffective": 0,
    "unsplit": 0,
    "bytes": 50602
+  },
+  "南投縣-FL021920": {
+   "name": "南投縣建築物設備繳納代金及管理使用自治條例",
+   "region": "南投縣",
+   "source": "https://glrs.nantou.gov.tw/glrsout/LawContentHistoryList.aspx?id=FL021920",
+   "file": "南投縣-FL021920.json",
+   "versions": 1,
+   "oldest": "2007-07-20",
+   "current": "2007-07-20",
+   "unknownEffective": 0,
+   "unsplit": 0,
+   "bytes": 5936
+  },
+  "南投縣-FL034563": {
+   "name": "南投縣興辦公共工程拆遷建築改良物補償及獎勵辦法",
+   "region": "南投縣",
+   "source": "https://glrs.nantou.gov.tw/glrsout/LawContentHistoryList.aspx?id=FL034563",
+   "file": "南投縣-FL034563.json",
+   "versions": 1,
+   "oldest": "2020-03-09",
+   "current": "2020-03-09",
+   "unknownEffective": 0,
+   "unsplit": 0,
+   "bytes": 10807
+  },
+  "南投縣-FL036748": {
+   "name": "南投縣建築物施工中損毀鄰房事件自治條例",
+   "region": "南投縣",
+   "source": "https://glrs.nantou.gov.tw/glrsout/LawContentHistoryList.aspx?id=FL036748",
+   "file": "南投縣-FL036748.json",
+   "versions": 1,
+   "oldest": "2014-12-04",
+   "current": "2014-12-04",
+   "unknownEffective": 0,
+   "unsplit": 0,
+   "bytes": 10265
+  },
+  "南投縣-FL037320": {
+   "name": "南投縣建築物施工中管制要點",
+   "region": "南投縣",
+   "source": "https://glrs.nantou.gov.tw/glrsout/LawContentHistoryList.aspx?id=FL037320",
+   "file": "南投縣-FL037320.json",
+   "versions": 1,
+   "oldest": "2019-07-15",
+   "current": "2019-07-15",
+   "unknownEffective": 1,
+   "unsplit": 0,
+   "bytes": 18268
+  },
+  "南投縣-FL038131": {
+   "name": "南投縣非平屋頂建築物之管理及限制高度管制原則",
+   "region": "南投縣",
+   "source": "https://glrs.nantou.gov.tw/glrsout/LawContentHistoryList.aspx?id=FL038131",
+   "file": "南投縣-FL038131.json",
+   "versions": 1,
+   "oldest": null,
+   "current": null,
+   "unknownEffective": 1,
+   "unsplit": 0,
+   "bytes": 2381
+  },
+  "南投縣-FL044609": {
+   "name": "南投縣都市計畫住宅區一般旅館設置審查自治條例",
+   "region": "南投縣",
+   "source": "https://glrs.nantou.gov.tw/glrsout/LawContentHistoryList.aspx?id=FL044609",
+   "file": "南投縣-FL044609.json",
+   "versions": 1,
+   "oldest": null,
+   "current": null,
+   "unknownEffective": 1,
+   "unsplit": 0,
+   "bytes": 5206
+  },
+  "南投縣-FL046792": {
+   "name": "南投縣違章建築申請補辦建築執照自治條例",
+   "region": "南投縣",
+   "source": "https://glrs.nantou.gov.tw/glrsout/LawContentHistoryList.aspx?id=FL046792",
+   "file": "南投縣-FL046792.json",
+   "versions": 1,
+   "oldest": null,
+   "current": null,
+   "unknownEffective": 1,
+   "unsplit": 0,
+   "bytes": 5520
+  },
+  "南投縣-FL050649": {
+   "name": "南投縣一定規模以下建築物免辦理變更使用執照認定標準",
+   "region": "南投縣",
+   "source": "https://glrs.nantou.gov.tw/glrsout/LawContentHistoryList.aspx?id=FL050649",
+   "file": "南投縣-FL050649.json",
+   "versions": 1,
+   "oldest": "2025-10-14",
+   "current": "2025-10-14",
+   "unknownEffective": 0,
+   "unsplit": 0,
+   "bytes": 10486
+  },
+  "南投縣-FL053313": {
+   "name": "南投縣政府違章建築處理計畫",
+   "region": "南投縣",
+   "source": "https://glrs.nantou.gov.tw/glrsout/LawContentHistoryList.aspx?id=FL053313",
+   "file": "南投縣-FL053313.json",
+   "versions": 1,
+   "oldest": null,
+   "current": null,
+   "unknownEffective": 1,
+   "unsplit": 0,
+   "bytes": 7501
+  },
+  "南投縣-FL053769": {
+   "name": "南投縣都市更新地區及更新單元劃定準則",
+   "region": "南投縣",
+   "source": "https://glrs.nantou.gov.tw/glrsout/LawContentHistoryList.aspx?id=FL053769",
+   "file": "南投縣-FL053769.json",
+   "versions": 1,
+   "oldest": null,
+   "current": null,
+   "unknownEffective": 1,
+   "unsplit": 0,
+   "bytes": 7483
+  },
+  "南投縣-GL000020": {
+   "name": "南投縣簡化實施都市計畫以外地區建築管理辦法",
+   "region": "南投縣",
+   "source": "https://glrs.nantou.gov.tw/glrsout/LawContentHistoryList.aspx?id=GL000020",
+   "file": "南投縣-GL000020.json",
+   "versions": 1,
+   "oldest": "2023-11-17",
+   "current": "2023-11-17",
+   "unknownEffective": 0,
+   "unsplit": 0,
+   "bytes": 5272
+  },
+  "南投縣-GL000127": {
+   "name": "南投縣辦理申請農業用地作農業設施容許使用審查作業要點",
+   "region": "南投縣",
+   "source": "https://glrs.nantou.gov.tw/glrsout/LawContentHistoryList.aspx?id=GL000127",
+   "file": "南投縣-GL000127.json",
+   "versions": 1,
+   "oldest": "2020-04-22",
+   "current": "2020-04-22",
+   "unknownEffective": 1,
+   "unsplit": 0,
+   "bytes": 12915
+  },
+  "南投縣-GL000179": {
+   "name": "南投縣營建工程賸餘土石方處理及資源堆置處理場設置管理自治條例",
+   "region": "南投縣",
+   "source": "https://glrs.nantou.gov.tw/glrsout/LawContentHistoryList.aspx?id=GL000179",
+   "file": "南投縣-GL000179.json",
+   "versions": 1,
+   "oldest": null,
+   "current": null,
+   "unknownEffective": 1,
+   "unsplit": 0,
+   "bytes": 36373
+  },
+  "南投縣-GL000181": {
+   "name": "南投縣容積移轉審查許可作業要點",
+   "region": "南投縣",
+   "source": "https://glrs.nantou.gov.tw/glrsout/LawContentHistoryList.aspx?id=GL000181",
+   "file": "南投縣-GL000181.json",
+   "versions": 1,
+   "oldest": "2023-08-22",
+   "current": "2023-08-22",
+   "unknownEffective": 1,
+   "unsplit": 0,
+   "bytes": 13650
+  },
+  "南投縣-GL000257": {
+   "name": "南投縣國道六號交流道路段及省縣道交會處大型廣告物擴大禁建自治條例",
+   "region": "南投縣",
+   "source": "https://glrs.nantou.gov.tw/glrsout/LawContentHistoryList.aspx?id=GL000257",
+   "file": "南投縣-GL000257.json",
+   "versions": 1,
+   "oldest": null,
+   "current": null,
+   "unknownEffective": 1,
+   "unsplit": 0,
+   "bytes": 3605
+  },
+  "南投縣-GL000497": {
+   "name": "南投縣建築工程申報勘驗作業辦法",
+   "region": "南投縣",
+   "source": "https://glrs.nantou.gov.tw/glrsout/LawContentHistoryList.aspx?id=GL000497",
+   "file": "南投縣-GL000497.json",
+   "versions": 1,
+   "oldest": null,
+   "current": null,
+   "unknownEffective": 1,
+   "unsplit": 0,
+   "bytes": 3549
+  },
+  "南投縣-GL000652": {
+   "name": "南投縣建築物室內裝修審核及查驗作業事項規範",
+   "region": "南投縣",
+   "source": "https://glrs.nantou.gov.tw/glrsout/LawContentHistoryList.aspx?id=GL000652",
+   "file": "南投縣-GL000652.json",
+   "versions": 1,
+   "oldest": "2025-07-31",
+   "current": "2025-07-31",
+   "unknownEffective": 1,
+   "unsplit": 0,
+   "bytes": 10144
+  },
+  "南投縣-GL000696": {
+   "name": "南投縣免辦建築執照建築物或雜項工作物處理原則",
+   "region": "南投縣",
+   "source": "https://glrs.nantou.gov.tw/glrsout/LawContentHistoryList.aspx?id=GL000696",
+   "file": "南投縣-GL000696.json",
+   "versions": 1,
+   "oldest": "2026-08-26",
+   "current": "2026-08-26",
+   "unknownEffective": 1,
+   "unsplit": 0,
+   "bytes": 3388
   },
   "嘉義市-FL022468": {
    "name": "嘉義市畸零地使用規則",
@@ -9762,12 +9978,12 @@
    "region": "金門縣",
    "source": "https://law.kinmen.gov.tw/LawContentHistoryList.aspx?id=FL030823",
    "file": "金門縣-FL030823.json",
-   "versions": 2,
+   "versions": 3,
    "oldest": "2004-08-05",
-   "current": "2015-01-16",
+   "current": "2026-12-08",
    "unknownEffective": 0,
    "unsplit": 0,
-   "bytes": 25715
+   "bytes": 36577
   },
   "金門縣-FL030826": {
    "name": "金門縣建築工程施工中管制規則",
@@ -10508,10 +10724,10 @@
    "file": "高雄市-GL000627.json",
    "versions": 10,
    "oldest": "2013-01-14",
-   "current": "2026-06-01",
+   "current": "2026-12-03",
    "unknownEffective": 0,
    "unsplit": 0,
-   "bytes": 150952
+   "bytes": 137624
   },
   "高雄市-GL000637": {
    "name": "高雄市都市設計審議許可案件變更設計作業要點",
