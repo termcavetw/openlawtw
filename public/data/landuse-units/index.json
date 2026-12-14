@@ -26,6 +26,27 @@
    ],
    "ocrUnchecked": 0
   },
+  "bade-danan-commercial": {
+   "area": "八德(大湳地區)都市計畫",
+   "unit": "八德（大湳地區）都市計畫（原住宅區變更為工商綜合專用區、生態綠地）細部計畫 土地使用分區管制要點",
+   "file": "bade-danan-commercial.json",
+   "base": {
+    "id": "PF000005000313",
+    "date": "2019-01-30",
+    "docNo": "府都綜1080016630號"
+   },
+   "points": 10,
+   "zones": 3,
+   "needsReview": 0,
+   "checked": "2026-12-15",
+   "sourceSha256": "ac66ed4e877d505879bb36229a1b4846fece6ed4259c39f27d9ef0111c61a78a",
+   "known": [
+    "PF000005000004",
+    "PF000005000053",
+    "PF000005000313"
+   ],
+   "ocrUnchecked": 0
+  },
   "bade-danan-detail": {
    "area": "八德(大湳地區)都市計畫",
    "unit": "八德（大湳地區）細部計畫 土地使用分區管制要點（全區通用）",
@@ -166,6 +187,7 @@
    "sourceSha256": "8c8c1d41f6d26ed613e5b3496921253374640f385f47c18695e7c54579e51b2b",
    "known": [
     "PF000005000224",
+    "PF000005000226",
     "PF000005000288",
     "PF000005000475"
    ],
@@ -331,6 +353,28 @@
     "PF000005000523"
    ],
    "ocrUnchecked": 3
+  },
+  "daxi": {
+   "area": "大溪都市計畫",
+   "unit": "大溪都市計畫 土地使用分區管制要點（主要計畫，全區通用）",
+   "file": "daxi.json",
+   "base": {
+    "id": "PF000005000473",
+    "date": "2018-08-23",
+    "docNo": "府都計1070187718號"
+   },
+   "points": 20,
+   "zones": 13,
+   "needsReview": 0,
+   "checked": "2026-12-15",
+   "sourceSha256": "5726ba98aa2cb37a91011d02ec0d067cf7216b9b9740156bb6edef79ad8dc7eb",
+   "known": [
+    "PF000005000074",
+    "PF000005000075",
+    "PF000005000260",
+    "PF000005000473"
+   ],
+   "ocrUnchecked": 0
   },
   "dayuan-guolin-greenline": {
    "area": "大園(菓林地區)都市計畫",
@@ -1060,6 +1104,26 @@
    ],
    "ocrUnchecked": 0
   },
+  "nankan-luzhu-guishan": {
+   "area": "南崁地區都市計畫",
+   "unit": "南崁地區都市計畫（部分蘆竹鄉及龜山鄉地區）細部計畫 土地使用分區管制要點",
+   "file": "nankan-luzhu-guishan.json",
+   "base": {
+    "id": "PF000005000326",
+    "date": "2019-01-29",
+    "docNo": "府都綜1070328046號"
+   },
+   "points": 10,
+   "zones": 14,
+   "needsReview": 1,
+   "checked": "2026-12-15",
+   "sourceSha256": "3c63ac735e19dc87715891ff13fc7f0f66b1c700faf60b072cb40ba0bb1f8f89",
+   "known": [
+    "PF000005000281",
+    "PF000005000326"
+   ],
+   "ocrUnchecked": 1
+  },
   "nankan-north-freeway": {
    "area": "南崁地區都市計畫",
    "unit": "南崁地區都市計畫（高速公路北側地區）細部計畫 土地使用分區管制要點",
@@ -1186,6 +1250,29 @@
    ],
    "ocrUnchecked": 0
   },
+  "pingzhen-shanziding": {
+   "area": "平鎮(山子頂地區)都市計畫",
+   "unit": "平鎮（山子頂地區）都市計畫 土地使用分區管制要點（主要計畫，全區通用）",
+   "file": "pingzhen-shanziding.json",
+   "base": {
+    "id": "PF000005000452",
+    "date": "2017-11-28",
+    "docNo": "府都計1060266382號"
+   },
+   "points": 22,
+   "zones": 14,
+   "needsReview": 0,
+   "checked": "2026-12-15",
+   "sourceSha256": "28abed72d2842773db57a8b4dd41174cb93fcba4216fa09131f5fa4798274df4",
+   "known": [
+    "PF000005000131",
+    "PF000005000132",
+    "PF000005000267",
+    "PF000005000268",
+    "PF000005000452"
+   ],
+   "ocrUnchecked": 0
+  },
   "shimen-detail": {
    "area": "石門都市計畫",
    "unit": "石門細部計畫 土地使用分區管制要點",
@@ -1205,6 +1292,25 @@
     "PF000005000272",
     "PF000005000455",
     "PF000005000472"
+   ],
+   "ocrUnchecked": 0
+  },
+  "shimen-reservoir-tunnel": {
+   "area": "石門水庫水源特定區計畫",
+   "unit": "石門水庫水源特定區計畫（部分分區兼供水利事業使用，防淤隧道）土地使用分區管制要點",
+   "file": "shimen-reservoir-tunnel.json",
+   "base": {
+    "id": "PF000005000220",
+    "date": "2017-03-31",
+    "docNo": "府都計1060051006號"
+   },
+   "points": 4,
+   "zones": 0,
+   "needsReview": 0,
+   "checked": "2026-12-15",
+   "sourceSha256": "c86c789dbe6ec7488ae7c4b74db937e515426f2d0f9271d18b335f6903e16c96",
+   "known": [
+    "PF000005000220"
    ],
    "ocrUnchecked": 0
   },
@@ -1390,6 +1496,28 @@
    ],
    "ocrUnchecked": 0
   },
+  "xiaowulai": {
+   "area": "小烏來風景特定區計畫",
+   "unit": "小烏來風景特定區計畫 土地使用分區管制要點",
+   "file": "xiaowulai.json",
+   "base": {
+    "id": "PF000005000262",
+    "date": "2005-09-22",
+    "docNo": "府城鄉09402536981號"
+   },
+   "points": 24,
+   "zones": 18,
+   "needsReview": 1,
+   "checked": "2026-12-15",
+   "sourceSha256": "6afde8842658967056028a5fbe95561cd8a115b8a487729f654960cae6148659",
+   "known": [
+    "PF000005000221",
+    "PF000005000222",
+    "PF000005000261",
+    "PF000005000262"
+   ],
+   "ocrUnchecked": 0
+  },
   "xinwu": {
    "area": "新屋都市計畫",
    "unit": "新屋細部計畫 土地使用分區管制要點",
@@ -1452,6 +1580,26 @@
     "PF000005000503"
    ],
    "ocrUnchecked": 1
+  },
+  "yangmei-ic": {
+   "area": "楊梅都市計畫",
+   "unit": "高速公路楊梅交流道附近特定區計畫 土地使用分區管制要點",
+   "file": "yangmei-ic.json",
+   "base": {
+    "id": "PF000005000217",
+    "date": "2008-05-09",
+    "docNo": "府城規0970140809號"
+   },
+   "points": 8,
+   "zones": 2,
+   "needsReview": 0,
+   "checked": "2026-12-15",
+   "sourceSha256": "b37d7bdbc2944ef859fb6f6d52bcd20de0aad75201e2ada2c596aa341e88935d",
+   "known": [
+    "PF000005000216",
+    "PF000005000217"
+   ],
+   "ocrUnchecked": 0
   },
   "yangmei-medical": {
    "area": "楊梅都市計畫",
@@ -1670,6 +1818,51 @@
    ],
    "ocrUnchecked": 0
   },
+  "zhongli-ic-main": {
+   "area": "高速公路中壢及內壢交流道附近特定區計畫",
+   "unit": "高速公路中壢及內壢交流道附近特定區計畫 土地使用分區管制要點（主要計畫，全區通用）",
+   "file": "zhongli-ic-main.json",
+   "base": {
+    "id": "PF000005000287",
+    "date": "2006-06-23",
+    "docNo": "府城鄉0950175656號"
+   },
+   "points": 20,
+   "zones": 18,
+   "needsReview": 1,
+   "checked": "2026-12-15",
+   "sourceSha256": "ca119b64b0025b8698158ccd13ca5f7b0b055578ab2380ae6d34403eb5436bc4",
+   "known": [
+    "PF000005000213",
+    "PF000005000286",
+    "PF000005000287",
+    "PF000005000318",
+    "PF000005000335",
+    "PF000005000365"
+   ],
+   "ocrUnchecked": 0
+  },
+  "zhongli-ic-shuanglianpo": {
+   "area": "高速公路中壢及內壢交流道附近特定區計畫",
+   "unit": "高速公路中壢及內壢交流道附近特定區計畫（雙連坡附近地區）細部計畫 土地使用分區管制要點",
+   "file": "zhongli-ic-shuanglianpo.json",
+   "base": {
+    "id": "PF000005000343",
+    "date": "2020-06-29",
+    "docNo": "府都計1090140941號"
+   },
+   "points": 10,
+   "zones": 8,
+   "needsReview": 0,
+   "checked": "2026-12-15",
+   "sourceSha256": "e568fb8481d9838e4d7a8f3855e29f204f4a00367addd3c5310851defa1625e8",
+   "known": [
+    "PF000005000199",
+    "PF000005000211",
+    "PF000005000343"
+   ],
+   "ocrUnchecked": 0
+  },
   "zhongli-ic-tra-underground": {
    "area": "高速公路中壢及內壢交流道附近特定區計畫",
    "unit": "高速公路中壢及內壢交流道附近特定區計畫（臺鐵都會區捷運化桃園段地下化建設計畫車站周邊及沿線地區）細部計畫 土地使用分區管制要點",
@@ -1687,6 +1880,27 @@
    "known": [
     "PF000005000389",
     "PF000005000403"
+   ],
+   "ocrUnchecked": 0
+  },
+  "zhongli-ic-xingnan": {
+   "area": "高速公路中壢及內壢交流道附近特定區計畫",
+   "unit": "高速公路中壢及內壢交流道附近特定區計畫（興南國中附近地區）細部計畫 土地使用分區管制要點",
+   "file": "zhongli-ic-xingnan.json",
+   "base": {
+    "id": "PF000005000344",
+    "date": "2020-06-29",
+    "docNo": "府都計1090140941號"
+   },
+   "points": 9,
+   "zones": 7,
+   "needsReview": 0,
+   "checked": "2026-12-15",
+   "sourceSha256": "f0e2b2b7b8d445342a8a7b8b10f3dc9b90944be3f45209b1792c1d97df3e96fc",
+   "known": [
+    "PF000005000199",
+    "PF000005000203",
+    "PF000005000344"
    ],
    "ocrUnchecked": 0
   },
@@ -1887,6 +2101,27 @@
    "sourceSha256": "a618555bdbb7dd2a31a6c0a826738182708a47fbe8fbabc01f82e9a01a564229",
    "known": [
     "PF000005000409"
+   ],
+   "ocrUnchecked": 0
+  },
+  "zhongli-pingzhen-xinjie": {
+   "area": "中壢平鎮都市計畫",
+   "unit": "中壢平鎮都市擴大修訂計畫（新街國小西北側住宅區）細部計畫 土地使用分區管制與都市設計管制要點",
+   "file": "zhongli-pingzhen-xinjie.json",
+   "base": {
+    "id": "PF000005000045",
+    "date": "2014-07-02",
+    "docNo": "府城都1030153143號"
+   },
+   "points": 14,
+   "zones": 2,
+   "needsReview": 1,
+   "checked": "2026-12-15",
+   "sourceSha256": "3a59323d041656b99f52f9d1f0aecb1f7c5c7ddca97fc997e716192b4c84b8dc",
+   "known": [
+    "PF000005000029",
+    "PF000005000045",
+    "PF000005000339"
    ],
    "ocrUnchecked": 0
   },

@@ -8,6 +8,9 @@ OUT = ROOT / 'public/data/landuse-units'
 spec = importlib.util.spec_from_file_location('builder', ROOT / 'scripts/build-landuse-units.py')
 builder = importlib.util.module_from_spec(spec)
 spec.loader.exec_module(builder)
+spec = importlib.util.spec_from_file_location('column', ROOT / 'scripts/extract-landuse-column.py')
+column = importlib.util.module_from_spec(spec)
+spec.loader.exec_module(column)
 DIGITS = '零一二三四五六七八九'
 
 
@@ -38,6 +41,73 @@ class Splitter(unittest.TestCase):
         self.assertNotIn('12', pts[2]['text'])
 
 
+    def test_capital_numerals(self):
+        pages = [{'n': 1, 'text': '前言\n壹、甲。\n一、不是第二點。\n貳、乙。\n拾、太遠。\n參、丙。', 'ocr': False}]
+        self.assertEqual([(p['no'], p['text'][:1]) for p in builder.split_points(pages, style='da')],
+                         [('1', '甲'), ('2', '乙'), ('3', '丙')])
+        self.assertIn('不是第二點', builder.split_points(pages, style='da')[0]['text'])
+
+
+class ComparisonTables(unittest.TestCase):
+    def test_kept_cells_take_the_original_and_deleted_rows_drop(self):
+        rows = [  # [amended cell, original cell] per table row
+            ['增(修)訂條文', '原條文'],
+            ['維持原條文。', '二、住宅區之建蔽率不得大於百分之六十。'],
+            ['三、商業區之建蔽率不得大於百分之八十。', '三、商業區…'],
+            ['刪除。', '四、舊的獎勵。'],
+            ['五、新增條文。', ''],
+            ['文', '討前原條']]
+        text, kept = column.resolve(rows)
+        self.assertEqual(kept, 1)
+        self.assertEqual(text.split('\n'), ['二、住宅區之建蔽率不得大於百分之六十。', '三、商業區之建蔽率不得大於百分之八十。', '五、新增條文。'])
+
+    def test_header_and_placeholders_are_cleaned(self):
+        text = '原條文\n一、甲。\n(增列)\n二、乙。\n-61-'
+        self.assertEqual(column.clean(text), '一、甲。\n二、乙。')
+        self.assertFalse(column.is_header(['維持原條文。', '二、住宅區']))
+        self.assertTrue(column.is_header(['檢討後條文', '檢討前原條文']))
+
+    def test_column_files_belong_to_their_pdf(self):
+        archive = {i['id']: i for i in json.loads((ROOT / 'public/data/landuse.json').read_text(encoding='utf-8'))['items']}
+        used = set()
+        for path in CFG.glob('*.json'):
+            cfg = json.loads(path.read_text(encoding='utf-8'))
+            for spec_ in (cfg['base'], cfg['base'].get('previous') or {}):
+                if spec_.get('column'):
+                    used.add(spec_['column'] if isinstance(spec_['column'], str) else spec_['id'])
+        files = {p.stem: json.loads(p.read_text(encoding='utf-8')) for p in (CFG / 'columns').glob('*.json')}
+        self.assertEqual(sorted(files), sorted(used), 'every column file is used by a unit, and every unit has its file')
+        for name, col in files.items():
+            with self.subTest(file=name):
+                self.assertEqual(col['sha256'], archive[col['id']]['sha256'])
+                pages = {p['n'] for p in archive[col['id']]['pages']}
+                self.assertTrue({p['n'] for p in col['pages']} <= pages)
+                self.assertEqual({p['n'] for p in col['pages'] if p['ocr']},
+                                 {p['n'] for p in archive[col['id']]['pages'] if p.get('ocr')} & {p['n'] for p in col['pages']})
+
+    def test_shanziding_reads_the_amended_column(self):
+        u = unit('pingzhen-shanziding')
+        self.assertEqual(len(u['points']), 22)
+        self.assertIn('變電所專用區', u['points'][8]['text'])
+        self.assertTrue(u['points'][8]['changedInBase'])
+        self.assertNotIn('previous', u['points'][8])  # a new point, not 機關用地 that reads alike
+        self.assertEqual(u['points'][14]['previous']['no'], '13')
+        self.assertIn('基地情形特殊者退縮建築處理原則', re.sub(r'\s', '', u['points'][14]['text']))
+        self.assertNotIn('原條文', ''.join(p['text'] for p in u['points']))
+
+    def test_daxi_fills_kept_points_from_the_original(self):
+        u = unit('daxi')
+        self.assertIn('住宅區之建蔽率不得大於百分之六十', re.sub(r'\s', '', u['points'][1]['text']))
+        self.assertNotIn('維持原條文', ''.join(p['text'] for p in u['points']))
+        self.assertNotIn('舊市區更新', ''.join(p['text'] for p in u['points']))  # deleted in 107
+
+    def test_amendment_adds_a_point(self):
+        u = unit('zhongli-ic-main')
+        self.assertEqual(u['points'][18]['source'], 'PF000005000213')
+        self.assertIn('農業區', u['points'][18]['text'])
+        self.assertEqual(u['points'][19]['text'], '本要點未規定事項，適用其他法令規定。')
+
+
 class Units(unittest.TestCase):
     def test_every_config_is_built_and_indexed(self):
         index = json.loads((OUT / 'index.json').read_text(encoding='utf-8'))['units']
@@ -50,7 +120,8 @@ class Units(unittest.TestCase):
             u = unit(name)
             with self.subTest(unit=name):
                 self.assertEqual(u['id'], name)
-                self.assertEqual(len(u['points']), cfg['base']['points'])
+                added = {str(c['no']) for a in cfg.get('amendments', []) for c in a['points']} - {str(n) for n in range(1, cfg['base']['points'] + 1)}
+                self.assertEqual(len(u['points']), cfg['base']['points'] + len(added))
                 self.assertEqual([p['no'] for p in u['points']], [str(n) for n in range(1, len(u['points']) + 1)])
                 self.assertEqual(u['base']['sourceSha256'], builder.page_hash(archive[u['base']['id']]),
                                  'archived base text moved: rerun scripts/build-landuse-units.py and recheck')
@@ -74,7 +145,7 @@ class Units(unittest.TestCase):
         for name in sorted(p.stem for p in CFG.glob('*.json')):
             u = unit(name)
             tables = set(json.loads((CFG / f'{name}.json').read_text(encoding='utf-8')).get('tables', {}))
-            text = {p['no']: re.sub(r'\s+', '', p['text']).replace('％', '%') for p in u['points']}
+            text = {p['no']: re.sub(r'\s+', '', p['text']).replace('％', '%').replace('○', '〇') for p in u['points']}
             for z in u['zones']:
                 if z['point'] in tables or z.get('sameAs'):
                     continue
@@ -82,7 +153,8 @@ class Units(unittest.TestCase):
                     if k in z:
                         with self.subTest(unit=name, zone=z['zone'], key=k):
                             v = z[k]
-                            self.assertTrue(f'{v}%' in text[z['point']] or f'百分之{cn(int(v))}' in text[z['point']])
+                            digits = ''.join('〇一二三四五六七八九'[int(d)] for d in str(v))  # 百分之二一〇
+                            self.assertTrue(any(f in text[z['point']] for f in (f'{v}%', f'百分之{cn(int(v))}', f'百分之{digits}')))
 
     def test_areas_account_for_every_announcement(self):
         areas = json.loads((OUT / 'areas.json').read_text(encoding='utf-8'))['areas']

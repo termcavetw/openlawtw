@@ -19,6 +19,7 @@ ROOT = Path(__file__).resolve().parents[1]
 UNITS = ROOT / 'data/landuse-units'
 ARCHIVE = ROOT / 'public/data/landuse.json'
 OUT = ROOT / 'public/data/landuse-units'
+COLUMNS = ROOT / 'data/landuse-units/columns'
 
 CN = '零一二三四五六七八九十百'
 
@@ -52,11 +53,13 @@ ARABIC = re.compile(r'^\s{0,3}(\d{1,2})\s*[、.．]\s*(?!\d)(.*)$')
 DI = re.compile(r'^\s{0,6}第\s*([一二三四五六七八九十百零〇]+)\s*(?:點|條)\s*[|｜：:]?\s*(.*)$')  # style 'di': only 「第N點」
 POINT_WIDE = re.compile(POINT.pattern.replace(r'^\s{0,2}', r'^\s{0,6}', 1))  # style 'cn-wide': points indented deeper
 CLOSING = re.compile(r'(?:本(?:要點|計畫)?)?未(?:規定|載明|列)?(?:之)?事項')  # the closing point: nothing after it is a point
+DA = re.compile(r'^\s{0,3}([壹貳參肆伍陸柒捌玖拾]+)\s*、\s*(.*)$')  # style 'da': 「壹、貳、」
+DA_DIGITS = '零壹貳參肆伍陸柒捌玖'
 PAGENO = re.compile(r'^\s*[-－]?\s*\d+\s*[-－]?\s*$')
 
 
 def split_points(pages, first_page=None, last_page=None, start_no=1, style='cn'):
-    """Cut the pages into points 「一、」「二、」… (or 「第一點」; style 'paren' for 「(一)」, 'arabic' for 「1.」, 'cn-wide' for 「一、」 indented up to six spaces, 'di' for 「第N點」 only),
+    """Cut the pages into points 「一、」「二、」… (or 「第一點」; style 'paren' for 「(一)」, 'arabic' for 「1.」, 'cn-wide' for 「一、」 indented up to six spaces, 'di' for 「第N點」 only, 'da' for 「壹、貳、」),
     accepting a number only when it is the next one, so numbered sub-items inside a point do not cut it.
     Returns [{no, chapter, text, pages}]."""
     points, cur, chapter, expect = [], None, None, start_no
@@ -76,6 +79,9 @@ def split_points(pages, first_page=None, last_page=None, start_no=1, style='cn')
             elif style == 'arabic':
                 m = ARABIC.match(line)
                 n, rest = (int(m.group(1)), m.group(2)) if m else (None, None)
+            elif style == 'da':
+                m = DA.match(line)
+                n, rest = (cn2int(''.join(CN[DA_DIGITS.index(c)] if c in DA_DIGITS else '十' for c in m.group(1))), m.group(2)) if m else (None, None)
             elif style == 'di':
                 m = DI.match(line)
                 n, rest = (cn2int(m.group(1)), m.group(2)) if m else (None, None)
@@ -111,9 +117,23 @@ def page_hash(doc):
     return sha('\n\f\n'.join(p['text'] for p in doc['pages']))
 
 
+def doc_pages(spec, doc, items):
+    """The pages a unit is split from: the archived text, or one column of a comparison table.
+
+    "column": true reads the document's own column file; a string names another file, e.g. the
+    原條文 column of a later table standing in for the earlier version it quotes."""
+    if not spec.get('column'):
+        return doc['pages']
+    name = spec['column'] if isinstance(spec['column'], str) else doc['id']
+    col = json.loads((COLUMNS / f"{name}.json").read_text(encoding='utf-8'))
+    if col['sha256'] != items[col['id']]['sha256']:
+        raise SystemExit(f"{name}: column file was read from another PDF; rerun scripts/extract-landuse-column.py")
+    return col['pages']
+
+
 def build(cfg, items):
     base = items[cfg['base']['id']]
-    pages = base['pages']
+    pages = doc_pages(cfg['base'], base, items)
     ocr_pages = {p['n'] for p in pages if p.get('ocr')}
     pts = split_points(pages, cfg['base'].get('firstPage'), cfg['base'].get('lastPage'), style=cfg['base'].get('style', 'cn'))
     expected = cfg['base'].get('points')
@@ -144,7 +164,7 @@ def build(cfg, items):
     prev_cfg = cfg['base'].get('previous')
     if prev_cfg:
         prev_doc = items[prev_cfg['id']]
-        prev_pts = split_points(prev_doc['pages'], prev_cfg.get('firstPage'), prev_cfg.get('lastPage'),
+        prev_pts = split_points(doc_pages(prev_cfg, prev_doc, items), prev_cfg.get('firstPage'), prev_cfg.get('lastPage'),
                                 style=prev_cfg.get('style', 'cn'))
         norm = lambda t: re.sub(r'\s+', '', unicodedata.normalize('NFKC', t))
         matches = []
@@ -159,8 +179,20 @@ def build(cfg, items):
                 a, b2 = sorted(norm(p['text'])), sorted(norm(best['text']))
                 ratio = max(ratio, difflib.SequenceMatcher(None, a, b2).ratio())
             matches.append((p, best, ratio))
+        # a comparison table states which old point each new one comes from; text similarity cannot
+        # tell a renumbered point from a new one that reads alike ("map": {"new no": "old no" or null})
+        pinned = {str(k): v for k, v in prev_cfg.get('map', {}).items()}
+        prev_by_no = {q['no']: q for q in prev_pts}
+        for i, (p, best, ratio) in enumerate(matches):
+            if p['no'] in pinned:
+                q = prev_by_no.get(str(pinned[p['no']])) if pinned[p['no']] is not None else None
+                r = difflib.SequenceMatcher(None, norm(p['text']), norm(q['text'])).ratio() if q else 0.0
+                matches[i] = (p, q, (r if r >= 0.98 else max(r, 0.5)) if q else -1.0)
         taken = {best['no'] for _, best, ratio in matches if best is not None and ratio >= 0.5}
         for p, best, ratio in matches:
+            if ratio == -1.0:
+                p['changedInBase'] = True
+                continue
             if ratio >= 0.98:
                 continue
             p['changedInBase'] = True

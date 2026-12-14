@@ -257,11 +257,21 @@
    "url": "https://urplanning.tycg.gov.tw/tycgfiles/Plans/Final/PF000005000224.pdf",
    "relation": "沿革",
    "note": "97 年增修訂土管要點（OCR）。"
+  },
+  {
+   "id": "PF000005000226",
+   "date": "2016-12-15",
+   "docNo": "府都計1050306332號",
+   "title": "變更巴陵達觀山風景特定區計畫(機關或公共建築用地(供林務局使用、供公路局道班使用、供衛生所使用)為機關用地(供巴陵綜合行政中心使用))案",
+   "url": "https://urplanning.tycg.gov.tw/tycgfiles/Plans/Final/PF000005000226.pdf",
+   "relation": "沿革",
+   "note": "105 年機關用地（巴陵綜合行政中心）個案變更，修正第十點；已由 114 年第一次通盤檢討取代。"
   }
  ],
  "needsReview": [],
  "known": [
   "PF000005000224",
+  "PF000005000226",
   "PF000005000288",
   "PF000005000475"
  ]

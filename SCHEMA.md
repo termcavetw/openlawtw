@@ -109,6 +109,8 @@ public/data/landuse.json 收的是每一次公告，本身不判斷哪份現行�
 - public/data/landuse-units/areas.json：每個計畫區的整編涵蓋情形 {units, documents, claimed, pending:[{id, date, title, reason}]}；pending 是還沒有整編單元交代的公告與原因（文字層亂碼、對照表格式、早期掃描 OCR 品質不足、沒有土管條文、尚未整編）。人工判定的原因寫在 data/landuse-units-pending.json。
 - OCR 頁的點沒有逐字核對時 ocrChecked 為空，從這些點擷取的數字在 zones 標 ocr: true，引用前請開原檔；index 的 ocrUnchecked 是這類點數。base.style 標示點號格式（cn「一、」、cn-wide 縮排較深的「一、」、paren「(一)」、arabic「1.」、di 只認「第N點」）。
 - manifest.landuseUnits（scripts/landuse-units.mjs）列出每個單元的 url、sha256、base、ocrUnchecked、stale、baseChanged、newerDocs，以及 areas（每區的單元與待整編公告數）。每次建置比對目前的 landuse.json：底稿公告文字變了（baseChanged），或整編建置之後 landuse.json 新增了同計畫區、日期比底稿新的公告（newerDocs；areas.json 的 seen 記錄建置當時已看過的公告），就標 stale: true——表示整編可能過時，請先讀較新的公告。只在 public/data/manifest.json，不進 App 內建 manifest 與離線包。
+- 對照表格式的公告（只有「原條文／修正條文／說明」對照表）：scripts/extract-landuse-column.py 從原檔 PDF（sha256 須與 landuse.json 相同）讀出修正後那一欄，寫到 data/landuse-units/columns/<id>.json {id, sha256, column, fill, label, pages:[{n, ocr, box, text, keptFromOriginal}]}。有文字層的頁依表格線切欄讀文字；掃描頁依表格線逐格切圖交 PaddleOCR。加 --fill 時逐格讀，修正欄寫「維持原條文」的格子改取同列原條文欄（keptFromOriginal 記筆數），寫「刪除」與表頭列不收。設定裡 base.column: true 就用這個檔切點；previous.column 可指定另一個檔（例如較新對照表的「原條文」欄當前一版）；previous.map {新點號: 舊點號或 null} 指定對照表上的對應，避免把新增的點誤配到文字相近的舊點。base.style 另有 da（「壹、貳、」）。
+- amendments：之後的部分修訂 [{id, points:[{no, text, pages}]}]，取代或新增該點（point 的 source 是修訂公告、replaces 是被取代的版本）。
 - 整編只是方便閱讀：個案仍以原公告書圖與主管機關認定為準；基地屬於哪個細部計畫要查都市計畫圖或土地使用分區證明。
 
 ## 法規附件全文
