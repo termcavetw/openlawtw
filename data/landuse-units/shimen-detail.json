@@ -1,0 +1,100 @@
+{
+ "id": "shimen-detail",
+ "area": "石門都市計畫",
+ "unit": "石門細部計畫 土地使用分區管制要點",
+ "scope": "石門都市計畫區。",
+ "method": "以 2022-10-03 公告的完整土管要點為底；條文取自原檔文字層。數字表（zones）由條文自動擷取後人工檢查，可能不完整，沒列到的分區請讀條文；退縮等規定以條文為準。",
+ "checked": "2026-12-14",
+ "base": {
+  "id": "PF000005000455",
+  "points": 17,
+  "ocrChecked": []
+ },
+ "zones": [
+  {
+   "zone": "機關用地",
+   "coverage": 50,
+   "floorArea": 200,
+   "point": "4"
+  },
+  {
+   "zone": "自來水事業用地",
+   "coverage": 50,
+   "floorArea": 200,
+   "point": "5"
+  },
+  {
+   "zone": "發電廠用地",
+   "coverage": 50,
+   "floorArea": 200,
+   "point": "6"
+  },
+  {
+   "zone": "污水抽水站用地",
+   "coverage": 50,
+   "floorArea": 200,
+   "point": "7"
+  },
+  {
+   "zone": "國小用地",
+   "coverage": 50,
+   "floorArea": 150,
+   "point": "8"
+  },
+  {
+   "zone": "國中用地",
+   "coverage": 50,
+   "floorArea": 150,
+   "point": "8"
+  },
+  {
+   "zone": "私立泉僑中學校地",
+   "coverage": 50,
+   "floorArea": 200,
+   "point": "8"
+  },
+  {
+   "zone": "市場用地",
+   "coverage": 40,
+   "floorArea": 160,
+   "point": "9"
+  },
+  {
+   "zone": "環保設施用地",
+   "coverage": 40,
+   "floorArea": 150,
+   "point": "10"
+  },
+  {
+   "zone": "水利事業用地及水利事業用地(兼供道路使用)",
+   "coverage": 70,
+   "floorArea": 200,
+   "point": "11"
+  }
+ ],
+ "setbacks": [],
+ "overlays": [],
+ "related": [
+  {
+   "id": "PF000005000472",
+   "relation": "後續修訂（對照表）",
+   "note": "113 年配合石門水庫至新竹聯通管工程修訂，對照表格式，本整編未套用。"
+  },
+  {
+   "id": "PF000005000140",
+   "relation": "沿革",
+   "note": "98 年修訂土地及建築物使用類別（OCR）。"
+  },
+  {
+   "id": "PF000005000272",
+   "relation": "沿革",
+   "note": "84 年土管要點通盤檢討。"
+  }
+ ],
+ "needsReview": [
+  {
+   "point": "1",
+   "issue": "113 年 4 月 12 日「配合石門水庫至新竹聯通管工程」修訂了部分條文（對照表格式），本整編未套用，相關條文請讀該公告。"
+  }
+ ]
+}

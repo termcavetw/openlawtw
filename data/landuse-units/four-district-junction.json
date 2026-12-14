@@ -1,0 +1,91 @@
+{
+ "id": "four-district-junction",
+ "area": "中壢市(過嶺地區)楊梅鎮(高榮地區)新屋鄉(頭洲地區)觀音鄉(富源地區)都市計畫",
+ "unit": "中壢、楊梅、新屋、觀音（四行政轄區交界處）細部計畫 土地使用分區管制要點",
+ "scope": "中壢市（過嶺）、楊梅（高榮）、新屋（頭洲）、觀音（富源）都市計畫細部計畫範圍。",
+ "method": "以 2022-08-24 公告的完整土管要點為底；條文取自原檔文字層。數字表（zones）由條文自動擷取後人工檢查，可能不完整，沒列到的分區請讀條文；退縮等規定以條文為準。",
+ "checked": "2026-12-14",
+ "base": {
+  "id": "PF000005000429",
+  "points": 16,
+  "ocrChecked": []
+ },
+ "zones": [
+  {
+   "zone": "住宅區",
+   "coverage": 60,
+   "floorArea": 200,
+   "point": "2"
+  },
+  {
+   "zone": "商業區",
+   "coverage": 80,
+   "floorArea": 320,
+   "point": "3"
+  },
+  {
+   "zone": "工業區(含乙種工業區及零星工業區)",
+   "coverage": 70,
+   "floorArea": 210,
+   "point": "4"
+  },
+  {
+   "zone": "加油站專用區",
+   "coverage": 40,
+   "floorArea": 120,
+   "point": "5"
+  },
+  {
+   "zone": "電信專用區",
+   "coverage": 50,
+   "floorArea": 250,
+   "point": "6"
+  },
+  {
+   "zone": "機關用地",
+   "coverage": 50,
+   "floorArea": 250,
+   "point": "7"
+  },
+  {
+   "zone": "學校用地",
+   "coverage": 50,
+   "floorArea": 150,
+   "point": "8"
+  },
+  {
+   "zone": "公園及兒童遊樂場用地",
+   "coverage": 15,
+   "floorArea": 30,
+   "point": "9"
+  },
+  {
+   "zone": "市場用地",
+   "coverage": 60,
+   "floorArea": 240,
+   "point": "10"
+  },
+  {
+   "zone": "停車場用地平面使用時",
+   "coverage": 10,
+   "floorArea": 20,
+   "point": "11"
+  },
+  {
+   "zone": "停車場用地作為立體停車場所使用時",
+   "coverage": 80,
+   "floorArea": 240,
+   "point": "11"
+  }
+ ],
+ "setbacks": [],
+ "overlays": [],
+ "related": [
+  {
+   "id": "PF000005000265",
+   "relation": "沿革",
+   "note": "94 年主要計畫第二次通盤檢討（OCR）。"
+  }
+ ],
+ "needsReview": []
+}

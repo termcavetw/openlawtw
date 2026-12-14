@@ -1,0 +1,105 @@
+{
+ "id": "dayuan",
+ "area": "大園都市計畫",
+ "unit": "大園細部計畫 土地使用分區管制要點",
+ "scope": "大園都市計畫區（已另擬細部計畫且另有規定者從其規定）。",
+ "method": "以 2022-09-08 公告的完整土管要點為底；條文取自原檔文字層。數字表（zones）由條文自動擷取後人工檢查，可能不完整，沒列到的分區請讀條文；退縮等規定以條文為準。",
+ "checked": "2026-12-14",
+ "base": {
+  "id": "PF000005000431",
+  "points": 14,
+  "ocrChecked": []
+ },
+ "tables": {
+  "8": "本點含表格，原檔文字層排版已打散；數字見 zones。"
+ },
+ "zones": [
+  {
+   "zone": "住宅區",
+   "coverage": 60,
+   "floorArea": 200,
+   "point": "2"
+  },
+  {
+   "zone": "商業區",
+   "coverage": 80,
+   "floorArea": 320,
+   "point": "3"
+  },
+  {
+   "zone": "本計畫工業區為乙種工業區",
+   "coverage": 70,
+   "floorArea": 210,
+   "point": "4"
+  },
+  {
+   "zone": "電信專用區",
+   "coverage": 50,
+   "floorArea": 250,
+   "point": "5"
+  },
+  {
+   "zone": "零售市場用地",
+   "coverage": 50,
+   "floorArea": 240,
+   "point": "6"
+  },
+  {
+   "zone": "機關用地",
+   "coverage": 50,
+   "floorArea": 250,
+   "point": "7"
+  },
+  {
+   "zone": "國小",
+   "coverage": 50,
+   "floorArea": 150,
+   "point": "8"
+  },
+  {
+   "zone": "國中",
+   "coverage": 50,
+   "floorArea": 150,
+   "point": "8"
+  },
+  {
+   "zone": "高中(職)",
+   "coverage": 50,
+   "floorArea": 200,
+   "point": "8"
+  },
+  {
+   "zone": "體育場",
+   "coverage": 60,
+   "floorArea": 180,
+   "point": "9"
+  },
+  {
+   "zone": "惟供立體使用時",
+   "coverage": 80,
+   "floorArea": 240,
+   "point": "9"
+  },
+  {
+   "zone": "停車場用地作立體使用時",
+   "coverage": 80,
+   "floorArea": 240,
+   "point": "10"
+  }
+ ],
+ "setbacks": [],
+ "overlays": [],
+ "related": [
+  {
+   "id": "PF000005000077",
+   "relation": "沿革",
+   "note": "103 年第三次通盤檢討第一階段。"
+  },
+  {
+   "id": "PF000005000076",
+   "relation": "沿革",
+   "note": "92 年第二次通盤檢討（OCR）。"
+  }
+ ],
+ "needsReview": []
+}

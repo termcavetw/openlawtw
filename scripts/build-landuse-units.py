@@ -32,6 +32,8 @@ def cn2int(s):
     s = s.replace('〇', '零')
     if not s or any(c not in CN for c in s):
         return None
+    if len(s) > 1 and '十' not in s and '百' not in s:
+        return int(''.join(str(CN.index(c)) for c in s))  # 「二一、」 written digit by digit for 21
     n = cur = 0
     for c in s:
         if c == '百':
@@ -43,7 +45,7 @@ def cn2int(s):
     return n + cur
 
 
-POINT = re.compile(r'^\s{0,2}(?:第\s*([一二三四五六七八九十百零〇]+)\s*點\s*|([一二三四五六七八九十百零〇]+)\s*(?:之\s*([一二三四五六七八九十]+)\s*)?、)\s*(.*)$')
+POINT = re.compile(r'^\s{0,2}(?:第\s*([一二三四五六七八九十百零〇]+)\s*(?:點|條(?=\s*[：:]))\s*|([一二三四五六七八九十百零〇]+)\s*(?:之\s*([一二三四五六七八九十]+)\s*)?、)\s*(.*)$')
 CHAPTER = re.compile(r'^\s*第\s*([一二三四五六七八九十]+)\s*章\s*(.*)$')
 PAREN = re.compile(r'^\s{0,3}[\(（]\s*([一二三四五六七八九十百零〇]+)\s*[\)）]\s*(.*)$')
 ARABIC = re.compile(r'^\s{0,3}(\d{1,2})\s*[、.．]\s*(?!\d)(.*)$')
@@ -215,7 +217,7 @@ def doc_reason(doc):
     body = re.sub(r'\s', '', text)
     if body and sum(1 for c in body if '\u4e00' <= c <= '\u9fff' or c.isascii() or c in '，。、；：「」（）％') / len(body) < 0.6:
         return '原檔文字層亂碼，需重新 OCR'
-    if re.search(r'原條文|現行條文', text) and re.search(r'修正條文|修訂條文|變更後條文|新條文', text):
+    if re.search(r'原(?:計畫)?條文|現行條文', text) and re.search(r'(?:修正|修訂|變更後|檢討後|新)條文', text):
         return '對照表格式（原條文／修正條文），未整編'
     if len(split_points(doc['pages'])) < 3:
         return '沒有可切分的土管條文（多為主要計畫變更、計畫書摘錄或 OCR 品質不足）'

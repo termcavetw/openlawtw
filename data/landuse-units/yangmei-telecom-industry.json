@@ -1,0 +1,26 @@
+{
+ "id": "yangmei-telecom-industry",
+ "area": "楊梅都市計畫",
+ "unit": "楊梅都市計畫（電信專用區為產業專用區、學校用地、綠地用地、道路用地等）細部計畫 土地使用分區管制要點",
+ "scope": "原電信專用區變更為產業專用區等的細部計畫範圍。",
+ "method": "以 2020-08-17 公告的完整土管要點為底；條文取自原檔文字層，OCR 頁未逐字核對（標 ocr 的數字請開原檔確認）。數字表（zones）由條文自動擷取後人工檢查，可能不完整，沒列到的分區請讀條文；退縮等規定以條文為準。",
+ "checked": "2026-12-14",
+ "base": {
+  "id": "PF000005000355",
+  "points": 9,
+  "ocrChecked": [],
+  "style": "paren"
+ },
+ "zones": [
+  {
+   "zone": "產業專用區",
+   "coverage": 50,
+   "floorArea": 250,
+   "point": "2"
+  }
+ ],
+ "setbacks": [],
+ "overlays": [],
+ "related": [],
+ "needsReview": []
+}
