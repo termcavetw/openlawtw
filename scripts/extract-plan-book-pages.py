@@ -12,7 +12,7 @@ as a unit's base, previous version or amendment exactly like an archived announc
 
 A rerun with a different PDF on the city site stops: check the pages again, then pass --update.
 """
-import argparse, hashlib, importlib.util, json, sys
+import argparse, re, hashlib, importlib.util, json, sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -49,7 +49,9 @@ def main():
     pages = []
     for n in range(first, last + 1):
         text = ud.clean(ud.page_text(pdf, n))
-        scanned = len(text.replace(' ', '').replace('\n', '')) < 40
+        chars = re.sub(r'\s', '', text)
+        # a scan, or a text layer whose font maps to the wrong code points (mostly non-CJK symbols)
+        scanned = len(chars) < 40 or len(re.findall(r'[\u4e00-\u9fff]', chars)) < 0.3 * len(chars)
         if scanned:
             text = ud.clean(ud.ocr_page(pdf, n, ocr))
         pages.append({'n': n, 'text': text, 'ocr': scanned})

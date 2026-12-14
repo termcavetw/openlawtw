@@ -69,6 +69,7 @@ class ComparisonTables(unittest.TestCase):
 
     def test_column_files_belong_to_their_pdf(self):
         archive = {i['id']: i for i in json.loads((ROOT / 'public/data/landuse.json').read_text(encoding='utf-8'))['items']}
+        archive |= {p.stem: json.loads(p.read_text(encoding='utf-8')) for p in (CFG / 'books').glob('*.json')}
         used = set()
         for path in CFG.glob('*.json'):
             cfg = json.loads(path.read_text(encoding='utf-8'))
@@ -114,7 +115,8 @@ class PlanBooks(unittest.TestCase):
         used = set()
         for path in CFG.glob('*.json'):
             cfg = json.loads(path.read_text(encoding='utf-8'))
-            used |= {cfg['base']['id'], (cfg['base'].get('previous') or {}).get('id'), *(a['id'] for a in cfg.get('amendments', []))}
+            used |= {cfg['base']['id'], (cfg['base'].get('previous') or {}).get('id'), *(a['id'] for a in cfg.get('amendments', [])),
+                     *(r['id'] for r in cfg.get('related', []))}
         self.assertTrue(set(books) <= used, set(books) - used)
         for name, b in books.items():
             with self.subTest(book=name):
@@ -130,6 +132,20 @@ class PlanBooks(unittest.TestCase):
         self.assertEqual(u['base']['id'], 'PF000002001244')
         self.assertTrue(u['base']['planBook'])
         self.assertIn('文教用地', u['points'][18]['text'])
+        # 111 第一階段 (OCR of a broken text layer) is the previous version: 第二階段 only added 宗教專用區 as point 12
+        self.assertEqual([p['no'] for p in u['points'] if p.get('changedInBase')], ['12'])
+        self.assertIn('宗教專用區', u['points'][11]['text'])
+
+    def test_comparison_table_in_a_plan_book(self):
+        # 111 年社福用地案: the 變更後條文 column of the book's table, a new point 11 and the rest renumbered
+        u = unit('daxi-puding')
+        self.assertEqual(u['base']['id'], 'PF000002001032')
+        self.assertEqual(len(u['points']), 21)
+        self.assertIn('社會福利設施用地', u['points'][10]['text'])
+        self.assertNotIn('變更後條文', ''.join(p['text'] for p in u['points']).replace(' ', ''))
+        self.assertEqual(u['points'][15]['previous']['no'], '15')
+        self.assertNotIn('3', [p['no'] for p in u['points'] if p.get('changedInBase')], '帄 for 平 is not a change')
+        self.assertIn({'zone': '社會福利設施用地', 'coverage': 60, 'floorArea': 240, 'point': '11', 'publicFacility': True}, u['zones'])
         self.assertIsNone(u['points'][4].get('previous'))  # 保護區 is new in the detailed plan
         n = unit('nangang-air-passenger')
         self.assertNotIn('第三種住宅區', n['points'][2]['text'])
