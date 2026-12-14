@@ -1,0 +1,198 @@
+{
+ "id": "zhongli-pingzhen-sports-park",
+ "area": "中壢平鎮都市計畫",
+ "unit": "中壢平鎮主要計畫（配合運動公園生活園區整體開發計畫）細部計畫 土地使用分區管制要點",
+ "scope": "運動公園生活園區細部計畫範圍（區段徵收區）。",
+ "method": "以 115 年 5 月 22 日公告的完整「變更後土地使用分區管制要點」為底（修訂體育場用地），逐點比對前一版（115 年 4 月 30 日）標出本次修改；第一至十五點都在文字層頁。",
+ "checked": "2026-12-14",
+ "base": {
+  "id": "PF000005000521",
+  "lastPage": 8,
+  "points": 15,
+  "ocrChecked": [],
+  "previous": {
+   "id": "PF000005000519",
+   "lastPage": 7
+  }
+ },
+ "tables": {
+  "2": "本點含建蔽率容積率表格，原檔文字層排版已打散；數字見 zones。",
+  "5": "本點含最小開發規模表格。"
+ },
+ "zones": [
+  {
+   "zone": "住宅區",
+   "coverage": 50,
+   "floorArea": 200,
+   "rule": "安置街廓建蔽率不得大於 60%；基地達 1,500 平方公尺以上者應配合捐建住宅（第三點）",
+   "point": "2"
+  },
+  {
+   "zone": "住宅區(再發展區)",
+   "coverage": 50,
+   "floorArea": 150,
+   "rule": "得申購增加容積，最高至住宅區容積率；整體開發另有獎勵（第十點）",
+   "point": "2"
+  },
+  {
+   "zone": "商業區",
+   "coverage": 80,
+   "floorArea": 320,
+   "point": "2"
+  },
+  {
+   "zone": "宗教專用區",
+   "coverage": 40,
+   "floorArea": 80,
+   "point": "2"
+  },
+  {
+   "zone": "加油站專用區",
+   "coverage": 40,
+   "floorArea": 80,
+   "point": "2"
+  },
+  {
+   "zone": "體育場用地",
+   "coverage": 50,
+   "floorArea": 250,
+   "rule": "附屬設施容積不得超過總容積二分之一；捷運設施免計建蔽率及容積率；應經都市設計審議（第四點）",
+   "point": "2",
+   "publicFacility": true
+  },
+  {
+   "zone": "公園用地",
+   "coverage": 10,
+   "floorArea": 20,
+   "rule": "綠覆率不得低於 70%",
+   "point": "2",
+   "publicFacility": true
+  },
+  {
+   "zone": "兒童遊樂場用地",
+   "coverage": 10,
+   "floorArea": 20,
+   "point": "2",
+   "publicFacility": true
+  },
+  {
+   "zone": "綠地用地",
+   "rule": "表列「－」",
+   "point": "2",
+   "publicFacility": true
+  },
+  {
+   "zone": "機關用地",
+   "coverage": 50,
+   "floorArea": 250,
+   "point": "2",
+   "publicFacility": true
+  },
+  {
+   "zone": "學校(文小)用地",
+   "coverage": 50,
+   "floorArea": 150,
+   "point": "2",
+   "publicFacility": true
+  },
+  {
+   "zone": "停車場用地（平面）",
+   "coverage": 10,
+   "floorArea": 20,
+   "point": "2",
+   "publicFacility": true
+  },
+  {
+   "zone": "停車場用地（立體）",
+   "coverage": 70,
+   "floorArea": 350,
+   "point": "2",
+   "publicFacility": true
+  },
+  {
+   "zone": "變電所用地",
+   "coverage": 50,
+   "floorArea": 250,
+   "rule": "變電設施室內型式；法定空地綠覆率不得低於 80%",
+   "point": "2",
+   "publicFacility": true
+  }
+ ],
+ "setbacks": [
+  {
+   "condition": "面臨 20 公尺以上計畫道路",
+   "distance": 6,
+   "point": "6"
+  },
+  {
+   "condition": "面臨 15 公尺計畫道路",
+   "distance": 4,
+   "point": "6"
+  },
+  {
+   "condition": "面臨未達 15 公尺計畫道路",
+   "distance": 3.5,
+   "point": "6"
+  },
+  {
+   "condition": "商業區及機關用地與停車場用地相鄰處",
+   "distance": 3.5,
+   "point": "6"
+  },
+  {
+   "condition": "變電所用地面臨計畫道路",
+   "distance": 10,
+   "point": "6"
+  },
+  {
+   "condition": "面臨龍翔街 1 巷 4 弄",
+   "distance": 3.5,
+   "rule": "免植栽及人行步道，不得設固定設施物",
+   "point": "6"
+  },
+  {
+   "condition": "退縮部分指定為公共開放空間，得計入法定空地，不得設汽車停車空間及圍牆；自道路境界線至少 1.5 公尺植栽綠化；建築物垂直投影不得突出",
+   "point": "6"
+  }
+ ],
+ "overlays": [
+  {
+   "name": "最小開發規模",
+   "rule": "依街廓編號：C1～C3 ≥3,000 平方公尺、面寬 ≥30 m；C4、C5 等 ≥1,500 平方公尺、面寬 ≥20 m；R2、R5 等 ≥500 平方公尺、面寬 ≥10 m；轉角基地 ≥300 平方公尺（詳表與圖 11）",
+   "point": "5"
+  },
+  {
+   "name": "容積調派",
+   "rule": "同中壢平鎮細部計畫，調出基地為中原營區普忠段 3 地號",
+   "point": "13"
+  },
+  {
+   "name": "增額容積",
+   "rule": "住宅區、商業區得申請增額容積，最高以基準容積率 20% 為限",
+   "point": "14"
+  }
+ ],
+ "related": [
+  {
+   "id": "PF000005000358",
+   "relation": "沿革",
+   "note": "109 年擬定運動公園生活園區細部計畫。"
+  },
+  {
+   "id": "PF000005000459",
+   "relation": "沿革",
+   "note": "113 年配合區段徵收工程變更（文字層亂碼）。"
+  },
+  {
+   "id": "PF000005000519",
+   "relation": "前一版",
+   "note": "115 年 4 月 30 日完整要點，本整編逐點比對的前一版。"
+  }
+ ],
+ "needsReview": [
+  {
+   "point": "5",
+   "issue": "最小開發規模依街廓編號與圖 11，本整編未收附圖；基地所在街廓須查原公告附圖。"
+  }
+ ]
+}
