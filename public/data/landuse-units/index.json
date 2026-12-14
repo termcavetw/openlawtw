@@ -49,6 +49,25 @@
    ],
    "ocrUnchecked": 0
   },
+  "bade-danan-greenline": {
+   "area": "八德(大湳地區)都市計畫",
+   "unit": "八德（大湳地區）都市計畫（桃園都會區大眾捷運系統航空城捷運線【綠線】周邊地區）細部計畫 土地使用分區管制要點",
+   "file": "bade-danan-greenline.json",
+   "base": {
+    "id": "PF000005000322",
+    "date": "2019-01-30",
+    "docNo": "府都綜1080016630號"
+   },
+   "points": 11,
+   "zones": 3,
+   "needsReview": 0,
+   "checked": "2026-12-14",
+   "sourceSha256": "99e1e1ae654cb9831a32d0a48e6e7c6afc01d3ab80abad5b36c0e09880c7f756",
+   "known": [
+    "PF000005000322"
+   ],
+   "ocrUnchecked": 0
+  },
   "bade-danan-guangfeng": {
    "area": "八德(大湳地區)都市計畫",
    "unit": "八德（大湳地區）都市計畫（廣豐桃園廠及鄰近地區）細部計畫 土地使用分區管制要點",
@@ -172,6 +191,25 @@
     "PF000005000083"
    ],
    "ocrUnchecked": 0
+  },
+  "caota-unit2": {
+   "area": "觀音(草漯地區)都市計畫",
+   "unit": "觀音（草漯地區）都市計畫（第二次通盤檢討）（第二階段重劃地區第二區整體開發單元）土地使用分區管制要點",
+   "file": "caota-unit2.json",
+   "base": {
+    "id": "PF000005000345",
+    "date": "2009-07-07",
+    "docNo": "府城規0980255624號"
+   },
+   "points": 12,
+   "zones": 6,
+   "needsReview": 0,
+   "checked": "2026-12-14",
+   "sourceSha256": "c1ac566721dd43062ac0987d66a9459aebe7142a05c9b39b9ef3f6eac4feda5a",
+   "known": [
+    "PF000005000345"
+   ],
+   "ocrUnchecked": 2
   },
   "caota-unit3": {
    "area": "觀音(草漯地區)都市計畫",
@@ -374,6 +412,26 @@
    ],
    "ocrUnchecked": 0
   },
+  "four-district-ind11": {
+   "area": "中壢市(過嶺地區)楊梅鎮(高榮地區)新屋鄉(頭洲地區)觀音鄉(富源地區)都市計畫",
+   "unit": "中壢市（過嶺）楊梅鎮（高榮）新屋鄉（頭洲）觀音鄉（富源）都市計畫（工十一工業區為住宅區）細部計畫 土地使用分區管制要點",
+   "file": "four-district-ind11.json",
+   "base": {
+    "id": "PF000005000057",
+    "date": "2006-06-16",
+    "docNo": "府城鄉0950169449號"
+   },
+   "points": 19,
+   "zones": 5,
+   "needsReview": 1,
+   "checked": "2026-12-14",
+   "sourceSha256": "0e0e5ead49d21cde84a5a4ee280ce8e0552afad1b26c83235fc2c89982e55e70",
+   "known": [
+    "PF000005000057",
+    "PF000005000058"
+   ],
+   "ocrUnchecked": 13
+  },
   "four-district-junction": {
    "area": "中壢市(過嶺地區)楊梅鎮(高榮地區)新屋鄉(頭洲地區)觀音鄉(富源地區)都市計畫",
    "unit": "中壢、楊梅、新屋、觀音（四行政轄區交界處）細部計畫 土地使用分區管制要點",
@@ -436,6 +494,28 @@
    ],
    "ocrUnchecked": 0
   },
+  "guanyin": {
+   "area": "觀音都市計畫",
+   "unit": "觀音細部計畫 土地使用分區管制要點",
+   "file": "guanyin.json",
+   "base": {
+    "id": "PF000005000458",
+    "date": "2024-04-16",
+    "docNo": "府都計1130093061號"
+   },
+   "points": 18,
+   "zones": 12,
+   "needsReview": 0,
+   "checked": "2026-12-14",
+   "sourceSha256": "1e41bdefb99095771572802b2bbe082b2bcc36c7fc8595b3c05f3c03a956d07c",
+   "known": [
+    "PF000005000305",
+    "PF000005000306",
+    "PF000005000307",
+    "PF000005000458"
+   ],
+   "ocrUnchecked": 9
+  },
   "guishan-detail": {
    "area": "龜山都市計畫",
    "unit": "龜山細部計畫 土地使用分區管制要點（全區通用）",
@@ -497,6 +577,25 @@
     "PF000005000122"
    ],
    "ocrUnchecked": 0
+  },
+  "guishan-mingchuan": {
+   "area": "龜山都市計畫",
+   "unit": "龜山都市計畫（部分保護區為私立銘傳大學用地、道路用地）土地使用分區管制要點",
+   "file": "guishan-mingchuan.json",
+   "base": {
+    "id": "PF000005000115",
+    "date": "2006-01-20",
+    "docNo": "府城鄉0950015958號"
+   },
+   "points": 7,
+   "zones": 1,
+   "needsReview": 0,
+   "checked": "2026-12-14",
+   "sourceSha256": "1a9f6bc1104c9c0b6e03c46d31fc7c464089874018e9764951221ea4192493ff",
+   "known": [
+    "PF000005000115"
+   ],
+   "ocrUnchecked": 7
   },
   "guishan-tra-underground": {
    "area": "龜山都市計畫",
@@ -1149,6 +1248,28 @@
    ],
    "ocrUnchecked": 5
   },
+  "taoyuan-detail": {
+   "area": "桃園市都市計畫",
+   "unit": "桃園細部計畫 土地使用分區管制要點（全區通用）",
+   "file": "taoyuan-detail.json",
+   "base": {
+    "id": "PF000005000433",
+    "date": "2022-08-29",
+    "docNo": "府都計1110206140號"
+   },
+   "points": 14,
+   "zones": 17,
+   "needsReview": 2,
+   "checked": "2026-12-14",
+   "sourceSha256": "0dc9a63e286af0beaa8601246465adb952ebcdac03cf24d679806e595f1f69a1",
+   "known": [
+    "PF000005000227",
+    "PF000005000236",
+    "PF000005000283",
+    "PF000005000433"
+   ],
+   "ocrUnchecked": 7
+  },
   "taoyuan-greenline": {
    "area": "桃園市都市計畫",
    "unit": "桃園市都市計畫（桃園都會區大眾捷運系統航空城捷運線【綠線】周邊地區）細部計畫 土地使用分區管制要點",
@@ -1350,6 +1471,25 @@
     "PF000005000481"
    ],
    "ocrUnchecked": 0
+  },
+  "yangmei-sanlong": {
+   "area": "楊梅都市計畫",
+   "unit": "楊梅都市計畫（三龍新村、金門新村及鄰近地區）細部計畫 土地使用分區管制要點",
+   "file": "yangmei-sanlong.json",
+   "base": {
+    "id": "PF000005000060",
+    "date": "2006-10-12",
+    "docNo": "府城鄉0950294870號"
+   },
+   "points": 13,
+   "zones": 4,
+   "needsReview": 0,
+   "checked": "2026-12-14",
+   "sourceSha256": "07ac8e61f9233bccb237339c6fce639427163f365aa6317402591f3723c6e542",
+   "known": [
+    "PF000005000060"
+   ],
+   "ocrUnchecked": 7
   },
   "yangmei-story-park": {
    "area": "楊梅都市計畫",
@@ -1604,6 +1744,25 @@
    ],
    "ocrUnchecked": 0
   },
+  "zhongli-pingzhen-ind23": {
+   "area": "中壢平鎮都市計畫",
+   "unit": "中壢平鎮主要計畫（原部分工二十三工業區變更為住宅區）細部計畫 土地使用分區管制要點",
+   "file": "zhongli-pingzhen-ind23.json",
+   "base": {
+    "id": "PF000005000451",
+    "date": "2023-11-10",
+    "docNo": "府都計1120308237號"
+   },
+   "points": 12,
+   "zones": 3,
+   "needsReview": 0,
+   "checked": "2026-12-14",
+   "sourceSha256": "2a353cb88710ec9bfb2338ceedae8408c182c6c5f63ee076b53e547f0b9a3d34",
+   "known": [
+    "PF000005000451"
+   ],
+   "ocrUnchecked": 6
+  },
   "zhongli-pingzhen-ind31": {
    "area": "中壢平鎮都市計畫",
    "unit": "中壢平鎮主要計畫（原「工三十一」工業區變更為商業區及公園用地）細部計畫 土地使用分區管制要點",
@@ -1810,6 +1969,27 @@
    "sourceSha256": "f3fde4025d8e2d39cd4292ed2f2a9f308a6c9e9fa4bb834eb36bda7a0453c570",
    "known": [
     "PF000005000401"
+   ],
+   "ocrUnchecked": 0
+  },
+  "zonggwan-west-warehouse": {
+   "area": "縱貫公路桃園內壢間都市計畫",
+   "unit": "縱貫公路桃園內壢間都市計畫（計畫區西側倉儲區、周遭南北側農業區、綠地及部分鐵路用地為住宅區、道路用地）細部計畫 土地使用分區管制要點",
+   "file": "zonggwan-west-warehouse.json",
+   "base": {
+    "id": "PF000005000094",
+    "date": "2011-06-14",
+    "docNo": "府城都1000226538號"
+   },
+   "points": 10,
+   "zones": 3,
+   "needsReview": 1,
+   "checked": "2026-12-14",
+   "sourceSha256": "03008b55812160935219ba15aaa550d692b7c927476e564070b7e12707410a2d",
+   "known": [
+    "PF000005000094",
+    "PF000005000101",
+    "PF000005000402"
    ],
    "ocrUnchecked": 0
   },

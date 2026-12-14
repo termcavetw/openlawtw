@@ -107,7 +107,7 @@ public/data/landuse.json 收的是每一次公告，本身不判斷哪份現行�
 - base：底稿公告 {id, date, docNo, title, url, sourceSha256}；points：每一點 {no, chapter, text, pages, source, ocr, ocrChecked, corrections, changedInBase, previous, replaces, table}。text 取自原檔文字層，不重打；OCR 頁的點 ocrChecked=true 表示已對照原檔圖面。changedInBase=true 是這次公告與前一版（previous.source）比對有改的點，previous.text 是前一版文字，沒有 previous 表示新增。table 標示該點含表格（文字層排版會打散，數字以 zones 為準）。
 - zones：{zone, coverage, floorArea（上限 %）, coverageByUse, rule, point, publicFacility, sameAs}；setbacks：{condition, distance（公尺）, rule, point}；overlays：增額容積、容積調派、最小開發規模等疊加規定；related：同計畫區其他公告與關係（沿革、已併入、前一版、主要計畫另有規定、另有細部計畫）；needsReview：整理時發現要再確認的地方（如主要計畫與細部計畫數字不一致、附圖範圍）。
 - public/data/landuse-units/areas.json：每個計畫區的整編涵蓋情形 {units, documents, claimed, pending:[{id, date, title, reason}]}；pending 是還沒有整編單元交代的公告與原因（文字層亂碼、對照表格式、早期掃描 OCR 品質不足、沒有土管條文、尚未整編）。人工判定的原因寫在 data/landuse-units-pending.json。
-- OCR 頁的點沒有逐字核對時 ocrChecked 為空，從這些點擷取的數字在 zones 標 ocr: true，引用前請開原檔；index 的 ocrUnchecked 是這類點數。base.style 標示點號格式（cn「一、」、paren「(一)」、arabic「1.」）。
+- OCR 頁的點沒有逐字核對時 ocrChecked 為空，從這些點擷取的數字在 zones 標 ocr: true，引用前請開原檔；index 的 ocrUnchecked 是這類點數。base.style 標示點號格式（cn「一、」、cn-wide 縮排較深的「一、」、paren「(一)」、arabic「1.」、di 只認「第N點」）。
 - manifest.landuseUnits（scripts/landuse-units.mjs）列出每個單元的 url、sha256、base、ocrUnchecked、stale、baseChanged、newerDocs，以及 areas（每區的單元與待整編公告數）。每次建置比對目前的 landuse.json：底稿公告文字變了（baseChanged），或整編建置之後 landuse.json 新增了同計畫區、日期比底稿新的公告（newerDocs；areas.json 的 seen 記錄建置當時已看過的公告），就標 stale: true——表示整編可能過時，請先讀較新的公告。只在 public/data/manifest.json，不進 App 內建 manifest 與離線包。
 - 整編只是方便閱讀：個案仍以原公告書圖與主管機關認定為準；基地屬於哪個細部計畫要查都市計畫圖或土地使用分區證明。
 
