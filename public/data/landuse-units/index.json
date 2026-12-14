@@ -1,6 +1,192 @@
 {
  "schemaVersion": 1,
  "units": {
+  "bade-danan-detail": {
+   "area": "八德(大湳地區)都市計畫",
+   "unit": "八德（大湳地區）細部計畫 土地使用分區管制要點（全區通用）",
+   "file": "bade-danan-detail.json",
+   "base": {
+    "id": "PF000005000425",
+    "date": "2022-07-21",
+    "docNo": "府都國1110194248號"
+   },
+   "points": 20,
+   "zones": 12,
+   "needsReview": 1,
+   "checked": "2026-12-14",
+   "sourceSha256": "4ed5bed64334f153a5bd7c87df8bad649ef2d2aa4b3576bf1c469e97a571b555",
+   "known": [
+    "PF000005000051",
+    "PF000005000055",
+    "PF000005000356",
+    "PF000005000425",
+    "PF000005000428"
+   ],
+   "ocrUnchecked": 0
+  },
+  "bade-danan-guangfeng": {
+   "area": "八德(大湳地區)都市計畫",
+   "unit": "八德（大湳地區）都市計畫（廣豐桃園廠及鄰近地區）細部計畫 土地使用分區管制要點",
+   "file": "bade-danan-guangfeng.json",
+   "base": {
+    "id": "PF000005000443",
+    "date": "2022-09-30",
+    "docNo": "府都綜1110224714號"
+   },
+   "points": 21,
+   "zones": 10,
+   "needsReview": 0,
+   "checked": "2026-12-14",
+   "sourceSha256": "1ed352c2183d02ac385d47f0c886083db6e1ac8ca16a177445517e9410fa35d0",
+   "known": [
+    "PF000005000006",
+    "PF000005000054",
+    "PF000005000257",
+    "PF000005000315",
+    "PF000005000443"
+   ],
+   "ocrUnchecked": 1
+  },
+  "bade-danan-ind6": {
+   "area": "八德(大湳地區)都市計畫",
+   "unit": "八德（大湳地區）都市計畫（原工六）細部計畫 土地使用分區管制要點",
+   "file": "bade-danan-ind6.json",
+   "base": {
+    "id": "PF000005000444",
+    "date": "2022-09-30",
+    "docNo": "府都綜1110224714號"
+   },
+   "points": 7,
+   "zones": 0,
+   "needsReview": 0,
+   "checked": "2026-12-14",
+   "sourceSha256": "3466f9c8110cebee81fa3192b806f2404a2fa46bb883e60183be7127e5c9dd83",
+   "known": [
+    "PF000005000005",
+    "PF000005000312",
+    "PF000005000444"
+   ],
+   "ocrUnchecked": 0
+  },
+  "bade-danan-n1": {
+   "area": "八德(大湳地區)都市計畫",
+   "unit": "八德（大湳地區）都市計畫（第一鄰里）細部計畫 土地使用分區管制要點",
+   "file": "bade-danan-n1.json",
+   "base": {
+    "id": "PF000005000316",
+    "date": "2019-01-30",
+    "docNo": "府都綜1080016630號"
+   },
+   "points": 11,
+   "zones": 4,
+   "needsReview": 0,
+   "checked": "2026-12-14",
+   "sourceSha256": "e2e0d911f21888d4f3dfcdbd9f38c54ea6bc00954b849fe03570483a374756bd",
+   "known": [
+    "PF000005000316"
+   ],
+   "ocrUnchecked": 0
+  },
+  "bade-danan-n2": {
+   "area": "八德(大湳地區)都市計畫",
+   "unit": "八德（大湳地區）都市計畫（第二鄰里）細部計畫 土地使用分區管制要點",
+   "file": "bade-danan-n2.json",
+   "base": {
+    "id": "PF000005000314",
+    "date": "2019-01-30",
+    "docNo": "府都綜1080016630號"
+   },
+   "points": 11,
+   "zones": 5,
+   "needsReview": 0,
+   "checked": "2026-12-14",
+   "sourceSha256": "7201b5f2f4b321eda6dd8ccd51c38fc08b2a083147487c601161b79cf1674479",
+   "known": [
+    "PF000005000314"
+   ],
+   "ocrUnchecked": 0
+  },
+  "guishan-detail": {
+   "area": "龜山都市計畫",
+   "unit": "龜山細部計畫 土地使用分區管制要點（全區通用）",
+   "file": "guishan-detail.json",
+   "base": {
+    "id": "PF000005000426",
+    "date": "2022-07-21",
+    "docNo": "府都國1110188428號"
+   },
+   "points": 23,
+   "zones": 13,
+   "needsReview": 1,
+   "checked": "2026-12-14",
+   "sourceSha256": "e2f44f1409e28f4459043203f1561613a6bf402105548374867b3a38f5c8c65a",
+   "known": [
+    "PF000005000113",
+    "PF000005000426",
+    "PF000005000427",
+    "PF000005000471"
+   ],
+   "ocrUnchecked": 0
+  },
+  "guishan-ind-commercial": {
+   "area": "龜山都市計畫",
+   "unit": "龜山都市計畫（部分工業區為商業區、住宅區、公園用地、道路用地、廣場兼停車場用地、綠地等）細部計畫 土地使用分區管制要點",
+   "file": "guishan-ind-commercial.json",
+   "base": {
+    "id": "PF000005000505",
+    "date": "2025-09-22",
+    "docNo": "府都計1140262257號"
+   },
+   "points": 9,
+   "zones": 2,
+   "needsReview": 0,
+   "checked": "2026-12-14",
+   "sourceSha256": "0ca6e69957ec37a917df9ce41e88be262709d6933a662bbc9f45238974f2d88e",
+   "known": [
+    "PF000005000120",
+    "PF000005000121",
+    "PF000005000505"
+   ],
+   "ocrUnchecked": 1
+  },
+  "guishan-luguang3": {
+   "area": "龜山都市計畫",
+   "unit": "龜山都市計畫（陸光三村）細部計畫（部分鄰里公園兼兒童遊戲場用地為文化設施用地）（供眷村故事館使用）土地使用分區管制要點",
+   "file": "guishan-luguang3.json",
+   "base": {
+    "id": "PF000005000122",
+    "date": "2014-11-10",
+    "docNo": "府城都1030268423號"
+   },
+   "points": 8,
+   "zones": 0,
+   "needsReview": 0,
+   "checked": "2026-12-14",
+   "sourceSha256": "4c80273fa27e89e3204f3d8d43c10450442884d9363eac749212f432d1b0007d",
+   "known": [
+    "PF000005000122"
+   ],
+   "ocrUnchecked": 0
+  },
+  "guishan-tra-underground": {
+   "area": "龜山都市計畫",
+   "unit": "龜山都市計畫（臺鐵都會區捷運化桃園段地下化建設計畫車站周邊及沿線地區）細部計畫 土地使用分區管制要點",
+   "file": "guishan-tra-underground.json",
+   "base": {
+    "id": "PF000005000390",
+    "date": "2021-06-23",
+    "docNo": "府都綜1100146232號"
+   },
+   "points": 10,
+   "zones": 2,
+   "needsReview": 0,
+   "checked": "2026-12-14",
+   "sourceSha256": "4c1e3a57da4f1665b8661229fb49ab5f48d6ff2e52b38d32d2ce41b915027a88",
+   "known": [
+    "PF000005000390"
+   ],
+   "ocrUnchecked": 0
+  },
   "hsr-taoyuan": {
    "area": "高速鐵路桃園車站特定區計畫",
    "unit": "高速鐵路桃園車站特定區細部計畫 土地使用分區管制要點",
@@ -38,6 +224,304 @@
     "PF000005000418",
     "PF000005000457",
     "PF000005000507"
+   ],
+   "ocrUnchecked": 0
+  },
+  "nankan-a10": {
+   "area": "南崁地區都市計畫",
+   "unit": "南崁地區都市計畫（配合桃園國際機場聯外捷運系統A10車站周邊土地開發計畫）細部計畫 土地使用分區管制要點",
+   "file": "nankan-a10.json",
+   "base": {
+    "id": "PF000005000509",
+    "date": "2025-12-09",
+    "docNo": "府都計1140346261號"
+   },
+   "points": 16,
+   "zones": 8,
+   "needsReview": 0,
+   "checked": "2026-12-14",
+   "sourceSha256": "b65d1fd04b3857777a4db9fd7fc93c910efeea710afd878b89a38ca3fa0a0b2d",
+   "known": [
+    "PF000005000254",
+    "PF000005000367",
+    "PF000005000410",
+    "PF000005000465",
+    "PF000005000509"
+   ],
+   "ocrUnchecked": 0
+  },
+  "nankan-arts-park": {
+   "area": "南崁地區都市計畫",
+   "unit": "南崁地區都市計畫（多功能藝文園區）細部計畫 土地使用分區管制要點",
+   "file": "nankan-arts-park.json",
+   "base": {
+    "id": "PF000005000441",
+    "date": "2022-09-30",
+    "docNo": "府都綜1110224714號"
+   },
+   "points": 8,
+   "zones": 2,
+   "needsReview": 0,
+   "checked": "2026-12-14",
+   "sourceSha256": "d68b4c59f371125e40acfa4624cfd20f99cd7454c8ba231f36d859a7f1e4d688",
+   "known": [
+    "PF000005000009",
+    "PF000005000028",
+    "PF000005000249",
+    "PF000005000325",
+    "PF000005000422",
+    "PF000005000441"
+   ],
+   "ocrUnchecked": 0
+  },
+  "nankan-jingguo": {
+   "area": "南崁地區都市計畫",
+   "unit": "南崁地區都市計畫（經國特區第一期開發計畫）細部計畫（第一階段）土地使用分區管制要點",
+   "file": "nankan-jingguo.json",
+   "base": {
+    "id": "PF000005000510",
+    "date": "2025-12-09",
+    "docNo": "府都計1140346261號"
+   },
+   "points": 14,
+   "zones": 3,
+   "needsReview": 1,
+   "checked": "2026-12-14",
+   "sourceSha256": "18b475d3b11023ecf7ae196960ad221c135cb8d12276a8f33b0d36a46bb30aa9",
+   "known": [
+    "PF000005000010",
+    "PF000005000018",
+    "PF000005000250",
+    "PF000005000328",
+    "PF000005000435",
+    "PF000005000510"
+   ],
+   "ocrUnchecked": 0
+  },
+  "nankan-north-freeway": {
+   "area": "南崁地區都市計畫",
+   "unit": "南崁地區都市計畫（高速公路北側地區）細部計畫 土地使用分區管制要點",
+   "file": "nankan-north-freeway.json",
+   "base": {
+    "id": "PF000005000454",
+    "date": "2023-11-21",
+    "docNo": "府都計1120303683號"
+   },
+   "points": 12,
+   "zones": 18,
+   "needsReview": 1,
+   "checked": "2026-12-14",
+   "sourceSha256": "59ed4b2dfb59000e48ef457895d045d8171d21df5b7d1065e3ef0132668ddd82",
+   "known": [
+    "PF000005000014",
+    "PF000005000280",
+    "PF000005000323",
+    "PF000005000436",
+    "PF000005000454",
+    "PF000005000483"
+   ],
+   "ocrUnchecked": 0
+  },
+  "nankan-south-freeway": {
+   "area": "南崁地區都市計畫",
+   "unit": "南崁地區都市計畫（高速公路南側地區）細部計畫 土地使用分區管制要點",
+   "file": "nankan-south-freeway.json",
+   "base": {
+    "id": "PF000005000453",
+    "date": "2023-11-21",
+    "docNo": "府都計1120303683號"
+   },
+   "points": 11,
+   "zones": 16,
+   "needsReview": 0,
+   "checked": "2026-12-14",
+   "sourceSha256": "bfbc349dc88daa3db0b4e815908c24e30139d24c36f0d731406f626ef2a1fde2",
+   "known": [
+    "PF000005000248",
+    "PF000005000453"
+   ],
+   "ocrUnchecked": 0
+  },
+  "nankan-stadium": {
+   "area": "南崁地區都市計畫",
+   "unit": "南崁地區都市計畫（部分公園用地為體育場用地、部分住宅區為公園用地）細部計畫 土地使用分區管制要點",
+   "file": "nankan-stadium.json",
+   "base": {
+    "id": "PF000005000253",
+    "date": "2016-10-17",
+    "docNo": "府都計105023159號"
+   },
+   "points": 6,
+   "zones": 2,
+   "needsReview": 0,
+   "checked": "2026-12-14",
+   "sourceSha256": "b498b1fff6180c4a99e2a3922b28a2239653bf3a3eb598f564323b62a533a224",
+   "known": [
+    "PF000005000252",
+    "PF000005000253"
+   ],
+   "ocrUnchecked": 0
+  },
+  "nankan-taoyuan-part": {
+   "area": "南崁地區都市計畫",
+   "unit": "南崁地區都市計畫（部分桃園市地區）細部計畫 土地使用分區管制要點",
+   "file": "nankan-taoyuan-part.json",
+   "base": {
+    "id": "PF000005000442",
+    "date": "2022-09-30",
+    "docNo": "府都綜1110224714號"
+   },
+   "points": 15,
+   "zones": 9,
+   "needsReview": 0,
+   "checked": "2026-12-14",
+   "sourceSha256": "64d1e3cb67c2f92283bfd68ff816f36f89653342044cd7ccaff1eff39dd9c70a",
+   "known": [
+    "PF000005000282",
+    "PF000005000324",
+    "PF000005000442"
+   ],
+   "ocrUnchecked": 0
+  },
+  "nankan-undetailed": {
+   "area": "南崁地區都市計畫",
+   "unit": "南崁地區都市計畫（未擬定細部計畫地區）土地使用分區管制要點",
+   "file": "nankan-undetailed.json",
+   "base": {
+    "id": "PF000005000440",
+    "date": "2022-09-30",
+    "docNo": "府都綜1110224714號"
+   },
+   "points": 18,
+   "zones": 12,
+   "needsReview": 0,
+   "checked": "2026-12-14",
+   "sourceSha256": "1bdcb41860eb25d9fb3d1abc1b0ae22b9b416b36ca540683a1e2625df7971468",
+   "known": [
+    "PF000005000015",
+    "PF000005000016",
+    "PF000005000327",
+    "PF000005000440"
+   ],
+   "ocrUnchecked": 0
+  },
+  "taoyuan-greenline": {
+   "area": "桃園市都市計畫",
+   "unit": "桃園市都市計畫（桃園都會區大眾捷運系統航空城捷運線【綠線】周邊地區）細部計畫 土地使用分區管制要點",
+   "file": "taoyuan-greenline.json",
+   "base": {
+    "id": "PF000005000330",
+    "date": "2019-01-30",
+    "docNo": "府都綜1080016630號"
+   },
+   "points": 7,
+   "zones": 0,
+   "needsReview": 0,
+   "checked": "2026-12-14",
+   "sourceSha256": "e8d97836b83a224bb1c07088493c89f9d1bb5ccf279f427c0b25d4445d0b3359",
+   "known": [
+    "PF000005000330"
+   ],
+   "ocrUnchecked": 1
+  },
+  "taoyuan-ind-b-residential": {
+   "area": "桃園市都市計畫",
+   "unit": "桃園市都市計畫（部分乙種工業區為住宅區、公園用地、綠地用地及道路用地；部分農業區為住宅區；部分道路用地修正開發方式）細部計畫 土地使用分區管制要點",
+   "file": "taoyuan-ind-b-residential.json",
+   "base": {
+    "id": "PF000005000502",
+    "date": "2025-09-22",
+    "docNo": "府都計1140262257號"
+   },
+   "points": 10,
+   "zones": 1,
+   "needsReview": 0,
+   "checked": "2026-12-14",
+   "sourceSha256": "c34439a42c1aab4463ad75ac0f27c4a7ad8c45dd7ea6ae4c67247bdb1a6ba82d",
+   "known": [
+    "PF000005000329",
+    "PF000005000502"
+   ],
+   "ocrUnchecked": 0
+  },
+  "taoyuan-sanmin": {
+   "area": "桃園市都市計畫",
+   "unit": "桃園市都市計畫（三民路以北、民生路內側以東至南崁溪整治線間）細部計畫 土地使用分區管制要點",
+   "file": "taoyuan-sanmin.json",
+   "base": {
+    "id": "PF000005000501",
+    "date": "2025-09-22",
+    "docNo": "府都計1140262257號"
+   },
+   "points": 14,
+   "zones": 7,
+   "needsReview": 0,
+   "checked": "2026-12-14",
+   "sourceSha256": "b24901e5cdcb6facd6eb659c2dc3146182a1c491f75f739fc1d6f9c60fd5b75c",
+   "known": [
+    "PF000005000232",
+    "PF000005000242",
+    "PF000005000243",
+    "PF000005000331",
+    "PF000005000423",
+    "PF000005000501"
+   ],
+   "ocrUnchecked": 1
+  },
+  "taoyuan-taoyuan-hs-west": {
+   "area": "桃園市都市計畫",
+   "unit": "桃園市都市計畫（桃園高中西側）細部計畫 土地使用分區管制要點",
+   "file": "taoyuan-taoyuan-hs-west.json",
+   "base": {
+    "id": "PF000005000235",
+    "date": "2009-03-16",
+    "docNo": "府城規0980091256號"
+   },
+   "points": 11,
+   "zones": 2,
+   "needsReview": 0,
+   "checked": "2026-12-14",
+   "sourceSha256": "c19f959ab6207202a5ab0a2b0d677f83bc1523b7919b77b26bbab1fab8fd142c",
+   "known": [
+    "PF000005000235"
+   ],
+   "ocrUnchecked": 0
+  },
+  "taoyuan-tra-underground": {
+   "area": "桃園市都市計畫",
+   "unit": "桃園市都市計畫（臺鐵都會區捷運化桃園段地下化建設計畫車站周邊及沿線地區）（第一階段）細部計畫 土地使用分區管制要點",
+   "file": "taoyuan-tra-underground.json",
+   "base": {
+    "id": "PF000005000391",
+    "date": "2021-06-30",
+    "docNo": "府都綜1100155418號"
+   },
+   "points": 13,
+   "zones": 1,
+   "needsReview": 0,
+   "checked": "2026-12-14",
+   "sourceSha256": "0d66812ceba28cb757cd4fddaeb1873d492545923d100c9b296d2e5900a74e6d",
+   "known": [
+    "PF000005000391"
+   ],
+   "ocrUnchecked": 0
+  },
+  "taoyuan-wenzhong-n": {
+   "area": "桃園市都市計畫",
+   "unit": "桃園市都市計畫（文中北路北側文教區）細部計畫 土地使用分區管制要點",
+   "file": "taoyuan-wenzhong-n.json",
+   "base": {
+    "id": "PF000005000238",
+    "date": "2011-07-29",
+    "docNo": "府城都1000289713號"
+   },
+   "points": 7,
+   "zones": 1,
+   "needsReview": 0,
+   "checked": "2026-12-14",
+   "sourceSha256": "1e2f6105bc5b80978e24211508789df7a5710abfaff1d68e6765601ef40c5da4",
+   "known": [
+    "PF000005000238"
    ],
    "ocrUnchecked": 0
   },
@@ -240,6 +724,93 @@
     "PF000005000464",
     "PF000005000478",
     "PF000005000495"
+   ],
+   "ocrUnchecked": 0
+  },
+  "zonggwan-ind15": {
+   "area": "縱貫公路桃園內壢間都市計畫",
+   "unit": "縱貫公路桃園內壢間都市計畫（部分工15工業區為第二種住宅區、公園用地、綠地、道路用地及停車場用地）（茄苳段421地號等8筆土地）細部計畫 土地使用分區管制要點",
+   "file": "zonggwan-ind15.json",
+   "base": {
+    "id": "PF000005000506",
+    "date": "2025-09-22",
+    "docNo": "府都計1140262257號"
+   },
+   "points": 11,
+   "zones": 2,
+   "needsReview": 0,
+   "checked": "2026-12-14",
+   "sourceSha256": "a438a72702c8a8273da657c7e5adb4473b7d563fe7aad9f81265a2a36a49a644",
+   "known": [
+    "PF000005000351",
+    "PF000005000506"
+   ],
+   "ocrUnchecked": 1
+  },
+  "zonggwan-main": {
+   "area": "縱貫公路桃園內壢間都市計畫",
+   "unit": "縱貫公路桃園內壢間都市計畫（縱貫地區）細部計畫 土地使用分區管制要點",
+   "file": "zonggwan-main.json",
+   "base": {
+    "id": "PF000005000467",
+    "date": "2022-10-31",
+    "docNo": "府都計1110295144號"
+   },
+   "points": 30,
+   "zones": 15,
+   "needsReview": 0,
+   "checked": "2026-12-14",
+   "sourceSha256": "f17729aa2732e2b16cfcd50b1e51b7e2950056cde605f8a647fb95bbad051281",
+   "known": [
+    "PF000005000089",
+    "PF000005000298",
+    "PF000005000467",
+    "PF000005000468"
+   ],
+   "ocrUnchecked": 0
+  },
+  "zonggwan-tra-underground": {
+   "area": "縱貫公路桃園內壢間都市計畫",
+   "unit": "縱貫公路桃園內壢間都市計畫（臺鐵都會區捷運化桃園段地下化建設計畫車站周邊及沿線地區）細部計畫 土地使用分區管制要點",
+   "file": "zonggwan-tra-underground.json",
+   "base": {
+    "id": "PF000005000401",
+    "date": "2021-07-02",
+    "docNo": "府都綜1100155417號"
+   },
+   "points": 13,
+   "zones": 0,
+   "needsReview": 0,
+   "checked": "2026-12-14",
+   "sourceSha256": "f3fde4025d8e2d39cd4292ed2f2a9f308a6c9e9fa4bb834eb36bda7a0453c570",
+   "known": [
+    "PF000005000401"
+   ],
+   "ocrUnchecked": 0
+  },
+  "zonggwan-zhonglu": {
+   "area": "縱貫公路桃園內壢間都市計畫",
+   "unit": "縱貫公路桃園內壢間都市計畫（中路地區）細部計畫 土地使用分區管制要點",
+   "file": "zonggwan-zhonglu.json",
+   "base": {
+    "id": "PF000005000511",
+    "date": "2025-12-09",
+    "docNo": "府都計1140346261號"
+   },
+   "points": 22,
+   "zones": 16,
+   "needsReview": 2,
+   "checked": "2026-12-14",
+   "sourceSha256": "cf45eb3f3f2f00b2304a64313d8856432a3e903db6e97d5b521a80ccb443ce3f",
+   "known": [
+    "PF000005000095",
+    "PF000005000096",
+    "PF000005000097",
+    "PF000005000098",
+    "PF000005000100",
+    "PF000005000102",
+    "PF000005000466",
+    "PF000005000511"
    ],
    "ocrUnchecked": 0
   }

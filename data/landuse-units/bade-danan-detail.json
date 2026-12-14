@@ -1,0 +1,120 @@
+{
+ "id": "bade-danan-detail",
+ "area": "八德(大湳地區)都市計畫",
+ "unit": "八德（大湳地區）細部計畫 土地使用分區管制要點（全區通用）",
+ "scope": "八德（大湳地區）都市計畫區。已公告實施的細部計畫地區（不含僅單獨訂定土管要點者）細部計畫另有規定者從其規定，未載明者適用本要點（第二點）。",
+ "method": "以 2022-07-21 公告的完整土管要點為底，逐點比對前一版（2020-09-10）標出本次修改；條文取自原檔文字層。數字表（zones）由條文自動擷取後人工檢查，可能不完整，沒列到的分區請讀條文；退縮等規定以條文為準。",
+ "checked": "2026-12-14",
+ "base": {
+  "id": "PF000005000425",
+  "points": 20,
+  "ocrChecked": [],
+  "previous": {
+   "id": "PF000005000356"
+  }
+ },
+ "zones": [
+  {
+   "zone": "住宅區",
+   "coverage": 60,
+   "floorArea": 200,
+   "point": "3"
+  },
+  {
+   "zone": "商業區",
+   "coverage": 80,
+   "floorArea": 350,
+   "point": "4"
+  },
+  {
+   "zone": "乙種工業區",
+   "coverage": 70,
+   "floorArea": 210,
+   "point": "5"
+  },
+  {
+   "zone": "產業專用區",
+   "coverage": 50,
+   "floorArea": 250,
+   "point": "6"
+  },
+  {
+   "zone": "機關用地",
+   "coverage": 50,
+   "floorArea": 250,
+   "point": "7"
+  },
+  {
+   "zone": "學校用地（含國中以下）",
+   "coverage": 50,
+   "floorArea": 150,
+   "point": "8"
+  },
+  {
+   "zone": "市場用地",
+   "coverage": 60,
+   "floorArea": 240,
+   "point": "9"
+  },
+  {
+   "zone": "變電所用地",
+   "coverage": 50,
+   "floorArea": 250,
+   "point": "10"
+  },
+  {
+   "zone": "捷運系統用地(G04-2)",
+   "coverage": 70,
+   "floorArea": 350,
+   "point": "11"
+  },
+  {
+   "zone": "捷運開發區(G04-1)",
+   "coverage": 70,
+   "floorArea": 350,
+   "point": "11"
+  },
+  {
+   "zone": "捷運開發區(G04-3)",
+   "coverage": 50,
+   "floorArea": 350,
+   "point": "11"
+  },
+  {
+   "zone": "體育場用地",
+   "coverage": 60,
+   "floorArea": 250,
+   "point": "12"
+  }
+ ],
+ "setbacks": [],
+ "overlays": [],
+ "related": [
+  {
+   "id": "PF000005000356",
+   "relation": "前一版",
+   "note": "109 年第三次通盤檢討第三階段的完整要點，本整編逐點比對的前一版。"
+  },
+  {
+   "id": "PF000005000428",
+   "relation": "主要計畫",
+   "note": "111 年主要計畫土管要點專案通盤檢討（同日公告）。"
+  },
+  {
+   "id": "PF000005000055",
+   "relation": "沿革",
+   "note": "107 年第三次通盤檢討第一階段。"
+  },
+  {
+   "id": "PF000005000051",
+   "relation": "沿革",
+   "note": "97 年增修訂土管要點（OCR）。"
+  }
+ ],
+ "needsReview": [
+  {
+   "point": "2",
+   "issue": "基地若在已公告的細部計畫（廣豐桃園廠及鄰近地區、原工六、第一、二鄰里、工商綜合專用區等）內，先依該細部計畫書。"
+  }
+ ]
+}

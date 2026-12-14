@@ -76,7 +76,7 @@ def split_points(pages, first_page=None, last_page=None, start_no=1, style='cn')
                 n, rest = (cn2int(m.group(1) or m.group(2)), m.group(4)) if m and not m.group(3) else (None, None)
             if n is not None:
                 if n == expect:
-                    cur = {'no': str(n), 'chapter': chapter, 'lines': [rest], 'pages': [p['n']]}
+                    cur = {'no': str(n), 'chapter': chapter, 'lines': [rest.lstrip('：: ')], 'pages': [p['n']]}
                     points.append(cur); expect = n + 1
                     continue
             if cur is not None:
@@ -209,6 +209,8 @@ def build(cfg, items):
 
 def doc_reason(doc):
     """Why an announcement has no consolidated unit, judged from its archived text alone."""
+    if re.search(r'桃園市捷運場站周邊地區|捷運及鐵路場站周邊地區', doc['title']):
+        return '全市捷運及鐵路場站周邊增額容積規定（各計畫區共用一份），內容多已併入各細部計畫要點的增額容積條文。'
     text = ''.join(p['text'] for p in doc['pages'])
     body = re.sub(r'\s', '', text)
     if body and sum(1 for c in body if '\u4e00' <= c <= '\u9fff' or c.isascii() or c in '，。、；：「」（）％') / len(body) < 0.6:

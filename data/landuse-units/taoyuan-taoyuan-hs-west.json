@@ -1,0 +1,31 @@
+{
+ "id": "taoyuan-taoyuan-hs-west",
+ "area": "桃園市都市計畫",
+ "unit": "桃園市都市計畫（桃園高中西側）細部計畫 土地使用分區管制要點",
+ "scope": "桃園高中西側細部計畫範圍。",
+ "method": "以 2009-03-16 公告的完整土管要點為底；條文取自原檔文字層。數字表（zones）由條文自動擷取後人工檢查，可能不完整，沒列到的分區請讀條文；退縮等規定以條文為準。",
+ "checked": "2026-12-14",
+ "base": {
+  "id": "PF000005000235",
+  "points": 11,
+  "ocrChecked": []
+ },
+ "zones": [
+  {
+   "zone": "住宅區",
+   "coverage": 50,
+   "floorArea": 230,
+   "point": "3"
+  },
+  {
+   "zone": "停車場用地（限平面使用）",
+   "coverage": 10,
+   "floorArea": 20,
+   "point": "4"
+  }
+ ],
+ "setbacks": [],
+ "overlays": [],
+ "related": [],
+ "needsReview": []
+}

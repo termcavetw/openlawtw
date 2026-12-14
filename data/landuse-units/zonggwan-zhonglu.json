@@ -1,0 +1,166 @@
+{
+ "id": "zonggwan-zhonglu",
+ "area": "縱貫公路桃園內壢間都市計畫",
+ "unit": "縱貫公路桃園內壢間都市計畫（中路地區）細部計畫 土地使用分區管制要點",
+ "scope": "中路地區整體開發計畫範圍（跨桃園市、南崁地區、縱貫公路桃園內壢間三個都市計畫區，同一份要點）。",
+ "method": "以 2025-12-09 公告的完整土管要點為底，逐點比對前一版（2022-10-31）標出本次修改；條文取自原檔文字層。數字表（zones）由條文自動擷取後人工檢查，可能不完整，沒列到的分區請讀條文；退縮等規定以條文為準。",
+ "checked": "2026-12-14",
+ "base": {
+  "id": "PF000005000511",
+  "points": 22,
+  "ocrChecked": [],
+  "previous": {
+   "id": "PF000005000466"
+  }
+ },
+ "tables": {
+  "8": "本點含表格，原檔文字層排版已打散；數字見 zones。"
+ },
+ "zones": [
+  {
+   "zone": "住宅區(再發展區)",
+   "coverage": 50,
+   "floorArea": 150,
+   "point": "2"
+  },
+  {
+   "zone": "住宅區",
+   "coverage": 50,
+   "floorArea": 200,
+   "point": "2"
+  },
+  {
+   "zone": "第一種住宅區",
+   "coverage": 60,
+   "floorArea": 180,
+   "point": "2"
+  },
+  {
+   "zone": "第一之一種住宅區",
+   "coverage": 50,
+   "floorArea": 210,
+   "point": "2"
+  },
+  {
+   "zone": "第一之二種住宅區",
+   "coverage": 50,
+   "floorArea": 230,
+   "point": "2"
+  },
+  {
+   "zone": "第二種住宅區",
+   "coverage": 60,
+   "floorArea": 240,
+   "point": "2"
+  },
+  {
+   "zone": "行政區",
+   "coverage": 50,
+   "floorArea": 250,
+   "point": "3"
+  },
+  {
+   "zone": "零星工業區",
+   "coverage": 70,
+   "floorArea": 210,
+   "point": "4"
+  },
+  {
+   "zone": "加油站專用區",
+   "coverage": 40,
+   "floorArea": 80,
+   "point": "5"
+  },
+  {
+   "zone": "宗教專用區",
+   "coverage": 40,
+   "floorArea": 80,
+   "point": "6"
+  },
+  {
+   "zone": "畜產專用區",
+   "coverage": 60,
+   "floorArea": 120,
+   "point": "7"
+  },
+  {
+   "zone": "機關用地",
+   "coverage": 50,
+   "floorArea": 250,
+   "point": "8"
+  },
+  {
+   "zone": "停車場用地（平面）",
+   "coverage": 10,
+   "floorArea": 20,
+   "point": "8"
+  },
+  {
+   "zone": "停車場用地（立體）",
+   "coverage": 70,
+   "floorArea": 480,
+   "point": "8"
+  },
+  {
+   "zone": "學校用地（文小）",
+   "coverage": 50,
+   "floorArea": 150,
+   "point": "8"
+  },
+  {
+   "zone": "學校用地（文中）",
+   "coverage": 50,
+   "floorArea": 150,
+   "point": "8"
+  }
+ ],
+ "setbacks": [],
+ "overlays": [],
+ "related": [
+  {
+   "id": "PF000005000466",
+   "relation": "前一版",
+   "note": "111 年第一次通盤檢討第一階段的完整要點，本整編逐點比對的前一版。"
+  },
+  {
+   "id": "PF000005000102",
+   "relation": "沿革",
+   "note": "107 年配合區段徵收第二階段。"
+  },
+  {
+   "id": "PF000005000100",
+   "relation": "沿革",
+   "note": "105 年配合區段徵收第一階段。"
+  },
+  {
+   "id": "PF000005000098",
+   "relation": "沿革",
+   "note": "104 年配合桃園陸橋及住宅政策增修訂。"
+  },
+  {
+   "id": "PF000005000097",
+   "relation": "沿革",
+   "note": "103 年修訂土管要點。"
+  },
+  {
+   "id": "PF000005000096",
+   "relation": "沿革",
+   "note": "102 年擬定細部計畫。"
+  },
+  {
+   "id": "PF000005000095",
+   "relation": "主要計畫",
+   "note": "102 年同案主要計畫變更。"
+  }
+ ],
+ "needsReview": [
+  {
+   "point": "2",
+   "issue": "第一之一種、第一之二種住宅區繳納代金後基準容積率得提升至 240%；依住宅政策興建者另有規定。"
+  },
+  {
+   "point": "1",
+   "issue": "桃園市都市計畫與南崁地區都市計畫的檔案裡也收了這份要點的副本（見各區待整編清單）。"
+  }
+ ]
+}

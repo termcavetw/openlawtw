@@ -1,0 +1,129 @@
+{
+ "id": "zonggwan-main",
+ "area": "縱貫公路桃園內壢間都市計畫",
+ "unit": "縱貫公路桃園內壢間都市計畫（縱貫地區）細部計畫 土地使用分區管制要點",
+ "scope": "縱貫地區細部計畫範圍（中路地區等另訂細部計畫者除外）。",
+ "method": "以 2022-10-31 公告的完整土管要點為底；條文取自原檔文字層。數字表（zones）由條文自動擷取後人工檢查，可能不完整，沒列到的分區請讀條文；退縮等規定以條文為準。",
+ "checked": "2026-12-14",
+ "base": {
+  "id": "PF000005000467",
+  "points": 30,
+  "ocrChecked": []
+ },
+ "tables": {
+  "2": "本點含表格，原檔文字層排版已打散；數字見 zones。",
+  "14": "本點含表格，原檔文字層排版已打散；數字見 zones。"
+ },
+ "zones": [
+  {
+   "zone": "第一種住宅區",
+   "coverage": 60,
+   "floorArea": 180,
+   "point": "2"
+  },
+  {
+   "zone": "第二種住宅區",
+   "coverage": 60,
+   "floorArea": 240,
+   "point": "2"
+  },
+  {
+   "zone": "商業區",
+   "coverage": 80,
+   "floorArea": 380,
+   "point": "3"
+  },
+  {
+   "zone": "乙種工業區及零星工業區",
+   "coverage": 70,
+   "floorArea": 210,
+   "point": "4"
+  },
+  {
+   "zone": "宗教專用區",
+   "coverage": 40,
+   "floorArea": 120,
+   "point": "7"
+  },
+  {
+   "zone": "加油站專用區",
+   "coverage": 40,
+   "floorArea": 80,
+   "point": "8"
+  },
+  {
+   "zone": "自來水事業專用區",
+   "coverage": 50,
+   "floorArea": 250,
+   "point": "10"
+  },
+  {
+   "zone": "自來水事業用地",
+   "coverage": 50,
+   "floorArea": 250,
+   "point": "12"
+  },
+  {
+   "zone": "機關用地",
+   "coverage": 50,
+   "floorArea": 250,
+   "point": "13"
+  },
+  {
+   "zone": "學校用地（國中以下）",
+   "coverage": 50,
+   "floorArea": 150,
+   "point": "14"
+  },
+  {
+   "zone": "學校用地（高中職）",
+   "coverage": 50,
+   "floorArea": 200,
+   "point": "14"
+  },
+  {
+   "zone": "市場用地",
+   "coverage": 50,
+   "floorArea": 240,
+   "point": "15"
+  },
+  {
+   "zone": "醫院用地",
+   "coverage": 50,
+   "floorArea": 480,
+   "point": "16"
+  },
+  {
+   "zone": "體育場用地",
+   "coverage": 60,
+   "floorArea": 250,
+   "point": "18"
+  },
+  {
+   "zone": "滯洪池用地兼供公園使用",
+   "coverage": 10,
+   "floorArea": 15,
+   "point": "19"
+  }
+ ],
+ "setbacks": [],
+ "overlays": [],
+ "related": [
+  {
+   "id": "PF000005000089",
+   "relation": "沿革",
+   "note": "86 年訂定的土管要點（OCR）。"
+  },
+  {
+   "id": "PF000005000468",
+   "relation": "主要計畫",
+   "note": "111 年主要計畫土管要點專案通盤檢討。"
+  },
+  {
+   "id": "PF000005000298",
+   "relation": "沿革",
+   "note": "105 年都市計畫圖重製專案通盤檢討。"
+  }
+ ],
+ "needsReview": []
+}

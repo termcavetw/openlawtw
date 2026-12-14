@@ -1,0 +1,165 @@
+{
+ "id": "nankan-north-freeway",
+ "area": "南崁地區都市計畫",
+ "unit": "南崁地區都市計畫（高速公路北側地區）細部計畫 土地使用分區管制要點",
+ "scope": "南崁地區高速公路北側地區細部計畫範圍。",
+ "method": "以 2023-11-21 公告的完整土管要點為底，逐點比對前一版（2022-10-28）標出本次修改；條文取自原檔文字層。數字表（zones）由條文自動擷取後人工檢查，可能不完整，沒列到的分區請讀條文；退縮等規定以條文為準。",
+ "checked": "2026-12-14",
+ "base": {
+  "id": "PF000005000454",
+  "points": 12,
+  "ocrChecked": [],
+  "previous": {
+   "id": "PF000005000436"
+  }
+ },
+ "tables": {
+  "2": "本點含表格，原檔文字層排版已打散；數字見 zones。",
+  "5": "本點含表格，原檔文字層排版已打散；數字見 zones。"
+ },
+ "zones": [
+  {
+   "zone": "住宅區",
+   "coverage": 60,
+   "floorArea": 200,
+   "point": "2"
+  },
+  {
+   "zone": "商業區",
+   "coverage": 80,
+   "floorArea": 350,
+   "point": "2"
+  },
+  {
+   "zone": "乙種工業區",
+   "coverage": 70,
+   "floorArea": 210,
+   "point": "2"
+  },
+  {
+   "zone": "零星工業區",
+   "coverage": 70,
+   "floorArea": 210,
+   "point": "2"
+  },
+  {
+   "zone": "宗教專用區",
+   "coverage": 60,
+   "floorArea": 120,
+   "point": "2"
+  },
+  {
+   "zone": "公園用地",
+   "coverage": 15,
+   "floorArea": 45,
+   "point": "5"
+  },
+  {
+   "zone": "機關用地",
+   "coverage": 50,
+   "floorArea": 250,
+   "point": "5"
+  },
+  {
+   "zone": "學校用地（文小）",
+   "coverage": 50,
+   "floorArea": 150,
+   "point": "5"
+  },
+  {
+   "zone": "學校用地（文中）",
+   "coverage": 50,
+   "floorArea": 150,
+   "point": "5"
+  },
+  {
+   "zone": "學校用地（文高）",
+   "coverage": 50,
+   "floorArea": 200,
+   "point": "5"
+  },
+  {
+   "zone": "市場用地",
+   "coverage": 50,
+   "floorArea": 240,
+   "point": "5"
+  },
+  {
+   "zone": "加油站用地",
+   "coverage": 40,
+   "floorArea": 120,
+   "point": "5"
+  },
+  {
+   "zone": "體育場用地",
+   "coverage": 60,
+   "floorArea": 250,
+   "point": "5"
+  },
+  {
+   "zone": "省立育幼院用地",
+   "coverage": 50,
+   "floorArea": 150,
+   "point": "5"
+  },
+  {
+   "zone": "變電所用地（變一、變四）",
+   "coverage": 40,
+   "floorArea": 160,
+   "point": "5"
+  },
+  {
+   "zone": "變電所用地（變三）",
+   "coverage": 50,
+   "floorArea": 250,
+   "point": "5"
+  },
+  {
+   "zone": "污水處理廠用地",
+   "coverage": 60,
+   "floorArea": 120,
+   "point": "5"
+  },
+  {
+   "zone": "捷運車站用地及捷運車站用地(兼供道路使用)",
+   "coverage": 70,
+   "floorArea": 200,
+   "point": "6"
+  }
+ ],
+ "setbacks": [],
+ "overlays": [],
+ "related": [
+  {
+   "id": "PF000005000436",
+   "relation": "前一版",
+   "note": "111 年第一次通盤檢討第一階段的完整要點，本整編逐點比對的前一版。"
+  },
+  {
+   "id": "PF000005000280",
+   "relation": "沿革",
+   "note": "102 年工十四至工三十三工業區細部計畫第一次通盤檢討。"
+  },
+  {
+   "id": "PF000005000323",
+   "relation": "沿革",
+   "note": "108 年工十四至工三十三工業區要點配合捷運綠線修訂。"
+  },
+  {
+   "id": "PF000005000014",
+   "relation": "沿革",
+   "note": "91 年擬定工十四至工三十三工業區細部計畫（OCR）。"
+  },
+  {
+   "id": "PF000005000483",
+   "relation": "後續個案變更",
+   "note": "114 年文高一用地變更為住宅區、油業事業用地及文小用地的個案細部計畫，範圍內另訂管制（見該公告）。"
+  }
+ ],
+ "needsReview": [
+  {
+   "point": "1",
+   "issue": "114 年 5 月 15 日「文高一用地為住宅區、油業事業用地及文小用地」個案變更另訂了該範圍的管制，基地在該範圍內請讀該公告。"
+  }
+ ]
+}
