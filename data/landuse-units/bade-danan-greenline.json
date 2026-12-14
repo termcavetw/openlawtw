@@ -1,0 +1,39 @@
+{
+ "id": "bade-danan-greenline",
+ "area": "八德(大湳地區)都市計畫",
+ "unit": "八德（大湳地區）都市計畫（桃園都會區大眾捷運系統航空城捷運線【綠線】周邊地區）細部計畫 土地使用分區管制要點",
+ "scope": "捷運綠線 G04、G05 周邊捷運系統用地與捷運開發區。",
+ "method": "以 2019-01-30 公告的完整土管要點為底；條文取自原檔文字層。數字表（zones）由條文自動擷取後人工檢查，可能不完整，沒列到的分區請讀條文；退縮等規定以條文為準。",
+ "checked": "2026-12-14",
+ "base": {
+  "id": "PF000005000322",
+  "points": 11,
+  "ocrChecked": [],
+  "style": "paren",
+  "lastPage": 3
+ },
+ "zones": [
+  {
+   "zone": "捷運系統用地(G04-2)",
+   "coverage": 70,
+   "floorArea": 350,
+   "point": "2"
+  },
+  {
+   "zone": "捷運開發區(G04-1)",
+   "coverage": 70,
+   "floorArea": 350,
+   "point": "3"
+  },
+  {
+   "zone": "捷運開發區(G04-3)",
+   "coverage": 50,
+   "floorArea": 350,
+   "point": "4"
+  }
+ ],
+ "setbacks": [],
+ "overlays": [],
+ "related": [],
+ "needsReview": []
+}

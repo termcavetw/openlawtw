@@ -223,7 +223,7 @@ def doc_reason(doc):
     body = re.sub(r'\s', '', text)
     if body and sum(1 for c in body if '\u4e00' <= c <= '\u9fff' or c.isascii() or c in '，。、；：「」（）％') / len(body) < 0.6:
         return '原檔文字層亂碼，需重新 OCR'
-    if re.search(r'原(?:計畫)?條文|現行條文', text) and re.search(r'(?:修正|修訂|變更後|檢討後|新)條文', text):
+    if re.search(r'原(?:計畫)?條文|現行條文', text) and re.search(r'(?:修正|修訂|增[(（]修[)）]訂|變更後|檢討後|新)條文', text):
         return '對照表格式（原條文／修正條文），未整編'
     if len(split_points(doc['pages'])) < 3:
         return '沒有可切分的土管條文（多為主要計畫變更、計畫書摘錄或 OCR 品質不足）'
