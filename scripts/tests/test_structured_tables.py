@@ -16,7 +16,7 @@ class Tables(unittest.TestCase):
     def test_every_table_names_its_source(self):
         laws = json.loads((ROOT / 'public/data/laws.json').read_text(encoding='utf-8'))
         files = sorted(T.glob('*.json'))
-        self.assertGreaterEqual(len(files), 9)
+        self.assertGreaterEqual(len(files), 14)
         for p in files:
             t = json.loads(p.read_text(encoding='utf-8'))
             with self.subTest(table=p.stem):
@@ -25,6 +25,38 @@ class Tables(unittest.TestCase):
                 self.assertIn(t['source']['kind'], ('article', 'attachment'))
                 self.assertRegex(t['source']['sha256'], r'^[0-9a-f]{64}$')
                 self.assertTrue(t['rows'] and t['columns'] and t['method'])
+
+    def test_use_groups(self):
+        groups = [r['group'] for r in load('use-groups')['rows']]
+        self.assertEqual(groups, GROUPS)
+        ex = load('use-group-examples')['rows']
+        self.assertEqual(sorted({r['group'] for r in ex}), sorted(GROUPS))
+        ktv = [r for r in ex if any(p.startswith('視聽歌唱場所') for p in r['places'])]
+        self.assertEqual([r['group'] for r in ktv], ['B-1'])
+        self.assertIn('幼兒園', [p for r in ex if r['group'] == 'F-3' for p in r['places']])
+
+    def test_taoyuan_zoning_uses(self):
+        rows = load('taoyuan-zoning-uses')['rows']
+        res = [r for r in rows if r['zone'] == '住宅區'][0]
+        self.assertEqual(res['mode'], 'banned')
+        self.assertTrue(any(c['article'] == '第 15 條' for c in res['conditional']))
+        laws = json.loads((ROOT / 'public/data/laws.json').read_text(encoding='utf-8'))
+        arts = {a['no']: re.sub(r'\s+', '', a['text']) for a in laws['桃園市-GL001628']['articles']}
+        for r in rows:
+            for e in r[r['mode']]:
+                self.assertIn(e['text'].rstrip('：:'), arts[r['article']])
+
+    def test_fire_tables(self):
+        classes = load('fire-place-classes')['rows']
+        self.assertEqual(len([r for r in classes if r['class'] == '甲類']), 7)
+        eq = {r['equipment']: r for r in load('fire-equipment-places')['rows']}
+        self.assertIn('滅火器', eq)
+        self.assertEqual(eq['緊急照明設備']['places'][0]['classes'], ['甲類', '丙類', '戊類'])
+
+    def test_taoyuan_coverage_history(self):
+        old = load('taoyuan-public-facility-coverage')['history'][0]
+        self.assertEqual(old['missingRows'], ['體育場用地'])
+        self.assertRegex(load('taoyuan-urban-zoning-coverage')['history'][0]['sha256'], r'^[0-9a-f]{64}$')
 
     def test_parking_59(self):
         t = load('parking-59')

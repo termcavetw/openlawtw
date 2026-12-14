@@ -33,7 +33,8 @@ export async function structuredTables(root, laws) {
   const tables = {};
   for (const file of files) {
     const t = JSON.parse(await readFile(join(root, 'data/structured-tables', file), 'utf8'));
-    const sources = [t.source, t.source.table].filter(Boolean);
+    // A table drawn from several articles lists the others in source.articles; each is checked the same way.
+    const sources = [t.source, t.source.table, ...(t.source.articles || []).map(a => ({kind: 'article', ...a}))].filter(Boolean);
     const checks = [];
     for (const s of sources) {
       const now = await currentHash(root, laws, t, s);
