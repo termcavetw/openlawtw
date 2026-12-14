@@ -45,12 +45,15 @@ def cn2int(s):
 
 POINT = re.compile(r'^\s{0,2}(?:第\s*([一二三四五六七八九十百零〇]+)\s*點\s*|([一二三四五六七八九十百零〇]+)\s*(?:之\s*([一二三四五六七八九十]+)\s*)?、)\s*(.*)$')
 CHAPTER = re.compile(r'^\s*第\s*([一二三四五六七八九十]+)\s*章\s*(.*)$')
+PAREN = re.compile(r'^\s{0,3}[\(（]\s*([一二三四五六七八九十百零〇]+)\s*[\)）]\s*(.*)$')
+ARABIC = re.compile(r'^\s{0,3}(\d{1,2})\s*[、.．]\s*(?!\d)(.*)$')
 PAGENO = re.compile(r'^\s*[-－]?\s*\d+\s*[-－]?\s*$')
 
 
-def split_points(pages, first_page=None, last_page=None, start_no=1):
-    """Cut the pages into points 「一、」「二、」… (or 「第一點」), accepting a number only when it is the next one,
-    so numbered sub-items inside a point do not cut it. Returns [{no, chapter, text, pages}]."""
+def split_points(pages, first_page=None, last_page=None, start_no=1, style='cn'):
+    """Cut the pages into points 「一、」「二、」… (or 「第一點」; style 'paren' for 「(一)」, 'arabic' for 「1.」),
+    accepting a number only when it is the next one, so numbered sub-items inside a point do not cut it.
+    Returns [{no, chapter, text, pages}]."""
     points, cur, chapter, expect = [], None, None, start_no
     for p in pages:
         if first_page and p['n'] < first_page or last_page and p['n'] > last_page:
@@ -62,11 +65,18 @@ def split_points(pages, first_page=None, last_page=None, start_no=1):
             if m and len(m.group(2).strip()) < 40:
                 chapter = f"第{m.group(1)}章 {m.group(2).strip()}".strip()
                 continue
-            m = POINT.match(line)
-            if m and not m.group(3):
-                n = cn2int(m.group(1) or m.group(2))
+            if style == 'paren':
+                m = PAREN.match(line)
+                n, rest = (cn2int(m.group(1)), m.group(2)) if m else (None, None)
+            elif style == 'arabic':
+                m = ARABIC.match(line)
+                n, rest = (int(m.group(1)), m.group(2)) if m else (None, None)
+            else:
+                m = POINT.match(line)
+                n, rest = (cn2int(m.group(1) or m.group(2)), m.group(4)) if m and not m.group(3) else (None, None)
+            if n is not None:
                 if n == expect:
-                    cur = {'no': str(n), 'chapter': chapter, 'lines': [m.group(4)], 'pages': [p['n']]}
+                    cur = {'no': str(n), 'chapter': chapter, 'lines': [rest], 'pages': [p['n']]}
                     points.append(cur); expect = n + 1
                     continue
             if cur is not None:
@@ -75,6 +85,12 @@ def split_points(pages, first_page=None, last_page=None, start_no=1):
                     cur['pages'].append(p['n'])
     for x in points:
         x['text'] = '\n'.join(l.rstrip() for l in x.pop('lines')).strip()
+    if points:
+        # The closing point (「本要點未規定事項，適用其他法令規定。」) is followed by figures and appendices.
+        last = points[-1]
+        m = re.match(r'(?:本(?:要點|計畫)?)?未(?:規定|載明|列)?(?:之)?事項[^。]*。', re.sub(r'\s+', '', last['text']))
+        if m:
+            last['text'], last['pages'] = m.group(0), last['pages'][:1]
     return points
 
 
@@ -91,7 +107,7 @@ def build(cfg, items):
     base = items[cfg['base']['id']]
     pages = base['pages']
     ocr_pages = {p['n'] for p in pages if p.get('ocr')}
-    pts = split_points(pages, cfg['base'].get('firstPage'), cfg['base'].get('lastPage'))
+    pts = split_points(pages, cfg['base'].get('firstPage'), cfg['base'].get('lastPage'), style=cfg['base'].get('style', 'cn'))
     expected = cfg['base'].get('points')
     if expected and len(pts) != expected:
         raise SystemExit(f"{cfg['id']}: expected {expected} points in {cfg['base']['id']}, found {len(pts)}")
@@ -120,7 +136,8 @@ def build(cfg, items):
     prev_cfg = cfg['base'].get('previous')
     if prev_cfg:
         prev_doc = items[prev_cfg['id']]
-        prev_pts = split_points(prev_doc['pages'], prev_cfg.get('firstPage'), prev_cfg.get('lastPage'))
+        prev_pts = split_points(prev_doc['pages'], prev_cfg.get('firstPage'), prev_cfg.get('lastPage'),
+                                style=prev_cfg.get('style', 'cn'))
         norm = lambda t: re.sub(r'\s+', '', unicodedata.normalize('NFKC', t))
         matches = []
         for p in pts:
@@ -190,6 +207,19 @@ def build(cfg, items):
     }
 
 
+def doc_reason(doc):
+    """Why an announcement has no consolidated unit, judged from its archived text alone."""
+    text = ''.join(p['text'] for p in doc['pages'])
+    body = re.sub(r'\s', '', text)
+    if body and sum(1 for c in body if '\u4e00' <= c <= '\u9fff' or c.isascii() or c in '，。、；：「」（）％') / len(body) < 0.6:
+        return '原檔文字層亂碼，需重新 OCR'
+    if re.search(r'原條文|現行條文', text) and re.search(r'修正條文|修訂條文|變更後條文|新條文', text):
+        return '對照表格式（原條文／修正條文），未整編'
+    if len(split_points(doc['pages'])) < 3:
+        return '沒有可切分的土管條文（多為主要計畫變更、計畫書摘錄或 OCR 品質不足）'
+    return '尚未整編'
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument('--only', nargs='*')
@@ -208,9 +238,30 @@ def main():
                             'base': {k: unit['base'][k] for k in ('id', 'date', 'docNo')},
                             'points': len(unit['points']), 'zones': len(unit['zones']),
                             'needsReview': len(unit['needsReview']), 'checked': unit['checked'],
-                            'sourceSha256': unit['base']['sourceSha256'], 'known': unit['known']}
+                            'sourceSha256': unit['base']['sourceSha256'], 'known': unit['known'],
+                            'ocrUnchecked': sum(1 for p in unit['points'] if p.get('ocr') and not p.get('ocrChecked'))}
         print(cfg['id'], len(unit['points']), 'points', len(unit['zones']), 'zones')
     if not a.only:
+        # Coverage per plan area: which units exist and which announcements no unit accounts for yet, and why.
+        manual = json.loads((ROOT / 'data/landuse-units-pending.json').read_text(encoding='utf-8')) \
+            if (ROOT / 'data/landuse-units-pending.json').exists() else {}
+        areas = {}
+        for doc in sorted(items.values(), key=lambda d: (d['date'], d['id'])):
+            areas.setdefault(doc['area'], {'units': [], 'claimed': set(), 'pending': []})
+        for uid, u in index.items():
+            areas[u['area']]['units'].append(uid)
+            areas[u['area']]['claimed'].update(u['known'])
+        for doc in sorted(items.values(), key=lambda d: (d['date'], d['id'])):
+            ar = areas[doc['area']]
+            if doc['id'] not in ar['claimed']:
+                ar['pending'].append({'id': doc['id'], 'date': doc['date'], 'title': doc['title'],
+                                      'reason': manual.get(doc['id']) or doc_reason(doc)})
+        out = {name: {'units': ar['units'], 'documents': sum(1 for d in items.values() if d['area'] == name),
+                      'claimed': len(ar['claimed']), 'pending': ar['pending'],
+                      'seen': sorted(d['id'] for d in items.values() if d['area'] == name)}
+               for name, ar in sorted(areas.items())}
+        (OUT / 'areas.json').write_text(json.dumps({'schemaVersion': 1, 'areas': out}, ensure_ascii=False, indent=1) + '\n',
+                                        encoding='utf-8')
         (OUT / 'index.json').write_text(json.dumps({'schemaVersion': 1, 'units': index}, ensure_ascii=False, indent=1) + '\n',
                                         encoding='utf-8')
 

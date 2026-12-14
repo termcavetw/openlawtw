@@ -95,11 +95,13 @@ data/structured-tables/<id>.json 是人工對照官方原文整理的大表，�
 - nonurban-permitted-uses：非都市土地使用管制規則附表一。一個細目一列：landuseNo、landuse、item（容許使用項目）、free（免經申請許可使用細目）、permit（需經許可使用細目）、condition（附帶條件原文）、sameAs（原表寫「同○○用地」時照錄）、pages（原檔頁碼）。
 每張表的 source 記取材的條文或附件（kind、article 或 title／url）與當時原文的 sha256；表格在附件時另記 source.table。建置時比對現行條文或附件的 sha256，不符就在發布的檔與 manifest 標 stale: true、sourceCheck 列出比對結果：表示原文已變、整理可能過時，請改讀官方原文並更新整理。
 
-## 土管要點整編（桃園市，試辦）
-public/data/landuse.json 收的是每一次公告，本身不判斷哪份現行。整編把一個計畫單位（一個細部計畫或主要計畫的土地使用分區管制要點）整理成現行版：data/landuse-units/<id>.json 是人工設定（以哪份完整公告為底、前一版是哪份、其他公告和它的關係、OCR 修正、數字表、待確認），scripts/build-landuse-units.py 從 landuse.json 的頁面文字切點、套設定，寫到 public/data/landuse-units/<id>.json 與 index.json。目前有：高鐵桃園車站特定區（hsr-taoyuan）、中壢平鎮細部計畫全區通用要點（zhongli-pingzhen-detail）、中壢平鎮運動公園生活園區（zhongli-pingzhen-sports-park）。
+## 土管要點整編（桃園市）
+public/data/landuse.json 收的是每一次公告，本身不判斷哪份現行。整編把一個計畫單位（一個細部計畫或主要計畫的土地使用分區管制要點）整理成現行版：data/landuse-units/<id>.json 是人工設定（以哪份完整公告為底、前一版是哪份、其他公告和它的關係、OCR 修正、數字表、待確認），scripts/build-landuse-units.py 從 landuse.json 的頁面文字切點、套設定，寫到 public/data/landuse-units/<id>.json 與 index.json。單元清單見 public/data/landuse-units/index.json。
 - base：底稿公告 {id, date, docNo, title, url, sourceSha256}；points：每一點 {no, chapter, text, pages, source, ocr, ocrChecked, corrections, changedInBase, previous, replaces, table}。text 取自原檔文字層，不重打；OCR 頁的點 ocrChecked=true 表示已對照原檔圖面。changedInBase=true 是這次公告與前一版（previous.source）比對有改的點，previous.text 是前一版文字，沒有 previous 表示新增。table 標示該點含表格（文字層排版會打散，數字以 zones 為準）。
 - zones：{zone, coverage, floorArea（上限 %）, coverageByUse, rule, point, publicFacility, sameAs}；setbacks：{condition, distance（公尺）, rule, point}；overlays：增額容積、容積調派、最小開發規模等疊加規定；related：同計畫區其他公告與關係（沿革、已併入、前一版、主要計畫另有規定、另有細部計畫）；needsReview：整理時發現要再確認的地方（如主要計畫與細部計畫數字不一致、附圖範圍）。
-- manifest.landuseUnits（scripts/landuse-units.mjs）列出每個單元的 url、sha256、base、stale、baseChanged、newerDocs。每次建置比對目前的 landuse.json：底稿公告文字變了（baseChanged），或同計畫區出現比底稿新、整編沒列到的公告（newerDocs），就標 stale: true——表示整編可能過時，請先讀較新的公告。只在 public/data/manifest.json，不進 App 內建 manifest 與離線包。
+- public/data/landuse-units/areas.json：每個計畫區的整編涵蓋情形 {units, documents, claimed, pending:[{id, date, title, reason}]}；pending 是還沒有整編單元交代的公告與原因（文字層亂碼、對照表格式、早期掃描 OCR 品質不足、沒有土管條文、尚未整編）。人工判定的原因寫在 data/landuse-units-pending.json。
+- OCR 頁的點沒有逐字核對時 ocrChecked 為空，從這些點擷取的數字在 zones 標 ocr: true，引用前請開原檔；index 的 ocrUnchecked 是這類點數。base.style 標示點號格式（cn「一、」、paren「(一)」、arabic「1.」）。
+- manifest.landuseUnits（scripts/landuse-units.mjs）列出每個單元的 url、sha256、base、ocrUnchecked、stale、baseChanged、newerDocs，以及 areas（每區的單元與待整編公告數）。每次建置比對目前的 landuse.json：底稿公告文字變了（baseChanged），或整編建置之後 landuse.json 新增了同計畫區、日期比底稿新的公告（newerDocs；areas.json 的 seen 記錄建置當時已看過的公告），就標 stale: true——表示整編可能過時，請先讀較新的公告。只在 public/data/manifest.json，不進 App 內建 manifest 與離線包。
 - 整編只是方便閱讀：個案仍以原公告書圖與主管機關認定為準；基地屬於哪個細部計畫要查都市計畫圖或土地使用分區證明。
 
 ## 法規附件全文

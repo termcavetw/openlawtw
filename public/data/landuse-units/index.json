@@ -38,7 +38,28 @@
     "PF000005000418",
     "PF000005000457",
     "PF000005000507"
-   ]
+   ],
+   "ocrUnchecked": 0
+  },
+  "zhongli-pingzhen-a21": {
+   "area": "中壢平鎮都市計畫",
+   "unit": "中壢平鎮主要計畫（配合桃園國際機場聯外捷運系統建設計畫A21車站周邊土地開發計畫）細部計畫 土地使用分區管制要點",
+   "file": "zhongli-pingzhen-a21.json",
+   "base": {
+    "id": "PF000005000514",
+    "date": "2026-03-13",
+    "docNo": "府都計1150059623號"
+   },
+   "points": 15,
+   "zones": 11,
+   "needsReview": 1,
+   "checked": "2026-12-14",
+   "sourceSha256": "dd62ca87793207552d3947af4eea58f4f245035ef8ecb56ba74c73980f8834f7",
+   "known": [
+    "PF000005000406",
+    "PF000005000514"
+   ],
+   "ocrUnchecked": 0
   },
   "zhongli-pingzhen-detail": {
    "area": "中壢平鎮都市計畫",
@@ -56,24 +77,83 @@
    "sourceSha256": "ec7113f103cfb48e343caf8d4e9b59a534fdcf64b8a5fa968b7c9de856b8abe7",
    "known": [
     "PF000005000041",
-    "PF000005000042",
     "PF000005000043",
-    "PF000005000045",
     "PF000005000342",
     "PF000005000362",
     "PF000005000393",
     "PF000005000408",
     "PF000005000409",
     "PF000005000420",
-    "PF000005000451",
     "PF000005000456",
     "PF000005000463",
     "PF000005000478",
+    "PF000005000479",
     "PF000005000495",
     "PF000005000514",
     "PF000005000517",
     "PF000005000521"
-   ]
+   ],
+   "ocrUnchecked": 0
+  },
+  "zhongli-pingzhen-ind31": {
+   "area": "中壢平鎮都市計畫",
+   "unit": "中壢平鎮主要計畫（原「工三十一」工業區變更為商業區及公園用地）細部計畫 土地使用分區管制要點",
+   "file": "zhongli-pingzhen-ind31.json",
+   "base": {
+    "id": "PF000005000408",
+    "date": "2021-09-01",
+    "docNo": "府都計1100198843號"
+   },
+   "points": 12,
+   "zones": 2,
+   "needsReview": 0,
+   "checked": "2026-12-14",
+   "sourceSha256": "5e274c9368519f865a6a26f1c544cb2f35a413732dc93f87a861ed15804cf0d3",
+   "known": [
+    "PF000005000408"
+   ],
+   "ocrUnchecked": 11
+  },
+  "zhongli-pingzhen-laojie-river": {
+   "area": "中壢平鎮都市計畫",
+   "unit": "中壢平鎮主要計畫（配合老街溪兩側地區都市更新第一期開發計畫）細部計畫 土地使用分區管制要點",
+   "file": "zhongli-pingzhen-laojie-river.json",
+   "base": {
+    "id": "PF000005000456",
+    "date": "2023-12-14",
+    "docNo": "府都計1120344440號"
+   },
+   "points": 13,
+   "zones": 2,
+   "needsReview": 1,
+   "checked": "2026-12-14",
+   "sourceSha256": "f6f27304396058fa9b132ef1329e75fb6ea296cc1a8ddb3b9d6779e568d6289e",
+   "known": [
+    "PF000005000031",
+    "PF000005000320",
+    "PF000005000337",
+    "PF000005000456"
+   ],
+   "ocrUnchecked": 0
+  },
+  "zhongli-pingzhen-neili-se": {
+   "area": "中壢平鎮都市計畫",
+   "unit": "中壢平鎮都市擴大修訂主要計畫（第一次通盤檢討人民團體陳情第14案－內壢國中東南側地區）細部計畫 土地使用分區管制要點",
+   "file": "zhongli-pingzhen-neili-se.json",
+   "base": {
+    "id": "PF000005000479",
+    "date": "2007-06-12",
+    "docNo": "府城鄉0960186471號"
+   },
+   "points": 7,
+   "zones": 2,
+   "needsReview": 0,
+   "checked": "2026-12-14",
+   "sourceSha256": "305ee75362d906b38fef9824c7adbe5b4d92b20cbd524018b2789b3132c2abea",
+   "known": [
+    "PF000005000479"
+   ],
+   "ocrUnchecked": 0
   },
   "zhongli-pingzhen-sports-park": {
    "area": "中壢平鎮都市計畫",
@@ -94,7 +174,74 @@
     "PF000005000459",
     "PF000005000519",
     "PF000005000521"
-   ]
+   ],
+   "ocrUnchecked": 0
+  },
+  "zhongli-pingzhen-tra-underground": {
+   "area": "中壢平鎮都市計畫",
+   "unit": "中壢平鎮主要計畫（臺鐵都會區捷運化桃園段地下化建設計畫車站周邊及沿線地區）（第一階段）細部計畫 土地使用分區管制要點",
+   "file": "zhongli-pingzhen-tra-underground.json",
+   "base": {
+    "id": "PF000005000393",
+    "date": "2021-06-30",
+    "docNo": "府都綜1100156708號"
+   },
+   "points": 12,
+   "zones": 1,
+   "needsReview": 2,
+   "checked": "2026-12-14",
+   "sourceSha256": "4654b03185d63995471cbf45bf37aa24c4e2a7ce8618eb9cc238e1f0c827f670",
+   "known": [
+    "PF000005000393",
+    "PF000005000394",
+    "PF000005000395",
+    "PF000005000396",
+    "PF000005000397",
+    "PF000005000398",
+    "PF000005000399",
+    "PF000005000400"
+   ],
+   "ocrUnchecked": 0
+  },
+  "zhongli-pingzhen-tzuchi": {
+   "area": "中壢平鎮都市計畫",
+   "unit": "中壢平鎮主要計畫（部分農業區為社會福利專用區、水利事業專用區及公園用地）（供慈濟慈善事業中壢園區使用）細部計畫 土地使用分區管制要點",
+   "file": "zhongli-pingzhen-tzuchi.json",
+   "base": {
+    "id": "PF000005000409",
+    "date": "2021-06-21",
+    "docNo": "府都計1100138570號"
+   },
+   "points": 11,
+   "zones": 1,
+   "needsReview": 0,
+   "checked": "2026-12-14",
+   "sourceSha256": "a618555bdbb7dd2a31a6c0a826738182708a47fbe8fbabc01f82e9a01a564229",
+   "known": [
+    "PF000005000409"
+   ],
+   "ocrUnchecked": 0
+  },
+  "zhongli-pingzhen-zhongyuan-camp": {
+   "area": "中壢平鎮都市計畫",
+   "unit": "中壢平鎮主要計畫（配合中原營區整體開發）細部計畫 土地使用分區管制要點",
+   "file": "zhongli-pingzhen-zhongyuan-camp.json",
+   "base": {
+    "id": "PF000005000478",
+    "date": "2025-02-27",
+    "docNo": "府都計1140048362號"
+   },
+   "points": 12,
+   "zones": 5,
+   "needsReview": 1,
+   "checked": "2026-12-14",
+   "sourceSha256": "1c173bee65017e93c75aee49f28c2fe2b28f10de3baf3f16c74925244901c1ff",
+   "known": [
+    "PF000005000464",
+    "PF000005000478",
+    "PF000005000495"
+   ],
+   "ocrUnchecked": 0
   }
  }
 }

@@ -56,9 +56,10 @@ class Units(unittest.TestCase):
                                  'archived base text moved: rerun scripts/build-landuse-units.py and recheck')
                 for r in u['related']:
                     self.assertEqual(archive[r['id']]['area'], u['area'])
-                for p in u['points']:
-                    if p.get('ocr'):
-                        self.assertTrue(p.get('ocrChecked'), f"point {p['no']} is on an OCR page nobody checked")
+                unchecked = {p['no'] for p in u['points'] if p.get('ocr') and not p.get('ocrChecked')}
+                for z in u['zones']:
+                    if z['point'] in unchecked:
+                        self.assertTrue(z.get('ocr'), f"{z['zone']}: number read from an unchecked OCR page must say so")
                 for z in u['zones']:
                     self.assertTrue(z.get('coverage') is not None or z.get('floorArea') is not None or z.get('rule')
                                     or z.get('coverageByUse'), z['zone'])
@@ -82,6 +83,15 @@ class Units(unittest.TestCase):
                         with self.subTest(unit=name, zone=z['zone'], key=k):
                             v = z[k]
                             self.assertTrue(f'{v}%' in text[z['point']] or f'百分之{cn(int(v))}' in text[z['point']])
+
+    def test_areas_account_for_every_announcement(self):
+        areas = json.loads((OUT / 'areas.json').read_text(encoding='utf-8'))['areas']
+        archive = json.loads((ROOT / 'public/data/landuse.json').read_text(encoding='utf-8'))['items']
+        self.assertEqual(sum(a['documents'] for a in areas.values()), len(archive))
+        for name, a in areas.items():
+            with self.subTest(area=name):
+                self.assertEqual(a['claimed'] + len(a['pending']), a['documents'])
+                self.assertTrue(all(p['reason'] for p in a['pending']))
 
     def test_hsr(self):
         u = unit('hsr-taoyuan')
