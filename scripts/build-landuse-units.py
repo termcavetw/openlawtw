@@ -169,7 +169,8 @@ def build(cfg, items):
         prev_doc = items[prev_cfg['id']]
         prev_pts = split_points(doc_pages(prev_cfg, prev_doc, items), prev_cfg.get('firstPage'), prev_cfg.get('lastPage'),
                                 style=prev_cfg.get('style', 'cn'))
-        norm = lambda t: re.sub(r'\s+', '', unicodedata.normalize('NFKC', t))
+        # 帄 is how some city PDFs' fonts map 平 in the text layer; it is not a change of wording
+        norm = lambda t: re.sub(r'\s+', '', unicodedata.normalize('NFKC', t)).replace('帄', '平')
         matches = []
         for p in pts:
             best, ratio = None, 0.0

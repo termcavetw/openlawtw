@@ -373,23 +373,24 @@
    "unit": "大溪（埔頂地區）細部計畫 土地使用分區管制要點",
    "file": "daxi-puding.json",
    "base": {
-    "id": "PF000005000448",
-    "date": "2018-07-26",
-    "docNo": "府都計1070153180號"
+    "id": "PF000002001032",
+    "date": "2022-07-06",
+    "docNo": "府都計1110173672號"
    },
-   "points": 20,
-   "zones": 16,
-   "needsReview": 0,
-   "checked": "2026-12-14",
+   "points": 21,
+   "zones": 17,
+   "needsReview": 2,
+   "checked": "2026-12-15",
    "laterPlans": [],
-   "sourceSha256": "bc3d2732dede2aee5e0f2d8e15a127d87d1e125b60a7b005b3ff9e6a673ec7d1",
+   "sourceSha256": "af7adfc20675406f48fd76344cc37894d4762a8e9a1ca8f669f9b5f4a003a030",
    "known": [
+    "PF000002001032",
     "PF000005000073",
     "PF000005000259",
     "PF000005000448",
     "PF000005000523"
    ],
-   "ocrUnchecked": 3
+   "ocrUnchecked": 0
   },
   "daxi": {
    "area": "大溪都市計畫",
@@ -1353,6 +1354,7 @@
    "laterPlans": [],
    "sourceSha256": "28abed72d2842773db57a8b4dd41174cb93fcba4216fa09131f5fa4798274df4",
    "known": [
+    "PF000002000805",
     "PF000005000131",
     "PF000005000132",
     "PF000005000267",
@@ -1606,11 +1608,12 @@
    },
    "points": 28,
    "zones": 18,
-   "needsReview": 1,
+   "needsReview": 0,
    "checked": "2026-12-15",
    "laterPlans": [],
    "sourceSha256": "be0b205bc02caea2184d916ebdb90569c6297340332da333317e521f36a1c066",
    "known": [
+    "PF000002001030",
     "PF000002001244",
     "PF000005000221",
     "PF000005000222",

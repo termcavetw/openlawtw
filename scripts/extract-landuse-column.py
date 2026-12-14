@@ -38,9 +38,9 @@ def pdf_for(doc):
     return path
 
 
-def page_range(spec, count):
+def page_range(spec, archived):
     if not spec:
-        return list(range(1, count + 1))
+        return archived
     out = []
     for part in spec.split(','):
         a, _, b = part.partition('-')
@@ -191,9 +191,10 @@ def resolve(rows):
 
 def clean(text):
     lines = [l.rstrip() for l in text.splitlines()]
-    while lines and (not lines[0].strip() or HEADER.match(lines[0])):
+    head = lambda l: HEADER.match(re.sub(r'(?<=\S) (?=\S)', '', l))  # "變 更 後 條 文" spaced out in the text layer
+    while lines and (not lines[0].strip() or head(lines[0])):
         lines.pop(0)
-    while lines and (not lines[-1].strip() or HEADER.match(lines[-1])):
+    while lines and (not lines[-1].strip() or head(lines[-1])):
         lines.pop()
     # an empty cell of the other column ("(增列)" opposite a new point, "(刪除)" opposite a deleted one)
     lines = [l for l in lines if not re.fullmatch(r'\s*[(（]\s*(?:增列|新增|增訂|刪除|本點刪除)\s*[)）]\s*', l)]
@@ -213,6 +214,9 @@ def main():
     ap.add_argument('--name', help='output file name (default: the document id); e.g. PF000005000452-original for the 原條文 column')
     a = ap.parse_args()
     items = {x['id']: x for x in json.loads((ROOT / 'public/data/landuse.json').read_text(encoding='utf-8'))['items']}
+    for book in sorted((ROOT / 'data/landuse-units/books').glob('*.json')):  # plan-book bases, see extract-plan-book-pages.py
+        b = json.loads(book.read_text(encoding='utf-8'))
+        items[b['id']] = b
     doc = items[a.id]
     path = pdf_for(doc)
     scanned = {p['n'] for p in doc['pages'] if p.get('ocr')}
@@ -225,7 +229,7 @@ def main():
         else:
             edges = xs
     pages = []
-    for n in page_range(a.pages, len(doc['pages'])):
+    for n in page_range(a.pages, [p['n'] for p in doc['pages']]):
         filled = None
         if a.fill is not None:
             rows, box = (scan_cells(path, n, [a.col, a.fill], page_edges.get(n, edges), a.ncols) if n in scanned else text_cells(path, n, [a.col, a.fill]))
