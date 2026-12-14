@@ -1,0 +1,16 @@
+{
+ "id": "zhongli-pingzhen-tra-2021",
+ "book": "PF000002000959",
+ "pages": [
+  17,
+  22
+ ],
+ "name": "中壢平鎮都市計畫（臺鐵地下化車站周邊及沿線地區）都市設計準則（110 年）",
+ "heading": "伍、都市設計準則",
+ "scope": "臺鐵桃園段地下化中壢、內壢、中原、平鎮車站周邊及沿線地區細部計畫範圍。",
+ "units": [
+  "zhongli-pingzhen-tra-underground"
+ ],
+ "supersedes": [],
+ "sha256": "3f222a101a9151b643aec5467a45ba211ff9f52c5fdebb009fe6367ffaf8a6d0"
+}
