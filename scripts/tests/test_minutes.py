@@ -129,3 +129,9 @@ class CommittedArchiveTests(unittest.TestCase):
 
 if __name__ == '__main__':
     unittest.main()
+
+
+class Garbled(unittest.TestCase):
+    def test_garbled_text_layer(self):
+        self.assertTrue(sm.garbled('ΟǵՐӻ୔ࡌጨ౗όளε‫ ܭ‬71&ǵ৒ᑈ౗όளε‫ ܭ‬341&Ƕ! ΎǵϦӅ೛ࡼҔӦϣࡌᑐ‫ނ‬ϐࡌጨ౗Ϸ৒ᑈ౗όளε‫ܭ‬Π߄ೕ‫ۓ‬Ǻ!'))
+        self.assertFalse(sm.garbled('三、住宅區建蔽率不得大於 60%，容積率不得大於 230%。四、商業區建蔽率不得大於 80%，容積率不得大於 380%。'))

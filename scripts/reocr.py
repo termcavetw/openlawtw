@@ -41,6 +41,13 @@ def table_targets():
     return sorted(('landuse', str(it['id']), p['n']) for it in archive['items'] for p in it['pages'] if p['ocr'] and table_like(p))
 
 
+def garbled_targets():
+    """土管 pages kept from a text layer that turned out garbled (sync-minutes.garbled): read them from the image."""
+    archive = json.loads(sl.ARCHIVE.read_text(encoding='utf-8'))
+    return sorted(('landuse', str(it['id']), p['n']) for it in archive['items'] if not it.get('manual')
+                  for p in it['pages'] if not p['ocr'] and sm.garbled(p['text']))
+
+
 def targets():
     out = []
     for name, (path, _) in DATASETS.items():
@@ -60,7 +67,8 @@ def ocr(a):
     if a.mode == 'tables':
         archive = json.loads(sl.ARCHIVE.read_text(encoding='utf-8'))
         pages = {('landuse', str(it['id']), p['n']): p for it in archive['items'] for p in it['pages']}
-    mine = [t for i, t in enumerate(table_targets() if a.mode == 'tables' else targets()) if i % a.shards == a.shard]
+    todo = table_targets() if a.mode == 'tables' else garbled_targets() if a.mode == 'garbled' else targets()
+    mine = [t for i, t in enumerate(todo) if i % a.shards == a.shard]
     sha = {}
     for name, (path, _) in DATASETS.items():
         for item in json.loads(path.read_text(encoding='utf-8'))['items']:
@@ -152,6 +160,37 @@ def apply_tables(new, review):
     print('\n'.join(lines))
 
 
+def apply_garbled(new, review):
+    """Replace garbled text-layer pages with their PaddleOCR reading and mark them as OCR pages."""
+    archive = json.loads(sl.ARCHIVE.read_text(encoding='utf-8'))
+    wanted = set(garbled_targets())
+    replaced, kept, samples = 0, 0, []
+    for item in archive['items']:
+        for page in item['pages']:
+            if ('landuse', str(item['id']), page['n']) not in wanted:
+                continue
+            got = new.get('landuse', {}).get(str(item['id']), {}).get(str(page['n']))
+            if got and got['engine'] == 'paddle' and got['text'].strip() and not sm.garbled(got['text']):
+                samples.append((item, page['n'], page['text'], got['text']))
+                page['text'], page['ocr'] = got['text'], True
+                replaced += 1
+            else:
+                kept += 1
+    if replaced:
+        archive['fetchedAt'] = datetime.now(timezone.utc).date().isoformat()
+        sl.ARCHIVE.write_text(json.dumps(archive, ensure_ascii=False, separators=(',', ':')), encoding='utf-8')
+    line = f'- 桃園市土管要點：文字層亂碼頁 {len(wanted)} 頁，改用 PaddleOCR {replaced} 頁，未讀到保留原狀 {kept} 頁。'
+    body = ['## 土管要點文字層亂碼頁改用 PaddleOCR 辨識', '',
+            '這些頁的 PDF 字型沒有可用的 Unicode 對照，文字層抽出來是亂碼（例如「ΟǵՐӻ୔」）。改從頁面圖像辨識，並標為 OCR 頁。', '',
+            line, '', '### 抽樣對照（前 300 字）', '']
+    random.seed(7)
+    for item, n, old, newtext in random.sample(samples, min(10, len(samples))):
+        body += [f'**{item["id"]} 第 {n} 頁**　{item.get("title", "")[:40]}', '', '修改前：', '```', old[:300], '```',
+                 '修改後：', '```', newtext[:300], '```', '']
+    Path(review).write_text('\n'.join(body) + '\n', encoding='utf-8')
+    print(line)
+
+
 def apply(a):
     new = {}
     for f in a.shards_files:
@@ -160,6 +199,8 @@ def apply(a):
                 new.setdefault(name, {}).setdefault(item_id, {}).update(pages)
     if a.mode == 'tables':
         return apply_tables(new, a.review)
+    if a.mode == 'garbled':
+        return apply_garbled(new, a.review)
     wanted = targets()
     lines, samples, today = [], [], datetime.now(timezone.utc).date().isoformat()
     for name, (path, _) in DATASETS.items():
@@ -208,11 +249,11 @@ def main():
     o.add_argument('--shard', type=int, required=True)
     o.add_argument('--cache', type=Path, default=Path('.reocr-cache'))
     o.add_argument('--out', required=True)
-    o.add_argument('--mode', choices=('text', 'tables'), default='text')
+    o.add_argument('--mode', choices=('text', 'tables', 'garbled'), default='text')
     ap = sub.add_parser('apply')
     ap.add_argument('shards_files', nargs='+')
     ap.add_argument('--review', default='reocr-pr.md')
-    ap.add_argument('--mode', choices=('text', 'tables'), default='text')
+    ap.add_argument('--mode', choices=('text', 'tables', 'garbled'), default='text')
     a = p.parse_args()
     ocr(a) if a.cmd == 'ocr' else apply(a)
 
