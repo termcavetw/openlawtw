@@ -436,6 +436,28 @@
    ],
    "ocrUnchecked": 0
   },
+  "guanyin": {
+   "area": "觀音都市計畫",
+   "unit": "觀音細部計畫 土地使用分區管制要點",
+   "file": "guanyin.json",
+   "base": {
+    "id": "PF000005000458",
+    "date": "2024-04-16",
+    "docNo": "府都計1130093061號"
+   },
+   "points": 18,
+   "zones": 12,
+   "needsReview": 0,
+   "checked": "2026-12-14",
+   "sourceSha256": "1e41bdefb99095771572802b2bbe082b2bcc36c7fc8595b3c05f3c03a956d07c",
+   "known": [
+    "PF000005000305",
+    "PF000005000306",
+    "PF000005000307",
+    "PF000005000458"
+   ],
+   "ocrUnchecked": 9
+  },
   "guishan-detail": {
    "area": "龜山都市計畫",
    "unit": "龜山細部計畫 土地使用分區管制要點（全區通用）",
@@ -1149,6 +1171,28 @@
    ],
    "ocrUnchecked": 5
   },
+  "taoyuan-detail": {
+   "area": "桃園市都市計畫",
+   "unit": "桃園細部計畫 土地使用分區管制要點（全區通用）",
+   "file": "taoyuan-detail.json",
+   "base": {
+    "id": "PF000005000433",
+    "date": "2022-08-29",
+    "docNo": "府都計1110206140號"
+   },
+   "points": 14,
+   "zones": 17,
+   "needsReview": 2,
+   "checked": "2026-12-14",
+   "sourceSha256": "0dc9a63e286af0beaa8601246465adb952ebcdac03cf24d679806e595f1f69a1",
+   "known": [
+    "PF000005000227",
+    "PF000005000236",
+    "PF000005000283",
+    "PF000005000433"
+   ],
+   "ocrUnchecked": 7
+  },
   "taoyuan-greenline": {
    "area": "桃園市都市計畫",
    "unit": "桃園市都市計畫（桃園都會區大眾捷運系統航空城捷運線【綠線】周邊地區）細部計畫 土地使用分區管制要點",
@@ -1603,6 +1647,25 @@
     "PF000005000521"
    ],
    "ocrUnchecked": 0
+  },
+  "zhongli-pingzhen-ind23": {
+   "area": "中壢平鎮都市計畫",
+   "unit": "中壢平鎮主要計畫（原部分工二十三工業區變更為住宅區）細部計畫 土地使用分區管制要點",
+   "file": "zhongli-pingzhen-ind23.json",
+   "base": {
+    "id": "PF000005000451",
+    "date": "2023-11-10",
+    "docNo": "府都計1120308237號"
+   },
+   "points": 12,
+   "zones": 3,
+   "needsReview": 0,
+   "checked": "2026-12-14",
+   "sourceSha256": "2a353cb88710ec9bfb2338ceedae8408c182c6c5f63ee076b53e547f0b9a3d34",
+   "known": [
+    "PF000005000451"
+   ],
+   "ocrUnchecked": 6
   },
   "zhongli-pingzhen-ind31": {
    "area": "中壢平鎮都市計畫",

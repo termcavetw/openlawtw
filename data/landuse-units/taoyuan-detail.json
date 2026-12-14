@@ -1,0 +1,158 @@
+{
+ "id": "taoyuan-detail",
+ "area": "桃園市都市計畫",
+ "unit": "桃園細部計畫 土地使用分區管制要點（全區通用）",
+ "scope": "桃園市都市計畫區。已公告實施的細部計畫地區（不含僅單獨訂定土管要點者）與臺鐵地下化車站周邊及沿線地區細部計畫另有規定者從其規定，未載明者適用本要點（第二點）。",
+ "method": "以 111 年 8 月 29 日公告的完整土管要點為底；原檔文字層亂碼，條文取自 PaddleOCR 辨識，第一至七點（含建蔽率、容積率表）已對照原檔圖面核對，第八點以後未逐字核對。數字表由條文擷取後人工檢查，可能不完整。",
+ "checked": "2026-12-14",
+ "base": {
+  "id": "PF000005000433",
+  "points": 14,
+  "ocrChecked": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7
+  ]
+ },
+ "tables": {
+  "5": "本點含表格，原檔文字層排版已打散；數字見 zones。",
+  "7": "本點含表格，原檔文字層排版已打散；數字見 zones。"
+ },
+ "zones": [
+  {
+   "zone": "住宅區",
+   "coverage": 60,
+   "floorArea": 230,
+   "point": "3"
+  },
+  {
+   "zone": "第一種住宅區（住一，原工五未參與市地重劃）",
+   "coverage": 60,
+   "floorArea": 140,
+   "point": "3"
+  },
+  {
+   "zone": "商業區",
+   "coverage": 80,
+   "floorArea": 380,
+   "point": "4"
+  },
+  {
+   "zone": "甲種工業區",
+   "coverage": 70,
+   "floorArea": 180,
+   "point": "5"
+  },
+  {
+   "zone": "乙種工業區",
+   "coverage": 70,
+   "floorArea": 210,
+   "point": "5"
+  },
+  {
+   "zone": "零星工業區",
+   "coverage": 70,
+   "floorArea": 210,
+   "point": "5"
+  },
+  {
+   "zone": "倉庫區",
+   "coverage": 60,
+   "floorArea": 210,
+   "point": "6"
+  },
+  {
+   "zone": "體育場用地",
+   "coverage": 40,
+   "floorArea": 120,
+   "point": "7"
+  },
+  {
+   "zone": "醫院用地",
+   "coverage": 50,
+   "floorArea": 250,
+   "point": "7"
+  },
+  {
+   "zone": "兒童遊樂場用地",
+   "coverage": 15,
+   "floorArea": 30,
+   "point": "7"
+  },
+  {
+   "zone": "市場用地",
+   "coverage": 60,
+   "floorArea": 240,
+   "point": "7"
+  },
+  {
+   "zone": "公園用地",
+   "coverage": 15,
+   "floorArea": 30,
+   "point": "7"
+  },
+  {
+   "zone": "公園用地(兼供滯洪池使用)",
+   "coverage": 10,
+   "floorArea": 15,
+   "point": "7"
+  },
+  {
+   "zone": "停車場用地（立體）",
+   "coverage": 70,
+   "floorArea": 480,
+   "point": "7"
+  },
+  {
+   "zone": "變電所用地",
+   "coverage": 50,
+   "floorArea": 250,
+   "point": "7"
+  },
+  {
+   "zone": "營區用地",
+   "coverage": 40,
+   "floorArea": 120,
+   "point": "7"
+  },
+  {
+   "zone": "電力事業用地",
+   "coverage": 50,
+   "floorArea": 250,
+   "point": "7"
+  }
+ ],
+ "setbacks": [],
+ "overlays": [],
+ "related": [
+  {
+   "id": "PF000005000227",
+   "relation": "沿革",
+   "note": "90 年訂定桃園市（含大樹林地區及部分大湳地區）土管要點（OCR）。"
+  },
+  {
+   "id": "PF000005000236",
+   "relation": "沿革",
+   "note": "98 年修訂第十點地下層退縮建築（OCR）。"
+  },
+  {
+   "id": "PF000005000283",
+   "relation": "沿革",
+   "note": "93 年第二次通盤檢討（OCR）。"
+  }
+ ],
+ "needsReview": [
+  {
+   "point": "2",
+   "issue": "基地若在已公告的細部計畫（三民路以北、桃園高中西側、文中北路北側文教區、部分乙種工業區變更、中路地區、臺鐵地下化沿線等）內，先依該細部計畫書。"
+  },
+  {
+   "point": "9",
+   "issue": "增額容積實施範圍見附圖 4 至 8，本整編未收附圖。"
+  }
+ ]
+}

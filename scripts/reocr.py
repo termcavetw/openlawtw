@@ -178,6 +178,7 @@ def apply_garbled(new, review):
                 kept += 1
     if replaced:
         archive['fetchedAt'] = datetime.now(timezone.utc).date().isoformat()
+        archive['stats']['ocrPages'] = sum(p['ocr'] for it in archive['items'] for p in it['pages'])
         sl.ARCHIVE.write_text(json.dumps(archive, ensure_ascii=False, separators=(',', ':')), encoding='utf-8')
     line = f'- 桃園市土管要點：文字層亂碼頁 {len(wanted)} 頁，改用 PaddleOCR {replaced} 頁，未讀到保留原狀 {kept} 頁。'
     body = ['## 土管要點文字層亂碼頁改用 PaddleOCR 辨識', '',

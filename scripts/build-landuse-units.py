@@ -49,13 +49,14 @@ POINT = re.compile(r'^\s{0,2}(?:第\s*([一二三四五六七八九十百零〇]
 CHAPTER = re.compile(r'^\s*第\s*([一二三四五六七八九十]+)\s*章\s*(.*)$')
 PAREN = re.compile(r'^\s{0,3}[\(（]\s*([一二三四五六七八九十百零〇]+)\s*[\)）]\s*(.*)$')
 ARABIC = re.compile(r'^\s{0,3}(\d{1,2})\s*[、.．]\s*(?!\d)(.*)$')
+DI = re.compile(r'^\s{0,6}第\s*([一二三四五六七八九十百零〇]+)\s*(?:點|條)\s*[|｜：:]?\s*(.*)$')  # style 'di': only 「第N點」
 POINT_WIDE = re.compile(POINT.pattern.replace(r'^\s{0,2}', r'^\s{0,6}', 1))  # style 'cn-wide': points indented deeper
 CLOSING = re.compile(r'(?:本(?:要點|計畫)?)?未(?:規定|載明|列)?(?:之)?事項')  # the closing point: nothing after it is a point
 PAGENO = re.compile(r'^\s*[-－]?\s*\d+\s*[-－]?\s*$')
 
 
 def split_points(pages, first_page=None, last_page=None, start_no=1, style='cn'):
-    """Cut the pages into points 「一、」「二、」… (or 「第一點」; style 'paren' for 「(一)」, 'arabic' for 「1.」, 'cn-wide' for 「一、」 indented up to six spaces),
+    """Cut the pages into points 「一、」「二、」… (or 「第一點」; style 'paren' for 「(一)」, 'arabic' for 「1.」, 'cn-wide' for 「一、」 indented up to six spaces, 'di' for 「第N點」 only),
     accepting a number only when it is the next one, so numbered sub-items inside a point do not cut it.
     Returns [{no, chapter, text, pages}]."""
     points, cur, chapter, expect = [], None, None, start_no
@@ -75,12 +76,15 @@ def split_points(pages, first_page=None, last_page=None, start_no=1, style='cn')
             elif style == 'arabic':
                 m = ARABIC.match(line)
                 n, rest = (int(m.group(1)), m.group(2)) if m else (None, None)
+            elif style == 'di':
+                m = DI.match(line)
+                n, rest = (cn2int(m.group(1)), m.group(2)) if m else (None, None)
             else:
                 m = (POINT_WIDE if style == 'cn-wide' else POINT).match(line)
                 n, rest = (cn2int(m.group(1) or m.group(2)), m.group(4)) if m and not m.group(3) else (None, None)
             if n is not None:
                 if n == expect and not (points and CLOSING.match(re.sub(r'\s+', '', points[-1]['lines'][0]))):
-                    cur = {'no': str(n), 'chapter': chapter, 'lines': [rest.lstrip('：: ')], 'pages': [p['n']]}
+                    cur = {'no': str(n), 'chapter': chapter, 'lines': [rest.lstrip('：:|｜ ')], 'pages': [p['n']]}
                     points.append(cur); expect = n + 1
                     continue
             if cur is not None:
