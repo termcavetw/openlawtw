@@ -1,0 +1,32 @@
+{
+ "id": "daxi-puding-camp",
+ "area": "大溪鎮(埔頂地區)都市計畫",
+ "unit": "大溪（埔頂地區）細部計畫（配合埔頂營區整體開發）土地使用分區管制要點",
+ "scope": "埔頂營區整體開發細部計畫範圍。",
+ "method": "以 2023-08-01 公告的完整土管要點為底；條文取自原檔文字層。數字表（zones）由條文自動擷取後人工檢查，可能不完整，沒列到的分區請讀條文；退縮等規定以條文為準。",
+ "checked": "2026-12-14",
+ "base": {
+  "id": "PF000005000449",
+  "points": 12,
+  "ocrChecked": [],
+  "style": "paren"
+ },
+ "zones": [
+  {
+   "zone": "住宅區",
+   "coverage": 50,
+   "floorArea": 240,
+   "point": "3"
+  },
+  {
+   "zone": "交通用地",
+   "coverage": 70,
+   "floorArea": 280,
+   "point": "4"
+  }
+ ],
+ "setbacks": [],
+ "overlays": [],
+ "related": [],
+ "needsReview": []
+}

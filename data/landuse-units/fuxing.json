@@ -1,0 +1,107 @@
+{
+ "id": "fuxing",
+ "area": "復興都市計畫",
+ "unit": "復興細部計畫 土地使用分區管制要點",
+ "scope": "復興都市計畫細部計畫範圍。",
+ "method": "以 2025-11-13 公告的完整土管要點為底；條文取自原檔文字層。數字表（zones）由條文自動擷取後人工檢查，可能不完整，沒列到的分區請讀條文；退縮等規定以條文為準。",
+ "checked": "2026-12-14",
+ "base": {
+  "id": "PF000005000508",
+  "points": 19,
+  "ocrChecked": []
+ },
+ "zones": [
+  {
+   "zone": "住宅區",
+   "coverage": 60,
+   "floorArea": 160,
+   "point": "2"
+  },
+  {
+   "zone": "住宅區(特)",
+   "coverage": 60,
+   "floorArea": 88,
+   "point": "3"
+  },
+  {
+   "zone": "商業區",
+   "coverage": 80,
+   "floorArea": 240,
+   "point": "4"
+  },
+  {
+   "zone": "青年活動中心區",
+   "coverage": 20,
+   "floorArea": 40,
+   "point": "5"
+  },
+  {
+   "zone": "遊憩區",
+   "coverage": 20,
+   "floorArea": 40,
+   "point": "6"
+  },
+  {
+   "zone": "加油站專用區",
+   "coverage": 40,
+   "floorArea": 80,
+   "point": "7"
+  },
+  {
+   "zone": "電信專用區",
+   "coverage": 50,
+   "floorArea": 200,
+   "point": "8"
+  },
+  {
+   "zone": "電信專用區(附)",
+   "coverage": 50,
+   "floorArea": 200,
+   "point": "9"
+  },
+  {
+   "zone": "機關用地",
+   "coverage": 50,
+   "floorArea": 200,
+   "point": "11"
+  },
+  {
+   "zone": "學校用地",
+   "coverage": 40,
+   "floorArea": 150,
+   "point": "12"
+  },
+  {
+   "zone": "零售市場用地",
+   "coverage": 60,
+   "floorArea": 160,
+   "point": "13"
+  },
+  {
+   "zone": "停車場用地（立體）",
+   "coverage": 80,
+   "floorArea": 240,
+   "point": "14"
+  }
+ ],
+ "setbacks": [],
+ "overlays": [],
+ "related": [
+  {
+   "id": "PF000005000290",
+   "relation": "沿革",
+   "note": "102 年第四次通盤檢討。"
+  },
+  {
+   "id": "PF000005000142",
+   "relation": "沿革",
+   "note": "98 年增修訂土管要點（OCR）。"
+  },
+  {
+   "id": "PF000005000289",
+   "relation": "沿革",
+   "note": "87 年第三次通盤檢討（OCR）。"
+  }
+ ],
+ "needsReview": []
+}

@@ -1,0 +1,100 @@
+{
+ "id": "xinwu",
+ "area": "新屋都市計畫",
+ "unit": "新屋細部計畫 土地使用分區管制要點",
+ "scope": "新屋都市計畫細部計畫範圍。",
+ "method": "以 2022-09-08 公告的完整土管要點為底，逐點比對前一版（2020-07-31）標出本次修改；條文取自原檔文字層。數字表（zones）由條文自動擷取後人工檢查，可能不完整，沒列到的分區請讀條文；退縮等規定以條文為準。",
+ "checked": "2026-12-14",
+ "base": {
+  "id": "PF000005000432",
+  "points": 19,
+  "ocrChecked": [],
+  "previous": {
+   "id": "PF000005000346"
+  }
+ },
+ "zones": [
+  {
+   "zone": "住宅區",
+   "coverage": 60,
+   "floorArea": 180,
+   "point": "2"
+  },
+  {
+   "zone": "商業區",
+   "coverage": 80,
+   "floorArea": 280,
+   "point": "4"
+  },
+  {
+   "zone": "乙種工業區",
+   "coverage": 70,
+   "floorArea": 140,
+   "point": "5"
+  },
+  {
+   "zone": "電信專用區",
+   "coverage": 50,
+   "floorArea": 200,
+   "point": "6"
+  },
+  {
+   "zone": "加油站專用區",
+   "coverage": 40,
+   "floorArea": 120,
+   "point": "7"
+  },
+  {
+   "zone": "車站專用區",
+   "coverage": 50,
+   "floorArea": 200,
+   "point": "8"
+  },
+  {
+   "zone": "醫療用地",
+   "coverage": 50,
+   "floorArea": 300,
+   "point": "9"
+  },
+  {
+   "zone": "電力事業用地",
+   "coverage": 50,
+   "floorArea": 200,
+   "point": "10"
+  },
+  {
+   "zone": "郵政事業用地",
+   "coverage": 50,
+   "floorArea": 200,
+   "point": "11"
+  },
+  {
+   "zone": "市場用地",
+   "coverage": 60,
+   "floorArea": 240,
+   "point": "12"
+  },
+  {
+   "zone": "機關用地",
+   "coverage": 50,
+   "floorArea": 200,
+   "point": "13"
+  },
+  {
+   "zone": "學校用地",
+   "coverage": 50,
+   "floorArea": 150,
+   "point": "14"
+  }
+ ],
+ "setbacks": [],
+ "overlays": [],
+ "related": [
+  {
+   "id": "PF000005000346",
+   "relation": "前一版",
+   "note": "109 年第一次通盤檢討的完整要點，本整編逐點比對的前一版。"
+  }
+ ],
+ "needsReview": []
+}

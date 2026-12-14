@@ -1,0 +1,25 @@
+{
+ "id": "taoyuan-wenzhong-n",
+ "area": "桃園市都市計畫",
+ "unit": "桃園市都市計畫（文中北路北側文教區）細部計畫 土地使用分區管制要點",
+ "scope": "文中北路北側文教區細部計畫範圍。",
+ "method": "以 2011-07-29 公告的完整土管要點為底；條文取自原檔文字層。數字表（zones）由條文自動擷取後人工檢查，可能不完整，沒列到的分區請讀條文；退縮等規定以條文為準。",
+ "checked": "2026-12-14",
+ "base": {
+  "id": "PF000005000238",
+  "points": 7,
+  "ocrChecked": []
+ },
+ "zones": [
+  {
+   "zone": "文教區",
+   "coverage": 50,
+   "floorArea": 150,
+   "point": "1"
+  }
+ ],
+ "setbacks": [],
+ "overlays": [],
+ "related": [],
+ "needsReview": []
+}
