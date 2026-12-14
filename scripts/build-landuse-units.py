@@ -20,6 +20,7 @@ UNITS = ROOT / 'data/landuse-units'
 ARCHIVE = ROOT / 'public/data/landuse.json'
 OUT = ROOT / 'public/data/landuse-units'
 COLUMNS = ROOT / 'data/landuse-units/columns'
+BOOKS = ROOT / 'data/landuse-units/books'
 
 CN = '零一二三四五六七八九十百'
 
@@ -155,6 +156,8 @@ def build(cfg, items):
     for no, note in cfg.get('tables', {}).items():
         by_no[str(no)]['table'] = note
     src = {'id': base['id'], 'date': base['date'], 'docNo': base['docNo'], 'title': base['title'], 'url': base['url']}
+    if base.get('source') == 'plan-book':
+        src |= {'planBook': True, 'pageRange': base['pageRange']}  # the city site has no 土管 extract for this announcement
     for p in pts:
         p['source'] = base['id']
         p['ocr'] = any(n in ocr_pages for n in p['pages'])
@@ -243,6 +246,8 @@ def build(cfg, items):
         'overlays': cfg.get('overlays', []),
         'related': related,
         'needsReview': cfg.get('needsReview', []),
+        # later plan books with no 土管 extract on the city site, read and compared with this unit by hand
+        'laterPlans': cfg.get('laterPlans', []),
         'known': known,
     }
 
@@ -268,18 +273,21 @@ def main():
     a = ap.parse_args()
     archive = json.loads(ARCHIVE.read_text(encoding='utf-8'))
     items = {i['id']: i for i in archive['items']}
+    # plan books with no 土管 extract on the city site (scripts/extract-plan-book-pages.py), usable like announcements
+    books = {b['id']: b for b in (json.loads(p.read_text(encoding='utf-8')) for p in sorted(BOOKS.glob('*.json')))}
     OUT.mkdir(parents=True, exist_ok=True)
     index = {}
     for path in sorted(UNITS.glob('*.json')):
         cfg = json.loads(path.read_text(encoding='utf-8'))
         if a.only and cfg['id'] not in a.only:
             continue
-        unit = build(cfg, items)
+        unit = build(cfg, items | books)
         (OUT / f"{cfg['id']}.json").write_text(json.dumps(unit, ensure_ascii=False, indent=1) + '\n', encoding='utf-8')
         index[cfg['id']] = {'area': unit['area'], 'unit': unit['unit'], 'file': f"{cfg['id']}.json",
                             'base': {k: unit['base'][k] for k in ('id', 'date', 'docNo')},
                             'points': len(unit['points']), 'zones': len(unit['zones']),
                             'needsReview': len(unit['needsReview']), 'checked': unit['checked'],
+                            'laterPlans': [{k: x[k] for k in ('book', 'date', 'docNo', 'sameAsBase')} for x in unit['laterPlans']],
                             'sourceSha256': unit['base']['sourceSha256'], 'known': unit['known'],
                             'ocrUnchecked': sum(1 for p in unit['points'] if p.get('ocr') and not p.get('ocrChecked'))}
         print(cfg['id'], len(unit['points']), 'points', len(unit['zones']), 'zones')
@@ -295,7 +303,7 @@ def main():
             areas.setdefault(doc['area'], {'units': [], 'claimed': set(), 'pending': []})
         for uid, u in index.items():
             areas[u['area']]['units'].append(uid)
-            areas[u['area']]['claimed'].update(u['known'])
+            areas[u['area']]['claimed'].update(k for k in u['known'] if k in items)  # plan books are not archive announcements
         for doc in sorted(items.values(), key=lambda d: (d['date'], d['id'])):
             ar = areas[doc['area']]
             if doc['id'] not in ar['claimed']:

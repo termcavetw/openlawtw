@@ -108,6 +108,35 @@ class ComparisonTables(unittest.TestCase):
         self.assertEqual(u['points'][19]['text'], '本要點未規定事項，適用其他法令規定。')
 
 
+class PlanBooks(unittest.TestCase):
+    def test_book_pages_are_used_and_dated(self):
+        books = {p.stem: json.loads(p.read_text(encoding='utf-8')) for p in (CFG / 'books').glob('*.json')}
+        used = set()
+        for path in CFG.glob('*.json'):
+            cfg = json.loads(path.read_text(encoding='utf-8'))
+            used |= {cfg['base']['id'], (cfg['base'].get('previous') or {}).get('id'), *(a['id'] for a in cfg.get('amendments', []))}
+        self.assertTrue(set(books) <= used, set(books) - used)
+        for name, b in books.items():
+            with self.subTest(book=name):
+                self.assertEqual(b['id'], name)
+                self.assertRegex(name, r'^PF000002\d{6}$')
+                self.assertEqual(b['source'], 'plan-book')
+                self.assertRegex(b['sha256'], r'^[0-9a-f]{64}$')
+                self.assertRegex(b['date'], r'^\d{4}-\d{2}-\d{2}$')
+                self.assertEqual([p['n'] for p in b['pages']], list(range(b['pageRange'][0], b['pageRange'][1] + 1)))
+
+    def test_newer_plan_book_replaces_the_base(self):
+        u = unit('xiaowulai')
+        self.assertEqual(u['base']['id'], 'PF000002001244')
+        self.assertTrue(u['base']['planBook'])
+        self.assertIn('文教用地', u['points'][18]['text'])
+        self.assertIsNone(u['points'][4].get('previous'))  # 保護區 is new in the detailed plan
+        n = unit('nangang-air-passenger')
+        self.assertNotIn('第三種住宅區', n['points'][2]['text'])
+        self.assertIn('社會福利設施用地', n['points'][2]['text'])
+        self.assertTrue(unit('hsr-taoyuan')['laterPlans'][0]['sameAsBase'])
+
+
 class Units(unittest.TestCase):
     def test_every_config_is_built_and_indexed(self):
         index = json.loads((OUT / 'index.json').read_text(encoding='utf-8'))['units']
@@ -115,6 +144,7 @@ class Units(unittest.TestCase):
         self.assertGreaterEqual(len(ids), 3)
         self.assertEqual(sorted(index), ids)
         archive = {i['id']: i for i in json.loads((ROOT / 'public/data/landuse.json').read_text(encoding='utf-8'))['items']}
+        archive |= {p.stem: json.loads(p.read_text(encoding='utf-8')) for p in (CFG / 'books').glob('*.json')}
         for name in ids:
             cfg = json.loads((CFG / f'{name}.json').read_text(encoding='utf-8'))
             u = unit(name)
