@@ -113,6 +113,13 @@ public/data/landuse.json 收的是每一次公告，本身不判斷哪份現行�
 - amendments：之後的部分修訂 [{id, points:[{no, text, pages}]}]，取代或新增該點（point 的 source 是修訂公告、replaces 是被取代的版本）。
 - 整編只是方便閱讀：個案仍以原公告書圖與主管機關認定為準；基地屬於哪個細部計畫要查都市計畫圖或土地使用分區證明。
 
+## 都市設計準則（桃園市）
+都市設計準則（或都市設計管制要點、管制準則）寫在各案的都市計畫書（urplanning.tycg.gov.tw 的 PF000002 檔），不在土管要點檔裡。data/urban-design/<id>.json 是人工設定：哪一份計畫書（book、sha256）、第幾頁到第幾頁（pages）、名稱（name）、原書標題（heading）、適用範圍（scope）、對應的土管整編單元（units）、取代哪一筆（supersedes）。scripts/sync-urban-design.py 下載該計畫書、核對 sha256（市府換檔就停下，要重看頁碼），逐頁取文字層，沒有文字層的頁用 PaddleOCR（ocr: true，圖面頁只留圖說並標 figure: true，空白頁不收），寫到 public/data/urban-design/<id>.json 與 index.json。
+- 每筆：{id, area, name, heading, scope, note, units, supersedes, plan:{caseId, area, title, kind, type, docNo, date, book, url, sha256}, pages:[{n（計畫書 PDF 頁碼）, text, ocr, figure}], ocrChecked, corrections}。
+- manifest.urbanDesign（scripts/urban-design.mjs）列出每筆的 url、sha256、計畫、頁碼、units、ocrPages，被較新一筆取代的標 supersededBy。只在 public/data/manifest.json，不進 App 內建 manifest 與離線包。
+- 本庫不判斷哪份是現行版本；同一計畫區之後可能有新的計畫書。掃描的計畫書（約一半）沒有文字層，還沒逐份 OCR，收錄以有文字層、能定位章節的為主。
+- 找章節的工具：scripts/scan-plan-books.py 與 .github/workflows/plan-books.yml 讀全部計畫書的文字層（只放 artifact，不 commit）。
+
 ## 法規附件全文
 scripts/sync-attachments.py 下載每部法規列出的官方附件（附表、附件、圖例、書表、總說明），轉成逐頁文字，寫到 public/data/attachments/<法規 ID>.json（網址 /data/attachments/<URL 編碼的檔名>），總表 index.json。manifest.attachments 列出每部法規附件檔的 url、sha256、附件數、有文字的附件數、缺檔數、OCR 頁數、人工整理數；只在 public/data/manifest.json，不進 App 內建 manifest 與離線包。
 

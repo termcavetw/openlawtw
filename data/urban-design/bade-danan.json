@@ -1,0 +1,16 @@
+{
+ "id": "bade-danan",
+ "book": "PF000002001342",
+ "pages": [
+  41,
+  44
+ ],
+ "name": "八德（大湳地區）都市計畫都市設計管制準則",
+ "heading": "附錄二 八德(大湳地區)都市計畫案都市設計管制準則",
+ "scope": "八德（大湳地區）都市計畫區（第三次通盤檢討）。",
+ "units": [
+  "bade-danan-detail"
+ ],
+ "supersedes": [],
+ "sha256": "9b408384bbf1f85ed06c9355b29a3825b3f7c2ab17ac8a4f6bdb18f73d2675ff"
+}

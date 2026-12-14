@@ -1,0 +1,16 @@
+{
+ "id": "taoyuan-tra-underground",
+ "book": "PF000002000955",
+ "pages": [
+  13,
+  17
+ ],
+ "name": "桃園市都市計畫（臺鐵地下化車站周邊及沿線地區）都市設計準則",
+ "heading": "伍、都市設計準則",
+ "scope": "臺鐵桃園段地下化桃園車站周邊及沿線地區細部計畫範圍。",
+ "units": [
+  "taoyuan-tra-underground"
+ ],
+ "supersedes": [],
+ "sha256": "6a80ed2f66f68917d3735452e19b63533e310fce00c5a506ff7edf968ba6af6c"
+}

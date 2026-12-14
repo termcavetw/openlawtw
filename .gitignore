@@ -51,3 +51,4 @@ public/data/article-supplements/
 .central-cache/
 data/sources/attachments/cache/
 .landuse-pdf-cache/
+.plan-book-cache
