@@ -36,7 +36,7 @@ export async function landuseUnits(root) {
     const newer = archive.items.filter(i => i.area === u.area && i.date > u.base.date && !known.has(i.id))
       .sort((a, b) => a.date.localeCompare(b.date)).map(i => ({id: i.id, date: i.date, title: i.title}));
     units[id] = {area: u.area, unit: u.unit, url: '/data/landuse-units/' + encodeURIComponent(u.file), sha256: sha(bytes),
-      bytes: bytes.length, base: u.base, points: u.points, zones: u.zones, needsReview: u.needsReview, laterPlans: u.laterPlans || [], ocrUnchecked: u.ocrUnchecked || 0, ocrNumbersUnchecked: u.ocrNumbersUnchecked || 0, checked: u.checked,
+      bytes: bytes.length, base: u.base, points: u.points, zones: u.zones, needsReview: u.needsReview, laterPlans: u.laterPlans || [], ocrUnchecked: u.ocrUnchecked || 0, ocrNumbersUnchecked: u.ocrNumbersUnchecked || 0, ...(u.supersededBy ? { supersededBy: u.supersededBy } : {}), checked: u.checked,
       stale: baseChanged || newer.length > 0, baseChanged, newerDocs: newer};
   }
   const areas = Object.fromEntries(Object.entries(areaFile).map(([name, x]) => [name, {units: x.units, documents: x.documents, pending: x.pending.length}]));

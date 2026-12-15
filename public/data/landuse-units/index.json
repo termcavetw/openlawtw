@@ -1429,16 +1429,16 @@
    "unit": "石門細部計畫 土地使用分區管制要點",
    "file": "shimen-detail.json",
    "base": {
-    "id": "PF000005000455",
-    "date": "2022-10-03",
-    "docNo": "府都計1110252827號"
+    "id": "PF000005000472",
+    "date": "2024-04-12",
+    "docNo": "府都計1130084711號"
    },
-   "points": 17,
+   "points": 18,
    "zones": 10,
-   "needsReview": 1,
-   "checked": "2026-12-14",
+   "needsReview": 0,
+   "checked": "2026-12-15",
    "laterPlans": [],
-   "sourceSha256": "9ab3cc08fbffcada742680c429e1a968e05168a74f3c2b67146395784cb7773d",
+   "sourceSha256": "19a5b49efdb6f3b339098ae850fc71af21c9f598843439ae8bd624d3b7dd6b6f",
    "known": [
     "PF000005000140",
     "PF000005000272",
@@ -1501,7 +1501,7 @@
    },
    "points": 38,
    "zones": 9,
-   "needsReview": 1,
+   "needsReview": 0,
    "checked": "2026-12-15",
    "laterPlans": [],
    "sourceSha256": "7e489eb529510f82628688e4a5c89c4626df6a1ff8ac864c597b68fb46a176c9",
@@ -1729,12 +1729,13 @@
    "points": 18,
    "zones": 14,
    "needsReview": 0,
-   "checked": "2026-12-14",
+   "checked": "2026-12-15",
    "laterPlans": [],
    "sourceSha256": "7d5974f9cd5f1b656cca3475b798c7a9d30e655419dab6446f467b650c2dfc96",
    "known": [
     "PF000005000062",
     "PF000005000063",
+    "PF000005000217",
     "PF000005000369"
    ],
    "ocrUnchecked": 0,
@@ -1775,16 +1776,18 @@
    },
    "points": 8,
    "zones": 2,
-   "needsReview": 1,
+   "needsReview": 0,
    "checked": "2026-12-15",
    "laterPlans": [],
    "sourceSha256": "b37d7bdbc2944ef859fb6f6d52bcd20de0aad75201e2ada2c596aa341e88935d",
    "known": [
     "PF000005000216",
-    "PF000005000217"
+    "PF000005000217",
+    "PF000005000369"
    ],
    "ocrUnchecked": 0,
-   "ocrNumbersUnchecked": 0
+   "ocrNumbersUnchecked": 0,
+   "supersededBy": "yangmei-detail"
   },
   "yangmei-medical": {
    "area": "楊梅都市計畫",
@@ -2036,7 +2039,7 @@
    },
    "points": 20,
    "zones": 18,
-   "needsReview": 1,
+   "needsReview": 2,
    "checked": "2026-12-15",
    "laterPlans": [],
    "sourceSha256": "ca119b64b0025b8698158ccd13ca5f7b0b055578ab2380ae6d34403eb5436bc4",
@@ -2230,8 +2233,8 @@
    },
    "points": 13,
    "zones": 2,
-   "needsReview": 1,
-   "checked": "2026-12-14",
+   "needsReview": 0,
+   "checked": "2026-12-15",
    "laterPlans": [],
    "sourceSha256": "f6f27304396058fa9b132ef1329e75fb6ea296cc1a8ddb3b9d6779e568d6289e",
    "known": [
@@ -2455,16 +2458,16 @@
    "unit": "縱貫公路桃園內壢間都市計畫（計畫區西側倉儲區、周遭南北側農業區、綠地及部分鐵路用地為住宅區、道路用地）細部計畫 土地使用分區管制要點",
    "file": "zonggwan-west-warehouse.json",
    "base": {
-    "id": "PF000005000094",
-    "date": "2011-06-14",
-    "docNo": "府城都1000226538號"
+    "id": "PF000005000402",
+    "date": "2021-07-02",
+    "docNo": "府都綜1100155417號"
    },
-   "points": 10,
+   "points": 12,
    "zones": 3,
-   "needsReview": 1,
-   "checked": "2026-12-14",
+   "needsReview": 0,
+   "checked": "2026-12-15",
    "laterPlans": [],
-   "sourceSha256": "03008b55812160935219ba15aaa550d692b7c927476e564070b7e12707410a2d",
+   "sourceSha256": "d0dd6190400584ae949b1dadfc38b79967ce40b189fd44f82cd683a0953aec09",
    "known": [
     "PF000005000094",
     "PF000005000101",

@@ -175,8 +175,15 @@ def is_header(row):
         or all(len(c) <= 4 for c in cells)
 
 
-def resolve(rows):
-    """Amended cell, or the original cell where the table says the point is kept unchanged."""
+POINT = re.compile(r'^\s*(?:第?[一二三四五六七八九十百]+[、點]|[(（][一二三四五六七八九十]+[)）])')
+
+
+def resolve(rows, keeping=False):
+    """Amended cell, or the original cell where the table says the point is kept unchanged.
+
+    A kept point that runs on (onto the next row or page) has an empty amended cell there: the original
+    cell is taken too, until a row has amended text or the original starts a new point. Returns the
+    text, the number of cells taken from the original, and whether the last row was being kept."""
     out, filled = [], 0
     for new, old in rows:
         if is_header([new, old]) or re.fullmatch(r'\s*[(（]?\s*(?:刪除|本點刪除|予以刪除)[)）。]?\s*', new):
@@ -184,9 +191,16 @@ def resolve(rows):
         if KEEP.match(new.replace('\n', '')):
             out.append(old)
             filled += 1
+            keeping = True
         elif new.strip():
             out.append(new)
-    return '\n'.join(out), filled
+            keeping = False
+        elif keeping and old.strip() and not POINT.match(old):
+            out.append(old)
+            filled += 1
+        else:
+            keeping = False
+    return '\n'.join(out), filled, keeping
 
 
 def clean(text):
@@ -228,12 +242,12 @@ def main():
             page_edges[int(page)] = xs
         else:
             edges = xs
-    pages = []
+    pages, keeping = [], False
     for n in page_range(a.pages, [p['n'] for p in doc['pages']]):
         filled = None
         if a.fill is not None:
             rows, box = (scan_cells(path, n, [a.col, a.fill], page_edges.get(n, edges), a.ncols) if n in scanned else text_cells(path, n, [a.col, a.fill]))
-            text, filled = resolve(rows)
+            text, filled, keeping = resolve(rows, keeping)
         elif n in scanned:
             text, box = scan_column(path, n, a.col, page_edges.get(n, edges), a.ncols)
         else:
