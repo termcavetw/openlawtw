@@ -1546,8 +1546,8 @@
     "date": "2019-01-30",
     "docNo": "府都綜1080016630號"
    },
-   "points": 7,
-   "zones": 0,
+   "points": 4,
+   "zones": 1,
    "needsReview": 0,
    "checked": "2026-12-15",
    "laterPlans": [],
@@ -1555,7 +1555,7 @@
    "known": [
     "PF000005000330"
    ],
-   "ocrUnchecked": 1,
+   "ocrUnchecked": 0,
    "ocrNumbersUnchecked": 0
   },
   "taoyuan-ind-b-residential": {

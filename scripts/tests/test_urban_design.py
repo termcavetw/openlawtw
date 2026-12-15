@@ -59,3 +59,8 @@ class FoundByOcr(unittest.TestCase):
                          ('yangmei-fugang-2025', 'yangmei-fugang')]:
             self.assertIn(old, index[new]['supersedes'])
         self.assertEqual(len(index), 42)
+
+    def test_end_before(self):
+        d = json.loads((OUT / 'linkou-ind5.json').read_text(encoding='utf-8'))
+        self.assertNotIn('回饋計畫', d['pages'][-1]['text'])
+        self.assertTrue(d['pages'][-1]['text'].endswith('三項指標不得低於銅級之標準。'))

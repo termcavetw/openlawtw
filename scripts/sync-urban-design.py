@@ -100,6 +100,12 @@ def build(cfg, case, record_sha=False):
                 ocr_cache[key] = ocr_page(pdf, n, ocr)
                 OCR_CACHE.write_text(json.dumps(ocr_cache, ensure_ascii=False), encoding='utf-8')
             text, scanned = clean(ocr_cache[key]), True
+        if n == last and cfg.get('endBefore'):
+            # the chapter ends partway down its last page: drop the next section that follows it there
+            at = text.find(cfg['endBefore'])
+            if at < 0:
+                raise SystemExit(f"{cfg['id']}: endBefore {cfg['endBefore']!r} is not on page {n}")
+            text = text[:at].rstrip()
         if not text:
             continue  # a blank page
         page = {'n': n, 'text': text}
