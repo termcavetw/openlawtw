@@ -143,6 +143,13 @@ class PlanBooks(unittest.TestCase):
         self.assertEqual([p['no'] for p in u['points'] if p.get('changedInBase')], ['12'])
         self.assertIn('宗教專用區', u['points'][11]['text'])
 
+    def test_greenline_has_four_points(self):
+        # 一、依據 二、捷運用地（(一)～(七) 是第二點的款） 三、增額容積 四、未規定事項
+        u = unit('taoyuan-greenline')
+        self.assertEqual(len(u['points']), 4)
+        self.assertTrue(u['points'][2]['text'].startswith('增額容積相關規定'))
+        self.assertIn('(七)為維護都市景觀', u['points'][1]['text'])
+
     def test_review_items_resolved(self):
         # 113 年石門聯通管案：增訂第十二點、其後順延；維持原條文跨頁的列也取原條文欄
         u = unit('shimen-detail')
@@ -173,10 +180,9 @@ class PlanBooks(unittest.TestCase):
 
     def test_scanned_figures_are_not_point_text(self):
         # a text-layer point that runs over scanned maps: the map labels are dropped, the pages listed
-        p = unit('taoyuan-greenline')['points'][6]
-        self.assertEqual(p['omittedPages'], [4, 5, 6, 7])
-        self.assertNotIn('工乙八', p['text'])
-        self.assertTrue(p['text'].rstrip().endswith('其他有關法令之規定。'))
+        p = unit('zhongli-ic-freight')['points'][22]
+        self.assertEqual(p['omittedPages'], [8, 9, 10, 11])
+        self.assertEqual(p['text'], '本要點未規定事項，適用其他法令之規定。')
         # a scanned page of prose stays: the point goes on to the closing point on page 5
         p = unit('yangmei-telecom-industry')['points'][7]
         self.assertIn('變更建造執照時亦同', p['text'])
