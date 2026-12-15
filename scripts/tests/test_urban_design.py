@@ -58,4 +58,4 @@ class FoundByOcr(unittest.TestCase):
         for new, old in [('bade-bade-2025', 'bade-bade'), ('nankan-a10-2025', 'nankan-a10'), ('zhongli-ic-a20-2026', 'zhongli-ic-a20'),
                          ('yangmei-fugang-2025', 'yangmei-fugang')]:
             self.assertIn(old, index[new]['supersedes'])
-        self.assertEqual(len(index), 40)
+        self.assertEqual(len(index), 42)
