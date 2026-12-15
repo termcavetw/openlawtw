@@ -81,13 +81,17 @@ def page_list(spec):
 
 
 def ocr_page(path, n, work):
-    """Tesseract text of one page, rendered at 150 dpi in grey: rough, but enough to find headings."""
+    """Tesseract text of one page, rendered in grey with the longer side at 1600 px (about 190 dpi for A4):
+    rough, but enough to find headings; fold-out maps come out small and fast. A page that fails is ''."""
     png = Path(work) / f'{path.stem}-{n}'
-    subprocess.run(['pdftoppm', '-f', str(n), '-l', str(n), '-r', '150', '-gray', '-png', '-singlefile', str(path), str(png)],
-                   check=True, capture_output=True, timeout=300)
     try:
-        result = subprocess.run(['tesseract', f'{png}.png', '-', '-l', 'chi_tra', '--psm', '3'], capture_output=True, timeout=300)
+        subprocess.run(['pdftoppm', '-f', str(n), '-l', str(n), '-scale-to', '1600', '-gray', '-png', '-singlefile',
+                        str(path), str(png)], check=True, capture_output=True, timeout=120)
+        result = subprocess.run(['tesseract', f'{png}.png', '-', '-l', 'chi_tra', '--psm', '3'], capture_output=True,
+                                timeout=90, env={**os.environ, 'OMP_THREAD_LIMIT': '1'})
         return result.stdout.decode('utf-8', 'ignore')
+    except (subprocess.SubprocessError, OSError):
+        return ''
     finally:
         Path(f'{png}.png').unlink(missing_ok=True)
 
