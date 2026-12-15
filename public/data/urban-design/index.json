@@ -239,6 +239,24 @@
    "ocrPages": 1,
    "sha256": "6adbd19c06f0817b010f9afa0a51038ef34d1002a493d72ba6ba052048a70315"
   },
+  "linkou-ind5": {
+   "area": "林口特定區計畫",
+   "name": "林口特定區（工五工業區）細部計畫都市設計管制事項",
+   "date": "2026-11-18",
+   "docNo": "府都計1150321956號",
+   "planTitle": "變更林口特定區(工五工業區)細部計畫(115年第2季申請變更乙種工業區為第五種產業專用區）案",
+   "pages": [
+    37,
+    39
+   ],
+   "units": [
+    "linkou-ind5-zone5-2026"
+   ],
+   "supersedes": [],
+   "file": "linkou-ind5.json",
+   "ocrPages": 0,
+   "sha256": "212a478bdaf0f4ed98535f80d0de3229f7a02609ae15e23bba969cf254fed95a"
+  },
   "longgang-military-village": {
    "area": "中壢(龍岡地區)都市計畫",
    "name": "中壢（龍岡地區）都市計畫（眷村文化專用區）細部計畫都市設計管制準則",
@@ -291,7 +309,7 @@
    "supersedes": [],
    "file": "nangang-air-passenger.json",
    "ocrPages": 2,
-   "sha256": "49e5558564cafcfe4016559e23560a106ee85e34aa4c220e42813d03eaa16635"
+   "sha256": "63a004c52ff27c51864eb89f66983399498b04f9cb91b6434c2b2585195f2ec8"
   },
   "nankan-a10-2025": {
    "area": "南崁地區都市計畫",
@@ -622,6 +640,24 @@
    "file": "zhongli-pingzhen-a21.json",
    "ocrPages": 0,
    "sha256": "924318601922a12f508c0bb33aafa904087d04cec3a675f647fafe169a701965"
+  },
+  "zhongli-pingzhen-laojie-river": {
+   "area": "中壢平鎮都市計畫",
+   "name": "中壢平鎮都市擴大修訂計畫（老街溪兩側地區都市更新第一期開發計畫）細部計畫都市設計管制準則",
+   "date": "2023-12-14",
+   "docNo": "府都計1120344440號",
+   "planTitle": "變更中壢平鎮主要計畫(配合老街溪兩側地區都市更新第一期開發計畫)細部計畫土地使用分區管制要點案",
+   "pages": [
+    29,
+    33
+   ],
+   "units": [
+    "zhongli-pingzhen-laojie-river"
+   ],
+   "supersedes": [],
+   "file": "zhongli-pingzhen-laojie-river.json",
+   "ocrPages": 0,
+   "sha256": "277807948b1035a04202521f0fccc010bcb6911f010a3977501b5caed47ea3b6"
   },
   "zhongli-pingzhen-sports-park": {
    "area": "中壢平鎮都市計畫",
