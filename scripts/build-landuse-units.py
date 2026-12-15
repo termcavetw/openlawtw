@@ -49,7 +49,7 @@ def cn2int(s):
 
 POINT = re.compile(r'^\s{0,2}(?:第\s*([一二三四五六七八九十百零〇]+)\s*(?:點|條(?=\s*[：:]))\s*|([一二三四五六七八九十百零〇]+)\s*(?:之\s*([一二三四五六七八九十]+)\s*)?、)\s*(.*)$')
 CHAPTER = re.compile(r'^\s*第\s*([一二三四五六七八九十]+)\s*章\s*(.*)$')
-PAREN = re.compile(r'^\s{0,3}[\(（]\s*([一二三四五六七八九十百零〇]+)\s*[\)）]\s*(.*)$')
+PAREN = re.compile(r'^\s{0,6}[\(（]\s*([一二三四五六七八九十百零〇]+)\s*[\)）]\s*(.*)$')
 ARABIC = re.compile(r'^\s{0,3}(\d{1,2})\s*[、.．]\s*(?!\d)(.*)$')
 DI = re.compile(r'^\s{0,6}第\s*([一二三四五六七八九十百零〇]+)\s*(?:點|條)\s*[|｜：:]?\s*(.*)$')  # style 'di': only 「第N點」
 POINT_WIDE = re.compile(POINT.pattern.replace(r'^\s{0,2}', r'^\s{0,6}', 1))  # style 'cn-wide': points indented deeper
@@ -57,6 +57,14 @@ CLOSING = re.compile(r'(?:本(?:要點|計畫)?)?未(?:規定|載明|列)?(?:之
 DA = re.compile(r'^\s{0,3}([壹貳參肆伍陸柒捌玖拾]+)\s*、\s*(.*)$')  # style 'da': 「壹、貳、」
 DA_DIGITS = '零壹貳參肆伍陸柒捌玖'
 PAGENO = re.compile(r'^\s*[-－]?\s*\d+\s*[-－]?\s*$')
+
+
+def is_figure(text):
+    """A scanned page that is a map or figure: little of its OCR is lines of prose (labels, legends, table cells)."""
+    lines = [l for l in text.split('\n') if l.strip()]
+    total = sum(len(re.sub(r'\s', '', l)) for l in lines) or 1
+    prose = sum(len(re.sub(r'\s', '', l)) for l in lines if len(re.findall(r'[\u4e00-\u9fff]', l)) >= 14 and ' | ' not in l)
+    return prose / total < 0.5
 
 
 def split_points(pages, first_page=None, last_page=None, start_no=1, style='cn'):
@@ -91,14 +99,26 @@ def split_points(pages, first_page=None, last_page=None, start_no=1, style='cn')
                 n, rest = (cn2int(m.group(1) or m.group(2)), m.group(4)) if m and not m.group(3) else (None, None)
             if n is not None:
                 if n == expect and not (points and CLOSING.match(re.sub(r'\s+', '', points[-1]['lines'][0]))):
-                    cur = {'no': str(n), 'chapter': chapter, 'lines': [rest.lstrip('：:|｜ ')], 'pages': [p['n']]}
+                    cur = {'no': str(n), 'chapter': chapter, 'lines': [rest.lstrip('：:|｜ ')], 'pages': [p['n']],
+                           'scanned': [bool(p.get('ocr'))], 'linepages': [p['n']]}
                     points.append(cur); expect = n + 1
                     continue
             if cur is not None:
                 cur['lines'].append(line)
+                cur['scanned'].append(bool(p.get('ocr')))
+                cur['linepages'].append(p['n'])
                 if p['n'] not in cur['pages']:
                     cur['pages'].append(p['n'])
+    figures = {p['n'] for p in pages if p.get('ocr') and is_figure(p['text'])}
     for x in points:
+        scanned = x.pop('scanned')
+        if not scanned[0] and any(n in figures for n in x['pages']):
+            # a point that starts on the text layer and runs into scanned map or figure pages: their OCR is
+            # labels and noise, not text (scanned pages of prose stay)
+            x['lines'] = [l for l, n in zip(x['lines'], x.pop('linepages')) if n not in figures]
+            x['omittedPages'] = [n for n in x['pages'] if n in figures]
+            x['pages'] = [n for n in x['pages'] if n not in figures]
+        x.pop('linepages', None)
         x['text'] = '\n'.join(l.rstrip() for l in x.pop('lines')).strip()
     if points:
         # The closing point (「本要點未規定事項，適用其他法令規定。」) is followed by figures and appendices.
@@ -153,6 +173,10 @@ def build(cfg, items):
         if i < 0:
             raise SystemExit(f"{cfg['id']}: cut marker for point {cut['point']} not found")
         p['text'] = p['text'][:i].rstrip()
+        if cut.get('pages'):  # the pages the remaining text is on; the rest are listed as omitted
+            dropped = [n for n in p['pages'] if n not in cut['pages']]
+            p['pages'] = list(cut['pages'])
+            p['omittedPages'] = sorted(set(p.get('omittedPages', [])) | set(dropped))
     for no, note in cfg.get('tables', {}).items():
         by_no[str(no)]['table'] = note
     src = {'id': base['id'], 'date': base['date'], 'docNo': base['docNo'], 'title': base['title'], 'url': base['url']}
@@ -163,6 +187,8 @@ def build(cfg, items):
         p['ocr'] = any(n in ocr_pages for n in p['pages'])
         if p['ocr']:
             p['ocrChecked'] = p['no'] in {str(x) for x in cfg['base'].get('ocrChecked', [])}
+            # the numbers (rates, distances, areas, counts) compared with the page image, the wording not
+            p['ocrNumbersChecked'] = p['ocrChecked'] or p['no'] in {str(x) for x in cfg['base'].get('ocrNumbersChecked', [])}
     # what the base changed: compare each point with the previous full text of the same unit
     prev_cfg = cfg['base'].get('previous')
     if prev_cfg:
@@ -290,7 +316,8 @@ def main():
                             'needsReview': len(unit['needsReview']), 'checked': unit['checked'],
                             'laterPlans': [{k: x[k] for k in ('book', 'date', 'docNo', 'sameAsBase')} for x in unit['laterPlans']],
                             'sourceSha256': unit['base']['sourceSha256'], 'known': unit['known'],
-                            'ocrUnchecked': sum(1 for p in unit['points'] if p.get('ocr') and not p.get('ocrChecked'))}
+                            'ocrUnchecked': sum(1 for p in unit['points'] if p.get('ocr') and not p.get('ocrChecked')),
+                            'ocrNumbersUnchecked': sum(1 for p in unit['points'] if p.get('ocr') and not p.get('ocrNumbersChecked'))}
         print(cfg['id'], len(unit['points']), 'points', len(unit['zones']), 'zones')
     if not a.only:
         for stale in OUT.glob('*.json'):

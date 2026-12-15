@@ -25,7 +25,8 @@
     "PF000005000445",
     "PF000005000500"
    ],
-   "ocrUnchecked": 0
+   "ocrUnchecked": 0,
+   "ocrNumbersUnchecked": 0
   },
   "bade-danan-commercial": {
    "area": "八德(大湳地區)都市計畫",
@@ -47,7 +48,8 @@
     "PF000005000053",
     "PF000005000313"
    ],
-   "ocrUnchecked": 0
+   "ocrUnchecked": 0,
+   "ocrNumbersUnchecked": 0
   },
   "bade-danan-detail": {
    "area": "八德(大湳地區)都市計畫",
@@ -71,7 +73,8 @@
     "PF000005000425",
     "PF000005000428"
    ],
-   "ocrUnchecked": 0
+   "ocrUnchecked": 0,
+   "ocrNumbersUnchecked": 0
   },
   "bade-danan-greenline": {
    "area": "八德(大湳地區)都市計畫",
@@ -91,7 +94,8 @@
    "known": [
     "PF000005000322"
    ],
-   "ocrUnchecked": 0
+   "ocrUnchecked": 0,
+   "ocrNumbersUnchecked": 0
   },
   "bade-danan-guangfeng": {
    "area": "八德(大湳地區)都市計畫",
@@ -115,7 +119,8 @@
     "PF000005000315",
     "PF000005000443"
    ],
-   "ocrUnchecked": 1
+   "ocrUnchecked": 0,
+   "ocrNumbersUnchecked": 0
   },
   "bade-danan-ind6": {
    "area": "八德(大湳地區)都市計畫",
@@ -137,7 +142,8 @@
     "PF000005000312",
     "PF000005000444"
    ],
-   "ocrUnchecked": 0
+   "ocrUnchecked": 0,
+   "ocrNumbersUnchecked": 0
   },
   "bade-danan-ji6": {
    "area": "八德(大湳地區)都市計畫",
@@ -157,7 +163,8 @@
    "known": [
     "PF000002001427"
    ],
-   "ocrUnchecked": 0
+   "ocrUnchecked": 0,
+   "ocrNumbersUnchecked": 0
   },
   "bade-danan-n1": {
    "area": "八德(大湳地區)都市計畫",
@@ -177,7 +184,8 @@
    "known": [
     "PF000005000316"
    ],
-   "ocrUnchecked": 0
+   "ocrUnchecked": 0,
+   "ocrNumbersUnchecked": 0
   },
   "bade-danan-n2": {
    "area": "八德(大湳地區)都市計畫",
@@ -197,7 +205,8 @@
    "known": [
     "PF000005000314"
    ],
-   "ocrUnchecked": 0
+   "ocrUnchecked": 0,
+   "ocrNumbersUnchecked": 0
   },
   "baling-lalashan": {
    "area": "巴陵拉拉山風景特定區計畫",
@@ -220,7 +229,8 @@
     "PF000005000288",
     "PF000005000475"
    ],
-   "ocrUnchecked": 0
+   "ocrUnchecked": 0,
+   "ocrNumbersUnchecked": 0
   },
   "caota-unit1": {
    "area": "觀音(草漯地區)都市計畫",
@@ -242,7 +252,8 @@
     "PF000005000082",
     "PF000005000083"
    ],
-   "ocrUnchecked": 0
+   "ocrUnchecked": 0,
+   "ocrNumbersUnchecked": 0
   },
   "caota-unit2": {
    "area": "觀音(草漯地區)都市計畫",
@@ -256,13 +267,14 @@
    "points": 12,
    "zones": 6,
    "needsReview": 0,
-   "checked": "2026-12-14",
+   "checked": "2026-12-15",
    "laterPlans": [],
    "sourceSha256": "c1ac566721dd43062ac0987d66a9459aebe7142a05c9b39b9ef3f6eac4feda5a",
    "known": [
     "PF000005000345"
    ],
-   "ocrUnchecked": 2
+   "ocrUnchecked": 2,
+   "ocrNumbersUnchecked": 0
   },
   "caota-unit3": {
    "area": "觀音(草漯地區)都市計畫",
@@ -283,7 +295,8 @@
     "PF000005000080",
     "PF000005000304"
    ],
-   "ocrUnchecked": 0
+   "ocrUnchecked": 0,
+   "ocrNumbersUnchecked": 0
   },
   "caota-unit4": {
    "area": "觀音(草漯地區)都市計畫",
@@ -304,7 +317,8 @@
     "PF000005000080",
     "PF000005000084"
    ],
-   "ocrUnchecked": 0
+   "ocrUnchecked": 0,
+   "ocrNumbersUnchecked": 0
   },
   "caota-unit5": {
    "area": "觀音(草漯地區)都市計畫",
@@ -325,7 +339,8 @@
     "PF000005000080",
     "PF000005000085"
    ],
-   "ocrUnchecked": 0
+   "ocrUnchecked": 0,
+   "ocrNumbersUnchecked": 0
   },
   "caota-unit6": {
    "area": "觀音(草漯地區)都市計畫",
@@ -346,7 +361,8 @@
     "PF000005000080",
     "PF000005000303"
    ],
-   "ocrUnchecked": 0
+   "ocrUnchecked": 0,
+   "ocrNumbersUnchecked": 0
   },
   "daxi-puding-camp": {
    "area": "大溪鎮(埔頂地區)都市計畫",
@@ -366,7 +382,8 @@
    "known": [
     "PF000005000449"
    ],
-   "ocrUnchecked": 0
+   "ocrUnchecked": 0,
+   "ocrNumbersUnchecked": 0
   },
   "daxi-puding": {
    "area": "大溪鎮(埔頂地區)都市計畫",
@@ -390,7 +407,8 @@
     "PF000005000448",
     "PF000005000523"
    ],
-   "ocrUnchecked": 0
+   "ocrUnchecked": 0,
+   "ocrNumbersUnchecked": 0
   },
   "daxi": {
    "area": "大溪都市計畫",
@@ -413,7 +431,8 @@
     "PF000005000260",
     "PF000005000473"
    ],
-   "ocrUnchecked": 0
+   "ocrUnchecked": 0,
+   "ocrNumbersUnchecked": 0
   },
   "dayuan-guolin-greenline": {
    "area": "大園(菓林地區)都市計畫",
@@ -434,7 +453,8 @@
     "PF000005000311",
     "PF000005000439"
    ],
-   "ocrUnchecked": 0
+   "ocrUnchecked": 0,
+   "ocrNumbersUnchecked": 0
   },
   "dayuan-guolin-main": {
    "area": "大園(菓林地區)都市計畫",
@@ -455,7 +475,8 @@
     "PF000005000258",
     "PF000005000341"
    ],
-   "ocrUnchecked": 0
+   "ocrUnchecked": 0,
+   "ocrNumbersUnchecked": 0
   },
   "dayuan-ind": {
    "area": "大園都市計畫",
@@ -475,7 +496,8 @@
    "known": [
     "PF000005000353"
    ],
-   "ocrUnchecked": 0
+   "ocrUnchecked": 0,
+   "ocrNumbersUnchecked": 0
   },
   "dayuan": {
    "area": "大園都市計畫",
@@ -497,7 +519,8 @@
     "PF000005000077",
     "PF000005000431"
    ],
-   "ocrUnchecked": 0
+   "ocrUnchecked": 0,
+   "ocrNumbersUnchecked": 0
   },
   "four-district-ind11": {
    "area": "中壢市(過嶺地區)楊梅鎮(高榮地區)新屋鄉(頭洲地區)觀音鄉(富源地區)都市計畫",
@@ -511,14 +534,15 @@
    "points": 19,
    "zones": 5,
    "needsReview": 1,
-   "checked": "2026-12-14",
+   "checked": "2026-12-15",
    "laterPlans": [],
    "sourceSha256": "0e0e5ead49d21cde84a5a4ee280ce8e0552afad1b26c83235fc2c89982e55e70",
    "known": [
     "PF000005000057",
     "PF000005000058"
    ],
-   "ocrUnchecked": 13
+   "ocrUnchecked": 13,
+   "ocrNumbersUnchecked": 0
   },
   "four-district-junction": {
    "area": "中壢市(過嶺地區)楊梅鎮(高榮地區)新屋鄉(頭洲地區)觀音鄉(富源地區)都市計畫",
@@ -539,7 +563,8 @@
     "PF000005000265",
     "PF000005000429"
    ],
-   "ocrUnchecked": 0
+   "ocrUnchecked": 0,
+   "ocrNumbersUnchecked": 0
   },
   "fuxing": {
    "area": "復興都市計畫",
@@ -562,7 +587,8 @@
     "PF000005000290",
     "PF000005000508"
    ],
-   "ocrUnchecked": 0
+   "ocrUnchecked": 0,
+   "ocrNumbersUnchecked": 0
   },
   "guanyin-xinpo": {
    "area": "觀音(新坡地區)都市計畫",
@@ -583,7 +609,8 @@
     "PF000005000474",
     "PF000005000524"
    ],
-   "ocrUnchecked": 0
+   "ocrUnchecked": 0,
+   "ocrNumbersUnchecked": 0
   },
   "guanyin": {
    "area": "觀音都市計畫",
@@ -597,7 +624,7 @@
    "points": 18,
    "zones": 12,
    "needsReview": 0,
-   "checked": "2026-12-14",
+   "checked": "2026-12-15",
    "laterPlans": [],
    "sourceSha256": "1e41bdefb99095771572802b2bbe082b2bcc36c7fc8595b3c05f3c03a956d07c",
    "known": [
@@ -606,7 +633,8 @@
     "PF000005000307",
     "PF000005000458"
    ],
-   "ocrUnchecked": 9
+   "ocrUnchecked": 9,
+   "ocrNumbersUnchecked": 0
   },
   "guishan-detail": {
    "area": "龜山都市計畫",
@@ -629,7 +657,8 @@
     "PF000005000427",
     "PF000005000471"
    ],
-   "ocrUnchecked": 0
+   "ocrUnchecked": 0,
+   "ocrNumbersUnchecked": 0
   },
   "guishan-ind-commercial": {
    "area": "龜山都市計畫",
@@ -643,7 +672,7 @@
    "points": 9,
    "zones": 2,
    "needsReview": 0,
-   "checked": "2026-12-14",
+   "checked": "2026-12-15",
    "laterPlans": [],
    "sourceSha256": "0ca6e69957ec37a917df9ce41e88be262709d6933a662bbc9f45238974f2d88e",
    "known": [
@@ -651,7 +680,8 @@
     "PF000005000121",
     "PF000005000505"
    ],
-   "ocrUnchecked": 1
+   "ocrUnchecked": 0,
+   "ocrNumbersUnchecked": 0
   },
   "guishan-luguang3": {
    "area": "龜山都市計畫",
@@ -671,7 +701,8 @@
    "known": [
     "PF000005000122"
    ],
-   "ocrUnchecked": 0
+   "ocrUnchecked": 0,
+   "ocrNumbersUnchecked": 0
   },
   "guishan-mingchuan": {
    "area": "龜山都市計畫",
@@ -685,13 +716,14 @@
    "points": 7,
    "zones": 1,
    "needsReview": 0,
-   "checked": "2026-12-14",
+   "checked": "2026-12-15",
    "laterPlans": [],
    "sourceSha256": "1a9f6bc1104c9c0b6e03c46d31fc7c464089874018e9764951221ea4192493ff",
    "known": [
     "PF000005000115"
    ],
-   "ocrUnchecked": 7
+   "ocrUnchecked": 7,
+   "ocrNumbersUnchecked": 0
   },
   "guishan-tra-underground": {
    "area": "龜山都市計畫",
@@ -711,7 +743,8 @@
    "known": [
     "PF000005000390"
    ],
-   "ocrUnchecked": 0
+   "ocrUnchecked": 0,
+   "ocrNumbersUnchecked": 0
   },
   "hsr-taoyuan": {
    "area": "高速鐵路桃園車站特定區計畫",
@@ -759,7 +792,8 @@
     "PF000005000457",
     "PF000005000507"
    ],
-   "ocrUnchecked": 0
+   "ocrUnchecked": 0,
+   "ocrNumbersUnchecked": 0
   },
   "linkou-a7": {
    "area": "林口特定區計畫",
@@ -773,7 +807,7 @@
    "points": 41,
    "zones": 3,
    "needsReview": 0,
-   "checked": "2026-12-14",
+   "checked": "2026-12-15",
    "laterPlans": [],
    "sourceSha256": "ce02f4210e82508995137a586b808c8bf8ee96a0eefec34f264a637393a6ebfa",
    "known": [
@@ -782,7 +816,8 @@
     "PF000005000175",
     "PF000005000370"
    ],
-   "ocrUnchecked": 1
+   "ocrUnchecked": 1,
+   "ocrNumbersUnchecked": 0
   },
   "linkou-gov12": {
    "area": "林口特定區計畫",
@@ -802,7 +837,8 @@
    "known": [
     "PF000005000174"
    ],
-   "ocrUnchecked": 0
+   "ocrUnchecked": 0,
+   "ocrNumbersUnchecked": 0
   },
   "linkou-ind5-zone5-2026": {
    "area": "林口特定區計畫",
@@ -823,7 +859,8 @@
     "PF000005000527",
     "PF000005000528"
    ],
-   "ocrUnchecked": 0
+   "ocrUnchecked": 0,
+   "ocrNumbersUnchecked": 0
   },
   "linkou-main": {
    "area": "林口特定區計畫",
@@ -837,7 +874,7 @@
    "points": 65,
    "zones": 43,
    "needsReview": 2,
-   "checked": "2026-12-14",
+   "checked": "2026-12-15",
    "laterPlans": [],
    "sourceSha256": "1e9e3cfbacb8bf1e01723561e0c13d31df8d01f888543f8f458d794c0ffde852",
    "known": [
@@ -852,7 +889,8 @@
     "PF000005000497",
     "PF000005000529"
    ],
-   "ocrUnchecked": 1
+   "ocrUnchecked": 1,
+   "ocrNumbersUnchecked": 0
   },
   "linkou-medical": {
    "area": "林口特定區計畫",
@@ -873,7 +911,8 @@
     "PF000005000150",
     "PF000005000151"
    ],
-   "ocrUnchecked": 0
+   "ocrUnchecked": 0,
+   "ocrNumbersUnchecked": 0
   },
   "linkou-shoushanyan": {
    "area": "林口特定區計畫",
@@ -887,13 +926,14 @@
    "points": 5,
    "zones": 0,
    "needsReview": 0,
-   "checked": "2026-12-14",
+   "checked": "2026-12-15",
    "laterPlans": [],
    "sourceSha256": "fc710c62d63f733c7ea0d1420f4fe4c27e4a06e0321cbccb5ee83933e58d3657",
    "known": [
     "PF000005000176"
    ],
-   "ocrUnchecked": 1
+   "ocrUnchecked": 1,
+   "ocrNumbersUnchecked": 0
   },
   "longgang-city-hospital": {
    "area": "中壢(龍岡地區)都市計畫",
@@ -907,13 +947,14 @@
    "points": 9,
    "zones": 1,
    "needsReview": 0,
-   "checked": "2026-12-14",
+   "checked": "2026-12-15",
    "laterPlans": [],
    "sourceSha256": "99690c095c239d5d6506c536a5a793cda7c4f6b1c9212433b389bbf2974774c0",
    "known": [
     "PF000005000526"
    ],
-   "ocrUnchecked": 9
+   "ocrUnchecked": 9,
+   "ocrNumbersUnchecked": 0
   },
   "longgang-detail": {
    "area": "中壢(龍岡地區)都市計畫",
@@ -927,7 +968,7 @@
    "points": 19,
    "zones": 11,
    "needsReview": 0,
-   "checked": "2026-12-14",
+   "checked": "2026-12-15",
    "laterPlans": [],
    "sourceSha256": "068c7b53a0c0fb57f41d81926efb098fd36b31ae7630942336b5de08eb43ba31",
    "known": [
@@ -936,7 +977,8 @@
     "PF000005000470",
     "PF000005000518"
    ],
-   "ocrUnchecked": 1
+   "ocrUnchecked": 0,
+   "ocrNumbersUnchecked": 0
   },
   "longgang-kingcar": {
    "area": "中壢(龍岡地區)都市計畫",
@@ -956,7 +998,8 @@
    "known": [
     "PF000005000368"
    ],
-   "ocrUnchecked": 0
+   "ocrUnchecked": 0,
+   "ocrNumbersUnchecked": 0
   },
   "longgang-military-village": {
    "area": "中壢(龍岡地區)都市計畫",
@@ -970,14 +1013,15 @@
    "points": 7,
    "zones": 1,
    "needsReview": 0,
-   "checked": "2026-12-14",
+   "checked": "2026-12-15",
    "laterPlans": [],
    "sourceSha256": "97290e9f28fe2497bff02fd2c791e8e50c964eb49baeb6911b7879b1c164b7c1",
    "known": [
     "PF000005000129",
     "PF000005000130"
    ],
-   "ocrUnchecked": 3
+   "ocrUnchecked": 3,
+   "ocrNumbersUnchecked": 0
   },
   "longgang-sports-park": {
    "area": "中壢(龍岡地區)都市計畫",
@@ -1000,7 +1044,8 @@
     "PF000005000520",
     "PF000005000522"
    ],
-   "ocrUnchecked": 0
+   "ocrUnchecked": 0,
+   "ocrNumbersUnchecked": 0
   },
   "longshou-huilong": {
    "area": "龍壽、迴龍地區都市計畫",
@@ -1014,14 +1059,15 @@
    "points": 19,
    "zones": 11,
    "needsReview": 0,
-   "checked": "2026-12-14",
+   "checked": "2026-12-15",
    "laterPlans": [],
    "sourceSha256": "b99fa7aacbd05d0f4f217070eb4e826acee45ef7f6225dd4199322bb03bb32b2",
    "known": [
     "PF000005000087",
     "PF000005000295"
    ],
-   "ocrUnchecked": 19
+   "ocrUnchecked": 19,
+   "ocrNumbersUnchecked": 0
   },
   "longtan-zhong-zhaozheng": {
    "area": "龍潭都市計畫",
@@ -1041,7 +1087,8 @@
    "known": [
     "PF000005000135"
    ],
-   "ocrUnchecked": 0
+   "ocrUnchecked": 0,
+   "ocrNumbersUnchecked": 0
   },
   "longtan": {
    "area": "龍潭都市計畫",
@@ -1063,7 +1110,8 @@
     "PF000005000461",
     "PF000005000504"
    ],
-   "ocrUnchecked": 0
+   "ocrUnchecked": 0,
+   "ocrNumbersUnchecked": 0
   },
   "luzhu-dazhu": {
    "area": "蘆竹鄉(大竹地區)都市計畫",
@@ -1085,7 +1133,8 @@
     "PF000005000430",
     "PF000005000525"
    ],
-   "ocrUnchecked": 0
+   "ocrUnchecked": 0,
+   "ocrNumbersUnchecked": 0
   },
   "nangang-air-passenger": {
    "area": "桃園航空客運園區(大園南港地區)特定區計畫",
@@ -1109,7 +1158,8 @@
     "PF000005000434",
     "PF000005000499"
    ],
-   "ocrUnchecked": 0
+   "ocrUnchecked": 0,
+   "ocrNumbersUnchecked": 0
   },
   "nankan-a10": {
    "area": "南崁地區都市計畫",
@@ -1133,7 +1183,8 @@
     "PF000005000465",
     "PF000005000509"
    ],
-   "ocrUnchecked": 0
+   "ocrUnchecked": 0,
+   "ocrNumbersUnchecked": 0
   },
   "nankan-arts-park": {
    "area": "南崁地區都市計畫",
@@ -1158,7 +1209,8 @@
     "PF000005000422",
     "PF000005000441"
    ],
-   "ocrUnchecked": 0
+   "ocrUnchecked": 0,
+   "ocrNumbersUnchecked": 0
   },
   "nankan-jingguo": {
    "area": "南崁地區都市計畫",
@@ -1183,7 +1235,8 @@
     "PF000005000435",
     "PF000005000510"
    ],
-   "ocrUnchecked": 0
+   "ocrUnchecked": 0,
+   "ocrNumbersUnchecked": 0
   },
   "nankan-luzhu-guishan": {
    "area": "南崁地區都市計畫",
@@ -1204,7 +1257,8 @@
     "PF000005000281",
     "PF000005000326"
    ],
-   "ocrUnchecked": 1
+   "ocrUnchecked": 1,
+   "ocrNumbersUnchecked": 0
   },
   "nankan-north-freeway": {
    "area": "南崁地區都市計畫",
@@ -1229,7 +1283,8 @@
     "PF000005000454",
     "PF000005000483"
    ],
-   "ocrUnchecked": 0
+   "ocrUnchecked": 0,
+   "ocrNumbersUnchecked": 0
   },
   "nankan-south-freeway": {
    "area": "南崁地區都市計畫",
@@ -1250,7 +1305,8 @@
     "PF000005000248",
     "PF000005000453"
    ],
-   "ocrUnchecked": 0
+   "ocrUnchecked": 0,
+   "ocrNumbersUnchecked": 0
   },
   "nankan-stadium": {
    "area": "南崁地區都市計畫",
@@ -1271,7 +1327,8 @@
     "PF000005000252",
     "PF000005000253"
    ],
-   "ocrUnchecked": 0
+   "ocrUnchecked": 0,
+   "ocrNumbersUnchecked": 0
   },
   "nankan-taoyuan-part": {
    "area": "南崁地區都市計畫",
@@ -1293,7 +1350,8 @@
     "PF000005000324",
     "PF000005000442"
    ],
-   "ocrUnchecked": 0
+   "ocrUnchecked": 0,
+   "ocrNumbersUnchecked": 0
   },
   "nankan-undetailed": {
    "area": "南崁地區都市計畫",
@@ -1316,7 +1374,8 @@
     "PF000005000327",
     "PF000005000440"
    ],
-   "ocrUnchecked": 0
+   "ocrUnchecked": 0,
+   "ocrNumbersUnchecked": 0
   },
   "pingzhen-shanziding-ind": {
    "area": "平鎮(山子頂地區)都市計畫",
@@ -1336,7 +1395,8 @@
    "known": [
     "PF000005000132"
    ],
-   "ocrUnchecked": 0
+   "ocrUnchecked": 0,
+   "ocrNumbersUnchecked": 0
   },
   "pingzhen-shanziding": {
    "area": "平鎮(山子頂地區)都市計畫",
@@ -1361,7 +1421,8 @@
     "PF000005000268",
     "PF000005000452"
    ],
-   "ocrUnchecked": 0
+   "ocrUnchecked": 0,
+   "ocrNumbersUnchecked": 0
   },
   "shimen-detail": {
    "area": "石門都市計畫",
@@ -1384,7 +1445,8 @@
     "PF000005000455",
     "PF000005000472"
    ],
-   "ocrUnchecked": 0
+   "ocrUnchecked": 0,
+   "ocrNumbersUnchecked": 0
   },
   "shimen-reservoir-tunnel": {
    "area": "石門水庫水源特定區計畫",
@@ -1404,7 +1466,8 @@
    "known": [
     "PF000005000220"
    ],
-   "ocrUnchecked": 0
+   "ocrUnchecked": 0,
+   "ocrNumbersUnchecked": 0
   },
   "shimen-reservoir-zhu2": {
    "area": "石門水庫水源特定區計畫",
@@ -1424,7 +1487,8 @@
    "known": [
     "PF000005000218"
    ],
-   "ocrUnchecked": 0
+   "ocrUnchecked": 0,
+   "ocrNumbersUnchecked": 0
   },
   "taoyuan-airport-area": {
    "area": "桃園國際機場園區及附近地區特定區計畫",
@@ -1438,7 +1502,7 @@
    "points": 38,
    "zones": 9,
    "needsReview": 1,
-   "checked": "2026-12-14",
+   "checked": "2026-12-15",
    "laterPlans": [],
    "sourceSha256": "7e489eb529510f82628688e4a5c89c4626df6a1ff8ac864c597b68fb46a176c9",
    "known": [
@@ -1446,7 +1510,8 @@
     "PF000005000450",
     "PF000005000482"
    ],
-   "ocrUnchecked": 5
+   "ocrUnchecked": 0,
+   "ocrNumbersUnchecked": 0
   },
   "taoyuan-detail": {
    "area": "桃園市都市計畫",
@@ -1460,7 +1525,7 @@
    "points": 14,
    "zones": 17,
    "needsReview": 2,
-   "checked": "2026-12-14",
+   "checked": "2026-12-15",
    "laterPlans": [],
    "sourceSha256": "0dc9a63e286af0beaa8601246465adb952ebcdac03cf24d679806e595f1f69a1",
    "known": [
@@ -1469,7 +1534,8 @@
     "PF000005000283",
     "PF000005000433"
    ],
-   "ocrUnchecked": 7
+   "ocrUnchecked": 7,
+   "ocrNumbersUnchecked": 0
   },
   "taoyuan-greenline": {
    "area": "桃園市都市計畫",
@@ -1483,13 +1549,14 @@
    "points": 7,
    "zones": 0,
    "needsReview": 0,
-   "checked": "2026-12-14",
+   "checked": "2026-12-15",
    "laterPlans": [],
    "sourceSha256": "e8d97836b83a224bb1c07088493c89f9d1bb5ccf279f427c0b25d4445d0b3359",
    "known": [
     "PF000005000330"
    ],
-   "ocrUnchecked": 1
+   "ocrUnchecked": 1,
+   "ocrNumbersUnchecked": 0
   },
   "taoyuan-ind-b-residential": {
    "area": "桃園市都市計畫",
@@ -1510,7 +1577,8 @@
     "PF000005000329",
     "PF000005000502"
    ],
-   "ocrUnchecked": 0
+   "ocrUnchecked": 0,
+   "ocrNumbersUnchecked": 0
   },
   "taoyuan-sanmin": {
    "area": "桃園市都市計畫",
@@ -1535,7 +1603,8 @@
     "PF000005000423",
     "PF000005000501"
    ],
-   "ocrUnchecked": 1
+   "ocrUnchecked": 0,
+   "ocrNumbersUnchecked": 0
   },
   "taoyuan-taoyuan-hs-west": {
    "area": "桃園市都市計畫",
@@ -1555,7 +1624,8 @@
    "known": [
     "PF000005000235"
    ],
-   "ocrUnchecked": 0
+   "ocrUnchecked": 0,
+   "ocrNumbersUnchecked": 0
   },
   "taoyuan-tra-underground": {
    "area": "桃園市都市計畫",
@@ -1575,7 +1645,8 @@
    "known": [
     "PF000005000391"
    ],
-   "ocrUnchecked": 0
+   "ocrUnchecked": 0,
+   "ocrNumbersUnchecked": 0
   },
   "taoyuan-wenzhong-n": {
    "area": "桃園市都市計畫",
@@ -1595,7 +1666,8 @@
    "known": [
     "PF000005000238"
    ],
-   "ocrUnchecked": 0
+   "ocrUnchecked": 0,
+   "ocrNumbersUnchecked": 0
   },
   "xiaowulai": {
    "area": "小烏來風景特定區計畫",
@@ -1620,7 +1692,8 @@
     "PF000005000261",
     "PF000005000262"
    ],
-   "ocrUnchecked": 0
+   "ocrUnchecked": 0,
+   "ocrNumbersUnchecked": 0
   },
   "xinwu": {
    "area": "新屋都市計畫",
@@ -1641,7 +1714,8 @@
     "PF000005000346",
     "PF000005000432"
    ],
-   "ocrUnchecked": 0
+   "ocrUnchecked": 0,
+   "ocrNumbersUnchecked": 0
   },
   "yangmei-detail": {
    "area": "楊梅都市計畫",
@@ -1663,7 +1737,8 @@
     "PF000005000063",
     "PF000005000369"
    ],
-   "ocrUnchecked": 0
+   "ocrUnchecked": 0,
+   "ocrNumbersUnchecked": 0
   },
   "yangmei-fugang": {
    "area": "楊梅鎮(富岡、豐野地區)都市計畫",
@@ -1686,7 +1761,8 @@
     "PF000005000437",
     "PF000005000503"
    ],
-   "ocrUnchecked": 1
+   "ocrUnchecked": 0,
+   "ocrNumbersUnchecked": 0
   },
   "yangmei-ic": {
    "area": "楊梅都市計畫",
@@ -1707,7 +1783,8 @@
     "PF000005000216",
     "PF000005000217"
    ],
-   "ocrUnchecked": 0
+   "ocrUnchecked": 0,
+   "ocrNumbersUnchecked": 0
   },
   "yangmei-medical": {
    "area": "楊梅都市計畫",
@@ -1727,7 +1804,8 @@
    "known": [
     "PF000005000481"
    ],
-   "ocrUnchecked": 0
+   "ocrUnchecked": 0,
+   "ocrNumbersUnchecked": 0
   },
   "yangmei-sanlong": {
    "area": "楊梅都市計畫",
@@ -1741,13 +1819,14 @@
    "points": 13,
    "zones": 4,
    "needsReview": 0,
-   "checked": "2026-12-14",
+   "checked": "2026-12-15",
    "laterPlans": [],
    "sourceSha256": "07ac8e61f9233bccb237339c6fce639427163f365aa6317402591f3723c6e542",
    "known": [
     "PF000005000060"
    ],
-   "ocrUnchecked": 7
+   "ocrUnchecked": 7,
+   "ocrNumbersUnchecked": 0
   },
   "yangmei-story-park": {
    "area": "楊梅都市計畫",
@@ -1767,7 +1846,8 @@
    "known": [
     "PF000005000067"
    ],
-   "ocrUnchecked": 0
+   "ocrUnchecked": 0,
+   "ocrNumbersUnchecked": 0
   },
   "yangmei-telecom-industry": {
    "area": "楊梅都市計畫",
@@ -1781,13 +1861,14 @@
    "points": 9,
    "zones": 1,
    "needsReview": 0,
-   "checked": "2026-12-14",
+   "checked": "2026-12-15",
    "laterPlans": [],
    "sourceSha256": "5e133ff922c1c9dfa85545c30e9a401e7755f34cad50ccffee910b25fc6777ce",
    "known": [
     "PF000005000355"
    ],
-   "ocrUnchecked": 2
+   "ocrUnchecked": 2,
+   "ocrNumbersUnchecked": 0
   },
   "yangmei-youshi-park": {
    "area": "楊梅都市計畫",
@@ -1801,13 +1882,14 @@
    "points": 12,
    "zones": 5,
    "needsReview": 0,
-   "checked": "2026-12-14",
+   "checked": "2026-12-15",
    "laterPlans": [],
    "sourceSha256": "58434c394e7050c5ecb10232d39586422f75e987d4c0076295b5d824e2bf54fa",
    "known": [
     "PF000005000476"
    ],
-   "ocrUnchecked": 2
+   "ocrUnchecked": 2,
+   "ocrNumbersUnchecked": 0
   },
   "zhongli-ic-a20": {
    "area": "高速公路中壢及內壢交流道附近特定區計畫",
@@ -1830,7 +1912,8 @@
     "PF000005000469",
     "PF000005000515"
    ],
-   "ocrUnchecked": 0
+   "ocrUnchecked": 0,
+   "ocrNumbersUnchecked": 0
   },
   "zhongli-ic-a21": {
    "area": "高速公路中壢及內壢交流道附近特定區計畫",
@@ -1851,7 +1934,8 @@
     "PF000005000407",
     "PF000005000516"
    ],
-   "ocrUnchecked": 0
+   "ocrUnchecked": 0,
+   "ocrNumbersUnchecked": 0
   },
   "zhongli-ic-commercial": {
    "area": "高速公路中壢及內壢交流道附近特定區計畫",
@@ -1865,14 +1949,15 @@
    "points": 14,
    "zones": 3,
    "needsReview": 0,
-   "checked": "2026-12-14",
+   "checked": "2026-12-15",
    "laterPlans": [],
    "sourceSha256": "956969e9d56b0982f34468650a5981200493c63379705aab01ed12fe332d68fd",
    "known": [
     "PF000005000200",
     "PF000005000212"
    ],
-   "ocrUnchecked": 14
+   "ocrUnchecked": 14,
+   "ocrNumbersUnchecked": 0
   },
   "zhongli-ic-dajiang-n": {
    "area": "高速公路中壢及內壢交流道附近特定區計畫",
@@ -1886,13 +1971,14 @@
    "points": 14,
    "zones": 2,
    "needsReview": 0,
-   "checked": "2026-12-14",
+   "checked": "2026-12-15",
    "laterPlans": [],
    "sourceSha256": "4f788d63846bca04c7816507757c535910e8ec2d59b8991565d5041a7cea0614",
    "known": [
     "PF000005000340"
    ],
-   "ocrUnchecked": 2
+   "ocrUnchecked": 2,
+   "ocrNumbersUnchecked": 0
   },
   "zhongli-ic-freight": {
    "area": "高速公路中壢及內壢交流道附近特定區計畫",
@@ -1903,17 +1989,18 @@
     "date": "2023-03-13",
     "docNo": "府都計1120043775號"
    },
-   "points": 10,
+   "points": 23,
    "zones": 4,
    "needsReview": 0,
-   "checked": "2026-12-14",
+   "checked": "2026-12-15",
    "laterPlans": [],
    "sourceSha256": "e90392a1748f12d82d9443882fac540f52b4a87afbeae97ce2ddc88ebae4fe4b",
    "known": [
     "PF000005000202",
     "PF000005000446"
    ],
-   "ocrUnchecked": 1
+   "ocrUnchecked": 0,
+   "ocrNumbersUnchecked": 0
   },
   "zhongli-ic-funeral": {
    "area": "高速公路中壢及內壢交流道附近特定區計畫",
@@ -1935,7 +2022,8 @@
     "PF000005000214",
     "PF000005000493"
    ],
-   "ocrUnchecked": 0
+   "ocrUnchecked": 0,
+   "ocrNumbersUnchecked": 0
   },
   "zhongli-ic-main": {
    "area": "高速公路中壢及內壢交流道附近特定區計畫",
@@ -1960,7 +2048,8 @@
     "PF000005000335",
     "PF000005000365"
    ],
-   "ocrUnchecked": 0
+   "ocrUnchecked": 0,
+   "ocrNumbersUnchecked": 0
   },
   "zhongli-ic-shuanglianpo": {
    "area": "高速公路中壢及內壢交流道附近特定區計畫",
@@ -1982,7 +2071,8 @@
     "PF000005000211",
     "PF000005000343"
    ],
-   "ocrUnchecked": 0
+   "ocrUnchecked": 0,
+   "ocrNumbersUnchecked": 0
   },
   "zhongli-ic-tra-underground": {
    "area": "高速公路中壢及內壢交流道附近特定區計畫",
@@ -2003,7 +2093,8 @@
     "PF000005000389",
     "PF000005000403"
    ],
-   "ocrUnchecked": 0
+   "ocrUnchecked": 0,
+   "ocrNumbersUnchecked": 0
   },
   "zhongli-ic-xingnan": {
    "area": "高速公路中壢及內壢交流道附近特定區計畫",
@@ -2025,7 +2116,8 @@
     "PF000005000203",
     "PF000005000344"
    ],
-   "ocrUnchecked": 0
+   "ocrUnchecked": 0,
+   "ocrNumbersUnchecked": 0
   },
   "zhongli-pingzhen-a21": {
    "area": "中壢平鎮都市計畫",
@@ -2046,7 +2138,8 @@
     "PF000005000406",
     "PF000005000514"
    ],
-   "ocrUnchecked": 0
+   "ocrUnchecked": 0,
+   "ocrNumbersUnchecked": 0
   },
   "zhongli-pingzhen-detail": {
    "area": "中壢平鎮都市計畫",
@@ -2081,7 +2174,8 @@
     "PF000005000517",
     "PF000005000521"
    ],
-   "ocrUnchecked": 0
+   "ocrUnchecked": 0,
+   "ocrNumbersUnchecked": 0
   },
   "zhongli-pingzhen-ind23": {
    "area": "中壢平鎮都市計畫",
@@ -2095,13 +2189,14 @@
    "points": 12,
    "zones": 3,
    "needsReview": 0,
-   "checked": "2026-12-14",
+   "checked": "2026-12-15",
    "laterPlans": [],
    "sourceSha256": "2a353cb88710ec9bfb2338ceedae8408c182c6c5f63ee076b53e547f0b9a3d34",
    "known": [
     "PF000005000451"
    ],
-   "ocrUnchecked": 6
+   "ocrUnchecked": 6,
+   "ocrNumbersUnchecked": 0
   },
   "zhongli-pingzhen-ind31": {
    "area": "中壢平鎮都市計畫",
@@ -2115,13 +2210,14 @@
    "points": 12,
    "zones": 2,
    "needsReview": 0,
-   "checked": "2026-12-14",
+   "checked": "2026-12-15",
    "laterPlans": [],
    "sourceSha256": "5e274c9368519f865a6a26f1c544cb2f35a413732dc93f87a861ed15804cf0d3",
    "known": [
     "PF000005000408"
    ],
-   "ocrUnchecked": 11
+   "ocrUnchecked": 11,
+   "ocrNumbersUnchecked": 0
   },
   "zhongli-pingzhen-laojie-river": {
    "area": "中壢平鎮都市計畫",
@@ -2144,7 +2240,8 @@
     "PF000005000337",
     "PF000005000456"
    ],
-   "ocrUnchecked": 0
+   "ocrUnchecked": 0,
+   "ocrNumbersUnchecked": 0
   },
   "zhongli-pingzhen-neili-se": {
    "area": "中壢平鎮都市計畫",
@@ -2164,7 +2261,8 @@
    "known": [
     "PF000005000479"
    ],
-   "ocrUnchecked": 0
+   "ocrUnchecked": 0,
+   "ocrNumbersUnchecked": 0
   },
   "zhongli-pingzhen-sports-park": {
    "area": "中壢平鎮都市計畫",
@@ -2187,7 +2285,8 @@
     "PF000005000519",
     "PF000005000521"
    ],
-   "ocrUnchecked": 0
+   "ocrUnchecked": 0,
+   "ocrNumbersUnchecked": 0
   },
   "zhongli-pingzhen-tra-underground": {
    "area": "中壢平鎮都市計畫",
@@ -2214,7 +2313,8 @@
     "PF000005000399",
     "PF000005000400"
    ],
-   "ocrUnchecked": 0
+   "ocrUnchecked": 0,
+   "ocrNumbersUnchecked": 0
   },
   "zhongli-pingzhen-tzuchi": {
    "area": "中壢平鎮都市計畫",
@@ -2234,7 +2334,8 @@
    "known": [
     "PF000005000409"
    ],
-   "ocrUnchecked": 0
+   "ocrUnchecked": 0,
+   "ocrNumbersUnchecked": 0
   },
   "zhongli-pingzhen-xinjie": {
    "area": "中壢平鎮都市計畫",
@@ -2256,7 +2357,8 @@
     "PF000005000045",
     "PF000005000339"
    ],
-   "ocrUnchecked": 0
+   "ocrUnchecked": 0,
+   "ocrNumbersUnchecked": 0
   },
   "zhongli-pingzhen-zhongyuan-camp": {
    "area": "中壢平鎮都市計畫",
@@ -2278,7 +2380,8 @@
     "PF000005000478",
     "PF000005000495"
    ],
-   "ocrUnchecked": 0
+   "ocrUnchecked": 0,
+   "ocrNumbersUnchecked": 0
   },
   "zonggwan-ind15": {
    "area": "縱貫公路桃園內壢間都市計畫",
@@ -2299,7 +2402,8 @@
     "PF000005000351",
     "PF000005000506"
    ],
-   "ocrUnchecked": 1
+   "ocrUnchecked": 0,
+   "ocrNumbersUnchecked": 0
   },
   "zonggwan-main": {
    "area": "縱貫公路桃園內壢間都市計畫",
@@ -2322,7 +2426,8 @@
     "PF000005000467",
     "PF000005000468"
    ],
-   "ocrUnchecked": 0
+   "ocrUnchecked": 0,
+   "ocrNumbersUnchecked": 0
   },
   "zonggwan-tra-underground": {
    "area": "縱貫公路桃園內壢間都市計畫",
@@ -2342,7 +2447,8 @@
    "known": [
     "PF000005000401"
    ],
-   "ocrUnchecked": 0
+   "ocrUnchecked": 0,
+   "ocrNumbersUnchecked": 0
   },
   "zonggwan-west-warehouse": {
    "area": "縱貫公路桃園內壢間都市計畫",
@@ -2364,7 +2470,8 @@
     "PF000005000101",
     "PF000005000402"
    ],
-   "ocrUnchecked": 0
+   "ocrUnchecked": 0,
+   "ocrNumbersUnchecked": 0
   },
   "zonggwan-zhonglu": {
    "area": "縱貫公路桃園內壢間都市計畫",
@@ -2391,7 +2498,8 @@
     "PF000005000466",
     "PF000005000511"
    ],
-   "ocrUnchecked": 0
+   "ocrUnchecked": 0,
+   "ocrNumbersUnchecked": 0
   }
  }
 }

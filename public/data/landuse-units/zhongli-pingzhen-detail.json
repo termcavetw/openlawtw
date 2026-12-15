@@ -306,6 +306,7 @@
    "source": "PF000005000517",
    "ocr": true,
    "ocrChecked": true,
+   "ocrNumbersChecked": true,
    "changedInBase": true,
    "previous": {
     "source": "PF000005000495",
@@ -321,7 +322,8 @@
    "text": "本要點未規定事項，適用其他法令規定。",
    "source": "PF000005000517",
    "ocr": true,
-   "ocrChecked": true
+   "ocrChecked": true,
+   "ocrNumbersChecked": true
   }
  ],
  "zones": [

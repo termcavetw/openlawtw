@@ -5,7 +5,7 @@
  "unit": "中壢市（過嶺）楊梅鎮（高榮）新屋鄉（頭洲）觀音鄉（富源）都市計畫（工十一工業區為住宅區）細部計畫 土地使用分區管制要點",
  "scope": "原工十一工業區變更為住宅區的細部計畫範圍。",
  "method": "以 2006-06-16 公告的完整土管要點為底；條文取自原檔文字層，OCR 頁未逐字核對（標 ocr 的數字請開原檔確認）。數字表（zones）由條文自動擷取後人工檢查，可能不完整，沒列到的分區請讀條文；退縮等規定以條文為準。",
- "checked": "2026-12-14",
+ "checked": "2026-12-15",
  "note": "整編是方便閱讀的現行版本：以最新一次完整公告為底，套用之後的部分修訂；條文文字取自原檔文字層，OCR 頁經對照原檔圖面修正。數字表是依條文整理，個案仍以原公告書圖與主管機關認定為準。",
  "base": {
   "id": "PF000005000057",
@@ -33,7 +33,8 @@
    "text": "本要點根據都市計畫法第二十二條及同法台灣省施行細則第三十五條\n規定訂定之。",
    "source": "PF000005000057",
    "ocr": true,
-   "ocrChecked": true
+   "ocrChecked": true,
+   "ocrNumbersChecked": true
   },
   {
    "no": "2",
@@ -43,7 +44,8 @@
    "text": "住宅區之建蔽率不得大於百分之六十，容積率不得大於百分之二百。",
    "source": "PF000005000057",
    "ocr": true,
-   "ocrChecked": true
+   "ocrChecked": true,
+   "ocrNumbersChecked": true
   },
   {
    "no": "3",
@@ -53,7 +55,8 @@
    "text": "機關用地之建蔽率不得大於百分之五十，容積率不得大於百分之二百\n五十。",
    "source": "PF000005000057",
    "ocr": true,
-   "ocrChecked": true
+   "ocrChecked": true,
+   "ocrNumbersChecked": true
   },
   {
    "no": "4",
@@ -63,7 +66,8 @@
    "text": "兒童遊樂場用地之建蔽率不得大於百分之十五，容積率不得大於百分\n之三十。",
    "source": "PF000005000057",
    "ocr": true,
-   "ocrChecked": true
+   "ocrChecked": true,
+   "ocrNumbersChecked": true
   },
   {
    "no": "5",
@@ -73,7 +77,8 @@
    "text": "停車場用地之建蔽率不得大於百分之十，容積率不得大於百分之十。",
    "source": "PF000005000057",
    "ocr": true,
-   "ocrChecked": true
+   "ocrChecked": true,
+   "ocrNumbersChecked": true
   },
   {
    "no": "6",
@@ -83,7 +88,8 @@
    "text": "污水處理廠用地之建蔽率不得大於百分之四十，容積率不得大於百分\n之八十。",
    "source": "PF000005000057",
    "ocr": true,
-   "ocrChecked": true
+   "ocrChecked": true,
+   "ocrNumbersChecked": true
   },
   {
    "no": "7",
@@ -93,7 +99,8 @@
    "text": "本計畫區之開發建築，應於發照前經「桃園縣都市設計審議委員會」\n審議通過後，始得核發建造執照，變更建造執照時亦同，但未變更外\n觀、建築配置及建築面積者不在此限。",
    "source": "PF000005000057",
    "ocr": true,
-   "ocrChecked": false
+   "ocrChecked": false,
+   "ocrNumbersChecked": true
   },
   {
    "no": "8",
@@ -103,7 +110,8 @@
    "text": "桃園縣都市設計審議委員會，必要時得依本管制要點精神另定更詳確\n之都市設計管制事項，以為審議時之依據。",
    "source": "PF000005000057",
    "ocr": true,
-   "ocrChecked": false
+   "ocrChecked": false,
+   "ocrNumbersChecked": true
   },
   {
    "no": "9",
@@ -113,7 +121,8 @@
    "text": "計畫區內住宅區申請開發建築應自道路境界至少退縮五公尺建築，臨\n接二條以上計畫道路者，均應退縮。退縮部分得計入法定空地，該退\n縮部分應自計畫道路境界線留設二公尺寬之人行步道，其餘部分應植\n栽綠化，且不得設置圍籬。",
    "source": "PF000005000057",
    "ocr": true,
-   "ocrChecked": false
+   "ocrChecked": false,
+   "ocrNumbersChecked": true
   },
   {
    "no": "10",
@@ -123,7 +132,8 @@
    "text": "計畫區內公共設施用地及公用事業設施用地，應自道路境界線至少退\n縮五公尺建築，臨接二條以上計畫道路者，均應退縮。退縮部分得計\n入法定空地，該退縮部分應自計畫道路境界線留設二公尺寬之人行步\n道，其餘部分應植栽綠化，如有設置圍牆之必要者，圍牆應自道路境\n界線至少退縮四公尺。",
    "source": "PF000005000057",
    "ocr": true,
-   "ocrChecked": false
+   "ocrChecked": false,
+   "ocrNumbersChecked": true
   },
   {
    "no": "11",
@@ -133,7 +143,8 @@
    "text": "計畫區之公共開放空間應依下列規定實施綠美化：\n1·兒童遊樂場用地之綠覆面積所佔比例不得小於百分之六十。\n2·兒童遊樂場用地應植樹冠高四公尺以上喬木，面積不得少於百分\n之三十，且根部應保留適當之透水性表面。\n3·綠地每十公尺至少植樹一棵，該樹須為圓形喬木，樹冠底離地\n淨高一·八公尺以上，根部應保留適當透水面積及覆土深度。",
    "source": "PF000005000057",
    "ocr": true,
-   "ocrChecked": false
+   "ocrChecked": false,
+   "ocrNumbersChecked": true
   },
   {
    "no": "12",
@@ -143,7 +154,8 @@
    "text": "本計畫區內公共設施用地及公用事業設施用地不得作多目標使用。",
    "source": "PF000005000057",
    "ocr": true,
-   "ocrChecked": false
+   "ocrChecked": false,
+   "ocrNumbersChecked": true
   },
   {
    "no": "13",
@@ -153,7 +165,8 @@
    "text": "計畫區各建築基地依規定所需留設之法定空地應儘量面臨道路並配\n合公共開放空間(如兒童遊樂場用地、綠地、步道、鄰地留設之空地\n等）集中留設，作為開放空間供公眾使用，且不得設置屋簷、雨遮、\n圍牆或其他有礙使用之障礙物。",
    "source": "PF000005000057",
    "ocr": true,
-   "ocrChecked": false
+   "ocrChecked": false,
+   "ocrNumbersChecked": true
   },
   {
    "no": "14",
@@ -163,7 +176,8 @@
    "text": "各建築基地留設之帶狀開放空間及無遮簷人行道地坪應為連續舖面\n，設置上除應略高於相鄰道路邊界處十二公分至二十公分，向道路\n境界線方向設置洩水坡外，且應與相鄰基地公共人行道地坪高程齊\n平，且應為無障礙設計。",
    "source": "PF000005000057",
    "ocr": true,
-   "ocrChecked": false
+   "ocrChecked": false,
+   "ocrNumbersChecked": true
   },
   {
    "no": "15",
@@ -173,7 +187,8 @@
    "text": "計畫區面臨兒童遊樂場用地之住宅區街廓，申請建築時依規定所需\n留設之法定空地及建築群開口應朝向兒童遊樂場用地集中留設，同\n時建築群體若有高低樓層之差異時，較低樓層建築應配置於鄰近兒\n童遊樂場用地之區位，以共同形塑計畫區開闊之公共開放空間核心\n，提供居民休憩之良好環境。",
    "source": "PF000005000057",
    "ocr": true,
-   "ocrChecked": false
+   "ocrChecked": false,
+   "ocrNumbersChecked": true
   },
   {
    "no": "16",
@@ -183,7 +198,8 @@
    "text": "本計畫區週邊鄰近工業區部分，應自邊界退縮十公尺以上，並妥予\n綠化植栽以為隔離，以確保都市環境品質。",
    "source": "PF000005000057",
    "ocr": true,
-   "ocrChecked": false
+   "ocrChecked": false,
+   "ocrNumbersChecked": true
   },
   {
    "no": "17",
@@ -193,7 +209,8 @@
    "text": "本計畫區內住宅區之建築基地於申請建築時，其樓地板在二五○平\n方公尺以下者，應留設一部停車空間，超過部分每一五平方公尺\n應增設一部停車空間。",
    "source": "PF000005000057",
    "ocr": true,
-   "ocrChecked": false
+   "ocrChecked": false,
+   "ocrNumbersChecked": true
   },
   {
    "no": "18",
@@ -203,7 +220,8 @@
    "text": "建築物用途為供住宅使用者，其樓地板在一五平方公尺以下者，\n應留設一部機車停車空間，超過部分每一五平方公尺應增設一部\n機車停車空間；供其他用途使用者，其樓地板在一○平方公尺以\n下者，應留設一部機車停車空間，超過部分每一平方公尺應增\n設一部機車停車空間。",
    "source": "PF000005000057",
    "ocr": true,
-   "ocrChecked": false
+   "ocrChecked": false,
+   "ocrNumbersChecked": true
   },
   {
    "no": "19",
@@ -213,7 +231,8 @@
    "text": "本要點未規定者，適用其它有關法令規定。",
    "source": "PF000005000057",
    "ocr": true,
-   "ocrChecked": false
+   "ocrChecked": false,
+   "ocrNumbersChecked": true
   }
  ],
  "zones": [
