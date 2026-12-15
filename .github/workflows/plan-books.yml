@@ -1,13 +1,18 @@
 name: Read Taoyuan plan books
 # One-off, manual: read the text layer of every 都市計畫書 (PF000002*.pdf, about 17 GB) on
 # urplanning.tycg.gov.tw in parallel shards and keep only the text, as artifacts, for locating
-# 都市設計準則 chapters (scripts/scan-plan-books.py). Nothing is committed.
+# 都市設計準則 chapters (scripts/scan-plan-books.py); with ocr, Tesseract on the scanned books instead.
+# Nothing is committed.
 on:
   workflow_dispatch:
     inputs:
       shards:
         description: Parallel download jobs
         default: '20'
+      ocr:
+        description: OCR the scanned books listed in data/plan-book-scans.json instead of reading text layers
+        type: boolean
+        default: false
 permissions:
   contents: read
 jobs:
@@ -31,9 +36,9 @@ jobs:
       - uses: actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1 # v6
         with:
           python-version: '3.12'
-      - run: sudo apt-get update -qq && sudo apt-get install -y -qq --no-install-recommends poppler-utils
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq --no-install-recommends poppler-utils ${{ inputs.ocr && 'tesseract-ocr tesseract-ocr-chi-tra' || '' }}
       - run: python -m pip install -r requirements.txt
-      - run: python scripts/scan-plan-books.py --shards ${{ inputs.shards }} --shard ${{ matrix.shard }} --sizes data/plan-book-sizes.json --out books-${{ matrix.shard }}.jsonl.gz
+      - run: python scripts/scan-plan-books.py --shards ${{ inputs.shards }} --shard ${{ matrix.shard }} --sizes data/plan-book-sizes.json --out books-${{ matrix.shard }}.jsonl.gz ${{ inputs.ocr && '--ocr data/plan-book-scans.json' || '' }}
       - if: always()
         uses: actions/upload-artifact@b7c566a772e6b6bfb58ed0dc250532a479d7789f # v6
         with:
