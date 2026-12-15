@@ -5,7 +5,7 @@
  "unit": "楊梅都市計畫（三龍新村、金門新村及鄰近地區）細部計畫 土地使用分區管制要點",
  "scope": "三龍新村、金門新村及鄰近地區細部計畫範圍。",
  "method": "以 2006-10-12 公告的完整土管要點為底；條文取自原檔文字層，OCR 頁未逐字核對（標 ocr 的數字請開原檔確認）。數字表（zones）由條文自動擷取後人工檢查，可能不完整，沒列到的分區請讀條文；退縮等規定以條文為準。",
- "checked": "2026-12-14",
+ "checked": "2026-12-15",
  "note": "整編是方便閱讀的現行版本：以最新一次完整公告為底，套用之後的部分修訂；條文文字取自原檔文字層，OCR 頁經對照原檔圖面修正。數字表是依條文整理，個案仍以原公告書圖與主管機關認定為準。",
  "base": {
   "id": "PF000005000060",
@@ -33,7 +33,8 @@
    "text": "本要點依據都市計畫法第二十二條暨同法台灣省施行細則第三十\n五條規定訂定之。",
    "source": "PF000005000060",
    "ocr": true,
-   "ocrChecked": true
+   "ocrChecked": true,
+   "ocrNumbersChecked": true
   },
   {
    "no": "2",
@@ -43,7 +44,8 @@
    "text": "本計畫區內住宅區之建蔽率不得大於50%，容積率不得大於200%。",
    "source": "PF000005000060",
    "ocr": true,
-   "ocrChecked": true
+   "ocrChecked": true,
+   "ocrNumbersChecked": true
   },
   {
    "no": "3",
@@ -53,7 +55,8 @@
    "text": "機關用地及社教用地建蔽率不得大於50%，容積率不得大於250%。",
    "source": "PF000005000060",
    "ocr": true,
-   "ocrChecked": true
+   "ocrChecked": true,
+   "ocrNumbersChecked": true
   },
   {
    "no": "4",
@@ -63,7 +66,8 @@
    "text": "停車場用地之建蔽率平面使用不得大於10%，立體使用不得大於\n80%，容積率不得大於320%。",
    "source": "PF000005000060",
    "ocr": true,
-   "ocrChecked": true
+   "ocrChecked": true,
+   "ocrNumbersChecked": true
   },
   {
    "no": "5",
@@ -73,7 +77,8 @@
    "text": "公園用地之建蔽率不得大於10%，容積率不得大於20%。",
    "source": "PF000005000060",
    "ocr": true,
-   "ocrChecked": true
+   "ocrChecked": true,
+   "ocrNumbersChecked": true
   },
   {
    "no": "6",
@@ -83,7 +88,8 @@
    "text": "計畫區內之公共設施用地不得作多目標使用。",
    "source": "PF000005000060",
    "ocr": true,
-   "ocrChecked": true
+   "ocrChecked": true,
+   "ocrNumbersChecked": true
   },
   {
    "no": "7",
@@ -94,7 +100,8 @@
    "text": "為鼓勵設置公益性設施，凡建築物提供部分樓地板面積供下列使用\n者，得增加所提供之樓地板面積。但以不超過基地面積乘以該基地\n容積率之30%為限。\n一、私人捐獻或設置圖書館、博物館、藝術中心、兒童、青少年、\n勞工、老人等活動中心、景觀公共設施等供公眾使用；其集中\n留設之面積在100平方公尺以上，並經目的事業主管機關核准\n設立公益性基金管理營運者。\n二、建築物留設空間與天橋或地下道連接供公眾使用，經交通主管\n機關核准者。",
    "source": "PF000005000060",
    "ocr": true,
-   "ocrChecked": false
+   "ocrChecked": false,
+   "ocrNumbersChecked": true
   },
   {
    "no": "8",
@@ -104,7 +111,8 @@
    "text": "計畫區內之住宅區及公共設施用地應自道路境界線至少退縮5公尺\n建築，如臨二面道路以上均應退縮，退縮部分得計入法定空地；該\n退縮部分應自計畫道路境界線留設2公尺寬之人行步道，其餘部分\n應植栽綠化，不得設置圍籬。但基地情形特殊經提桃園縣都市設計\n審議委員會審查同意者，從其規定。",
    "source": "PF000005000060",
    "ocr": true,
-   "ocrChecked": false
+   "ocrChecked": false,
+   "ocrNumbersChecked": true
   },
   {
    "no": "9",
@@ -114,7 +122,8 @@
    "text": "住宅區之建築基地於申請建築時，其建築總樓地板面積在250平方\n公尺以下者，應留設一部停車空間，如超過250平方公尺者，超過\n部分每150平方公尺應增設一部停車空間。",
    "source": "PF000005000060",
    "ocr": true,
-   "ocrChecked": false
+   "ocrChecked": false,
+   "ocrNumbersChecked": true
   },
   {
    "no": "10",
@@ -124,7 +133,8 @@
    "text": "本計畫區之住宅區街廓基地最小開發規模為3,000m²。\n剔除重劃範圍土地，不受前項規定之限制。",
    "source": "PF000005000060",
    "ocr": true,
-   "ocrChecked": false
+   "ocrChecked": false,
+   "ocrNumbersChecked": true
   },
   {
    "no": "11",
@@ -134,7 +144,8 @@
    "text": "市地重劃範圍內之土地申請建築時，應於發照前經「桃園縣都市\n設計審議委員會」審議通過後，始得核發建造執照，變更建造執\n照時亦同，但未變更外觀、建築配置及建築面積者不在此限。桃\n園縣都市設計審議委員會必要時得依本管制要點精神另訂詳確\n之都市設計管制事項，以為審議時之依據。",
    "source": "PF000005000060",
    "ocr": true,
-   "ocrChecked": false
+   "ocrChecked": false,
+   "ocrNumbersChecked": true
   },
   {
    "no": "12",
@@ -144,7 +155,8 @@
    "text": "建築基地內法定空地之1/2應予植栽綠化，至少每25平方公尺\n種植喬木一棵，樹型應完整，枝下高應大於2公尺。",
    "source": "PF000005000060",
    "ocr": true,
-   "ocrChecked": false
+   "ocrChecked": false,
+   "ocrNumbersChecked": true
   },
   {
    "no": "13",
@@ -154,7 +166,8 @@
    "text": "本要點未規定事項，適用其他法令之規定辦理。",
    "source": "PF000005000060",
    "ocr": true,
-   "ocrChecked": false
+   "ocrChecked": false,
+   "ocrNumbersChecked": true
   }
  ],
  "zones": [

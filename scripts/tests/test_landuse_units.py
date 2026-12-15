@@ -136,6 +136,32 @@ class PlanBooks(unittest.TestCase):
         self.assertEqual([p['no'] for p in u['points'] if p.get('changedInBase')], ['12'])
         self.assertIn('宗教專用區', u['points'][11]['text'])
 
+    def test_scanned_figures_are_not_point_text(self):
+        # a text-layer point that runs over scanned maps: the map labels are dropped, the pages listed
+        p = unit('taoyuan-greenline')['points'][6]
+        self.assertEqual(p['omittedPages'], [4, 5, 6, 7])
+        self.assertNotIn('工乙八', p['text'])
+        self.assertTrue(p['text'].rstrip().endswith('其他有關法令之規定。'))
+        # a scanned page of prose stays: the point goes on to the closing point on page 5
+        p = unit('yangmei-telecom-industry')['points'][7]
+        self.assertIn('變更建造執照時亦同', p['text'])
+        # a cut with pages: the rest of the point's pages are listed as omitted
+        p = unit('guishan-ind-commercial')['points'][8]
+        self.assertNotIn('都市設計管制準則', p['text'])
+        self.assertEqual((p['pages'], p['omittedPages']), ([2], [3, 4, 5, 6]))
+
+    def test_deeper_indented_points(self):
+        # 「     (十一)」 indented five spaces in the text layer is still the next point, not part of (十)
+        u = unit('zhongli-ic-freight')
+        self.assertEqual(len(u['points']), 23)
+        self.assertTrue(u['points'][10]['text'].startswith('建築物附屬停車空間設置規定'))
+
+    def test_ocr_numbers_checked(self):
+        u = unit('longshou-huilong')
+        self.assertTrue(all(p['ocrNumbersChecked'] for p in u['points']))
+        self.assertFalse(any(z.get('ocr') for z in u['zones']))
+        self.assertIn('每150㎡應增設', unit('zhongli-pingzhen-ind23')['points'][8]['text'].replace(' ', ''))
+
     def test_comparison_table_in_a_plan_book(self):
         # 111 年社福用地案: the 變更後條文 column of the book's table, a new point 11 and the rest renumbered
         u = unit('daxi-puding')
@@ -173,10 +199,13 @@ class Units(unittest.TestCase):
                                  'archived base text moved: rerun scripts/build-landuse-units.py and recheck')
                 for r in u['related']:
                     self.assertEqual(archive[r['id']]['area'], u['area'])
-                unchecked = {p['no'] for p in u['points'] if p.get('ocr') and not p.get('ocrChecked')}
+                unchecked = {p['no'] for p in u['points'] if p.get('ocr') and not p.get('ocrNumbersChecked')}
                 for z in u['zones']:
                     if z['point'] in unchecked:
                         self.assertTrue(z.get('ocr'), f"{z['zone']}: number read from an unchecked OCR page must say so")
+                for p in u['points']:
+                    self.assertTrue(not p.get('ocrChecked') or p['ocrNumbersChecked'])
+                    self.assertFalse(set(p.get('omittedPages', [])) & set(p['pages']))
                 for z in u['zones']:
                     self.assertTrue(z.get('coverage') is not None or z.get('floorArea') is not None or z.get('rule')
                                     or z.get('coverageByUse'), z['zone'])
