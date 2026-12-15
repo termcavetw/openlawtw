@@ -182,17 +182,23 @@
    "url": "https://urplanning.tycg.gov.tw/tycgfiles/Plans/Final/PF000005000216.pdf",
    "relation": "前一版",
    "note": "85 年訂定土管要點。"
-  }
- ],
- "needsReview": [
+  },
   {
-   "point": "1",
-   "issue": "108 年 12 月 10 日「變更楊梅都市計畫（第四次通盤檢討）」已將原高速公路楊梅交流道附近特定區併入楊梅都市計畫（計畫書 PF000002001178），110 年 1 月 28 日訂定的楊梅都市計畫細部計畫土管要點（整編 yangmei-detail）適用全區；本整編可能已由其取代，引用前請先讀 yangmei-detail。"
+   "id": "PF000005000369",
+   "date": "2021-01-28",
+   "docNo": "府都計1100013701號",
+   "title": "擬定楊梅都市計畫細部計畫(土地使用分區管制要點)案",
+   "url": "https://urplanning.tycg.gov.tw/tycgfiles/Plans/Final/PF000005000369.pdf",
+   "relation": "已併入",
+   "note": "108 年 12 月 10 日楊梅都市計畫第四次通盤檢討（第一階段）將原高速公路楊梅交流道附近特定區併入楊梅都市計畫；110 年 1 月 28 日訂定的楊梅都市計畫細部計畫土管要點（整編 yangmei-detail）計畫範圍含原交流道特定區（計畫書 PF000002000896 第 11 頁），現行規定以該要點為準，本整編僅供沿革參考。"
   }
  ],
+ "needsReview": [],
+ "supersededBy": "yangmei-detail",
  "laterPlans": [],
  "known": [
   "PF000005000216",
-  "PF000005000217"
+  "PF000005000217",
+  "PF000005000369"
  ]
 }

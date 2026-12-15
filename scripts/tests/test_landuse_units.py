@@ -57,9 +57,16 @@ class ComparisonTables(unittest.TestCase):
             ['刪除。', '四、舊的獎勵。'],
             ['五、新增條文。', ''],
             ['文', '討前原條']]
-        text, kept = column.resolve(rows)
+        text, kept, _ = column.resolve(rows)
         self.assertEqual(kept, 1)
         self.assertEqual(text.split('\n'), ['二、住宅區之建蔽率不得大於百分之六十。', '三、商業區之建蔽率不得大於百分之八十。', '五、新增條文。'])
+
+    def test_kept_point_runs_on_across_rows_and_pages(self):
+        # 維持原條文 written once; the point's next row (on the next page) has an empty amended cell
+        text, kept, keeping = column.resolve([['維持原條文。', '二、旅館區：\n(1)國際觀光旅館。']])
+        self.assertTrue(keeping)
+        text, kept, keeping = column.resolve([['', '(2)觀光旅館。'], ['', '三、新的一點。'], ['三、改寫。', '三、舊。']], keeping)
+        self.assertEqual(text.split('\n'), ['(2)觀光旅館。', '三、改寫。'])
 
     def test_header_and_placeholders_are_cleaned(self):
         text = '原條文\n一、甲。\n(增列)\n二、乙。\n-61-'
@@ -135,6 +142,34 @@ class PlanBooks(unittest.TestCase):
         # 111 第一階段 (OCR of a broken text layer) is the previous version: 第二階段 only added 宗教專用區 as point 12
         self.assertEqual([p['no'] for p in u['points'] if p.get('changedInBase')], ['12'])
         self.assertIn('宗教專用區', u['points'][11]['text'])
+
+    def test_review_items_resolved(self):
+        # 113 年石門聯通管案：增訂第十二點、其後順延；維持原條文跨頁的列也取原條文欄
+        u = unit('shimen-detail')
+        self.assertEqual(len(u['points']), 18)
+        self.assertEqual([p['no'] for p in u['points'] if p.get('changedInBase')], ['12'])
+        self.assertIn('游泳池', u['points'][1]['text'])
+        # 110 年臺鐵地下化案的變更後全文，前一版是同案對照表的原條文欄
+        u = unit('zonggwan-west-warehouse')
+        self.assertEqual((u['base']['id'], len(u['points'])), ('PF000005000402', 12))
+        # 114 年航空城修訂第十四點
+        p = unit('taoyuan-airport-area')['points'][13]
+        self.assertEqual((p['source'], p['replaces']), ('PF000005000482', 'PF000005000405'))
+        # 交流道特定區併入楊梅都市計畫
+        self.assertEqual(unit('yangmei-ic')['supersededBy'], 'yangmei-detail')
+        index = json.loads((OUT / 'index.json').read_text(encoding='utf-8'))
+        units = index['units'] if 'units' in index else index['items']
+        self.assertEqual(units['yangmei-ic']['supersededBy'], 'yangmei-detail')
+        self.assertIn('yangmei-detail', units)
+
+    def test_table_points_compare_as_bags(self):
+        import importlib.util
+        spec = importlib.util.spec_from_file_location('b', ROOT / 'scripts/build-landuse-units.py')
+        b = importlib.util.module_from_spec(spec); spec.loader.exec_module(b)
+        old = '使用分區建蔽率(%)容積率(%)面積(m2)住宅區60%180%200(m2)'
+        self.assertEqual(b.table_ratio('住宅區使用分區建蔽率(%)容積率(%)60%180%面積(m2)200', old), 0.98)
+        self.assertLess(b.table_ratio('各學校用地40160', '各公私立學校用地40160'), 0.98)  # a dropped word is a change
+        self.assertLess(b.table_ratio('住宅區60200', '住宅區60180'), 0.98)
 
     def test_scanned_figures_are_not_point_text(self):
         # a text-layer point that runs over scanned maps: the map labels are dropped, the pages listed

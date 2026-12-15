@@ -12,6 +12,7 @@ The point text is cut from the archived page text, never retyped: only the corre
 (each one checked against the page image) are applied, so a rerun after the archive changes shows at once whether
 the base text moved (sourceSha256 differs) and the unit needs another look.
 """
+from collections import Counter
 import argparse, difflib, hashlib, json, re, sys, unicodedata
 from pathlib import Path
 
@@ -138,6 +139,20 @@ def page_hash(doc):
     return sha('\n\f\n'.join(p['text'] for p in doc['pages']))
 
 
+def table_ratio(a, b):
+    """Likeness of two versions of a point holding a table: the text layer scatters a table in a different order
+    each time and may repeat header cells, so compare the characters as a bag. The same numbers, with one
+    version's characters all found in the other, and the extra ones only repeats of characters already there
+    (header cells repeated), count as unchanged; a word dropped or added is a change."""
+    ratio = difflib.SequenceMatcher(None, sorted(a), sorted(b)).ratio()
+    digits = lambda t: sorted(re.findall(r'\d+(?:\.\d+)?', re.sub(r'm[2²]', 'm', t)))
+    bag = lambda t: Counter(re.sub(r'\d', '', t))
+    small, large = sorted((bag(a), bag(b)), key=lambda c: sum(c.values()))
+    if digits(a) == digits(b) and small <= large and set(large - small) <= set(small):
+        return max(ratio, 0.98)
+    return ratio
+
+
 def doc_pages(spec, doc, items):
     """The pages a unit is split from: the archived text, or one column of a comparison table.
 
@@ -206,8 +221,7 @@ def build(cfg, items):
                     best, ratio = q, r
             if p['no'] in cfg.get('tables', {}) and best is not None:
                 # table layouts come out of the text layer in a different order each time
-                a, b2 = sorted(norm(p['text'])), sorted(norm(best['text']))
-                ratio = max(ratio, difflib.SequenceMatcher(None, a, b2).ratio())
+                ratio = max(ratio, table_ratio(norm(p['text']), norm(best['text'])))
             matches.append((p, best, ratio))
         # a comparison table states which old point each new one comes from; text similarity cannot
         # tell a renumbered point from a new one that reads alike ("map": {"new no": "old no" or null})
@@ -217,6 +231,8 @@ def build(cfg, items):
             if p['no'] in pinned:
                 q = prev_by_no.get(str(pinned[p['no']])) if pinned[p['no']] is not None else None
                 r = difflib.SequenceMatcher(None, norm(p['text']), norm(q['text'])).ratio() if q else 0.0
+                if q and p['no'] in cfg.get('tables', {}):
+                    r = max(r, table_ratio(norm(p['text']), norm(q['text'])))
                 matches[i] = (p, q, (r if r >= 0.98 else max(r, 0.5)) if q else -1.0)
         taken = {best['no'] for _, best, ratio in matches if best is not None and ratio >= 0.5}
         for p, best, ratio in matches:
@@ -273,6 +289,8 @@ def build(cfg, items):
         'overlays': cfg.get('overlays', []),
         'related': related,
         'needsReview': cfg.get('needsReview', []),
+        # the unit whose points now govern this one's whole area (a plan merged into another); kept for history
+        **({'supersededBy': cfg['supersededBy']} if cfg.get('supersededBy') else {}),
         # later plan books with no 土管 extract on the city site, read and compared with this unit by hand
         'laterPlans': cfg.get('laterPlans', []),
         'known': known,
@@ -317,7 +335,8 @@ def main():
                             'laterPlans': [{k: x[k] for k in ('book', 'date', 'docNo', 'sameAsBase')} for x in unit['laterPlans']],
                             'sourceSha256': unit['base']['sourceSha256'], 'known': unit['known'],
                             'ocrUnchecked': sum(1 for p in unit['points'] if p.get('ocr') and not p.get('ocrChecked')),
-                            'ocrNumbersUnchecked': sum(1 for p in unit['points'] if p.get('ocr') and not p.get('ocrNumbersChecked'))}
+                            'ocrNumbersUnchecked': sum(1 for p in unit['points'] if p.get('ocr') and not p.get('ocrNumbersChecked')),
+                            **({'supersededBy': unit['supersededBy']} if unit.get('supersededBy') else {})}
         print(cfg['id'], len(unit['points']), 'points', len(unit['zones']), 'zones')
     if not a.only:
         for stale in OUT.glob('*.json'):
