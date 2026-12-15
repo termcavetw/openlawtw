@@ -50,3 +50,12 @@ class UrbanDesign(unittest.TestCase):
 
 if __name__ == '__main__':
     unittest.main()
+
+
+class FoundByOcr(unittest.TestCase):
+    def test_newer_books_supersede(self):
+        index = json.loads((ROOT / 'public/data/urban-design/index.json').read_text(encoding='utf-8'))['items']
+        for new, old in [('bade-bade-2025', 'bade-bade'), ('nankan-a10-2025', 'nankan-a10'), ('zhongli-ic-a20-2026', 'zhongli-ic-a20'),
+                         ('yangmei-fugang-2025', 'yangmei-fugang')]:
+            self.assertIn(old, index[new]['supersedes'])
+        self.assertEqual(len(index), 40)

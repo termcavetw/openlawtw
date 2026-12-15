@@ -119,7 +119,7 @@ public/data/landuse.json 收的是每一次公告，本身不判斷哪份現行�
 - 每筆：{id, area, name, heading, scope, note, units, supersedes, plan:{caseId, area, title, kind, type, docNo, date, book, url, sha256}, pages:[{n（計畫書 PDF 頁碼）, text, ocr, figure}], ocrChecked, corrections}。
 - manifest.urbanDesign（scripts/urban-design.mjs）列出每筆的 url、sha256、計畫、頁碼、units、ocrPages，被較新一筆取代的標 supersededBy。只在 public/data/manifest.json，不進 App 內建 manifest 與離線包。
 - 本庫不判斷哪份是現行版本；同一計畫區之後可能有新的計畫書。掃描的計畫書（約一半）沒有文字層，還沒逐份 OCR，收錄以有文字層、能定位章節的為主。
-- 找章節的工具：scripts/scan-plan-books.py 與 .github/workflows/plan-books.yml 讀全部計畫書的文字層（只放 artifact，不 commit）。
+- 找章節的工具：scripts/scan-plan-books.py 與 .github/workflows/plan-books.yml 讀全部計畫書的文字層（只放 artifact，不 commit）。掃描版計畫書另用 --ocr data/plan-book-scans.json（{書號: 掃描或字型錯亂的頁}）以 Tesseract 粗讀，只用來找標題；比對標題前先做 NFKC（文字層常用相容字元，「都」「市」等字不是一般碼位）。
 
 ## 法規附件全文
 scripts/sync-attachments.py 下載每部法規列出的官方附件（附表、附件、圖例、書表、總說明），轉成逐頁文字，寫到 public/data/attachments/<法規 ID>.json（網址 /data/attachments/<URL 編碼的檔名>），總表 index.json。manifest.attachments 列出每部法規附件檔的 url、sha256、附件數、有文字的附件數、缺檔數、OCR 頁數、人工整理數；只在 public/data/manifest.json，不進 App 內建 manifest 與離線包。

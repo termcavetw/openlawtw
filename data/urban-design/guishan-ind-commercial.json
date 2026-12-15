@@ -1,0 +1,16 @@
+{
+ "id": "guishan-ind-commercial",
+ "book": "PF000002001409",
+ "pages": [
+  27,
+  29
+ ],
+ "name": "龜山都市計畫（部分工業區為商業區、住宅區等）細部計畫都市設計管制準則",
+ "heading": "柒、變更後都市設計管制準則",
+ "scope": "龜山都市計畫（部分工業區為商業區、住宅區、公園用地、道路用地、廣場兼停車場用地、綠地）細部計畫範圍。",
+ "units": [
+  "guishan-ind-commercial"
+ ],
+ "supersedes": [],
+ "sha256": "f405c8107694a1959f8e63168670b2be01970dc720d8fbe87ddbf7e587d3e6d3"
+}
