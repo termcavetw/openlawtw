@@ -62,6 +62,8 @@ jobs:
         run: python scripts/run-sync.py step landuse -- python scripts/sync-landuse.py --cache .landuse-cache
       - name: Check Taoyuan land-use control rules against this run's listing
         run: python scripts/run-sync.py step validate-landuse -- python scripts/check-landuse.py --cache .landuse-cache
+      - name: Fetch new Taoyuan urban planning committee minutes (都委會會議紀錄, incremental)
+        run: python scripts/run-sync.py step ucm -- python scripts/sync-ucm.py --cache .ucm-cache
       - name: Fetch new 農業部 farmland and farmhouse interpretations (incremental)
         run: python scripts/run-sync.py step agri -- python scripts/sync-agri.py --cache .agri-cache
       - name: Check 農業部 interpretations against this run's listing
@@ -91,7 +93,7 @@ jobs:
         run: |
           {
             echo 'list<<EOF'
-            for p in data/catalog.json data/sync-report.json data/provenance.json data/history.json data/versions/ public/data/laws.json public/data/catalog.json public/data/rulings.json public/data/minutes.json public/data/landuse.json public/data/agri-rulings.json public/data/taipei-rulings.json public/data/ntpc-manual.json public/data/central-rulings.json public/data/law-versions/ public/data/attachments/; do
+            for p in data/catalog.json data/sync-report.json data/provenance.json data/history.json data/versions/ public/data/laws.json public/data/catalog.json public/data/rulings.json public/data/minutes.json public/data/landuse.json public/data/ucm/ public/data/agri-rulings.json public/data/taipei-rulings.json public/data/ntpc-manual.json public/data/central-rulings.json public/data/law-versions/ public/data/attachments/; do
               if [ -e "$p" ]; then echo "$p"; fi
             done
             echo EOF

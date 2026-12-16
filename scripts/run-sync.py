@@ -24,14 +24,14 @@ DATA_PATHS = (
     'data/catalog.json', 'data/sync-report.json', 'data/provenance.json',
     'data/history.json', 'data/versions', 'public/data/laws.json',
     'public/data/catalog.json', 'public/data/rulings.json', 'public/data/laws',
-    'public/data/minutes.json', 'public/data/landuse.json', 'public/data/agri-rulings.json',
+    'public/data/minutes.json', 'public/data/landuse.json', 'public/data/ucm', 'public/data/agri-rulings.json',
     'public/data/taipei-rulings.json', 'public/data/ntpc-manual.json',
     'public/data/central-rulings.json', 'public/data/law-versions', 'public/data/attachments',
 )
 REQUIRED_STAGES = (
     'dependencies-node', 'dependencies-python', 'dependencies-ocr', 'unit-tests', 'baseline',
     'laws', 'rulings', 'guard', 'validate-laws', 'validate-rulings', 'law-versions', 'local-versions', 'attachments',
-    'minutes', 'validate-minutes', 'landuse', 'validate-landuse', 'agri', 'validate-agri', 'taipei', 'validate-taipei', 'central', 'validate-central', 'ntpc-manual', 'validate-ntpc-manual',
+    'minutes', 'validate-minutes', 'landuse', 'validate-landuse', 'ucm', 'agri', 'validate-agri', 'taipei', 'validate-taipei', 'central', 'validate-central', 'ntpc-manual', 'validate-ntpc-manual',
     'snapshot', 'build', 'typecheck', 'check',
 )
 MAX_LOG_BYTES = 1024 * 1024
@@ -293,7 +293,7 @@ class SyncRun:
         changed = any((read_json(self.root / relative) if (self.root / relative).exists() else None) !=
                       (read_json(self.state_dir / relative) if (self.state_dir / relative).exists() else None)
                       for relative in ('public/data/laws.json', 'public/data/rulings.json', 'data/provenance.json',
-                                       'public/data/minutes.json', 'public/data/landuse.json', 'public/data/agri-rulings.json',
+                                       'public/data/minutes.json', 'public/data/landuse.json', 'public/data/ucm/index.json', 'public/data/agri-rulings.json',
                                        'public/data/taipei-rulings.json', 'public/data/ntpc-manual.json',
                                        'public/data/central-rulings.json', 'public/data/law-versions/index.json', 'public/data/attachments/index.json')
                       )
