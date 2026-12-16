@@ -1,0 +1,16 @@
+{
+ "id": "zonggwan-west-warehouse",
+ "book": "PF000002001273",
+ "pages": [
+  110,
+  119
+ ],
+ "name": "縱貫公路桃園內壢間都市計畫（西側倉儲區等變更為住宅區）細部計畫都市設計管制準則",
+ "heading": "附錄二、都市設計管制準則",
+ "scope": "計畫區西側倉儲區、周遭南北農業區、綠地及部分鐵路用地變更為住宅區、道路用地的細部計畫範圍。",
+ "units": [
+  "zonggwan-west-warehouse"
+ ],
+ "supersedes": [],
+ "sha256": "244cf30f5983257b49591c74f7fa9c46ee33831c2084a9e84e38be8b234b08d7"
+}

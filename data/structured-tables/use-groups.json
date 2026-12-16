@@ -1,0 +1,193 @@
+{
+ "schemaVersion": 1,
+ "id": "use-groups",
+ "title": "建築物使用類組及變更使用辦法 附表一 建築物之使用類別、組別及其定義",
+ "law": "D0070141",
+ "lawName": "建築物使用類組及變更使用辦法",
+ "source": {
+  "kind": "attachment",
+  "title": "附表一：建築物之使用類別、組別及其定義.PDF",
+  "url": "https://law.moj.gov.tw/LawClass/LawGetFile.ashx?FileId=0000235202",
+  "sha256": "fb5bbe85453afe54fe1d8c77354f362d072b87472a6076d8c83517e61de1fd31",
+  "lawModified": "2025-05-13"
+ },
+ "method": "人工對照原檔整理（2026-12-14）",
+ "note": "以官方原文為準；source.sha256 與現行原文不同時，本表可能已過時。",
+ "columns": {
+  "category": "類別",
+  "categoryName": "類別名稱",
+  "categoryDefinition": "類別定義",
+  "group": "組別",
+  "definition": "組別定義"
+ },
+ "rows": [
+  {
+   "category": "A",
+   "categoryName": "公共集會類",
+   "categoryDefinition": "供集會、觀賞、社交、等候運輸工具，且無法防火區劃之場所。",
+   "group": "A-1",
+   "definition": "供集會、表演、社交，且具觀眾席之場所。"
+  },
+  {
+   "category": "A",
+   "categoryName": "公共集會類",
+   "categoryDefinition": "供集會、觀賞、社交、等候運輸工具，且無法防火區劃之場所。",
+   "group": "A-2",
+   "definition": "供旅客等候運輸工具之場所。"
+  },
+  {
+   "category": "B",
+   "categoryName": "商業類",
+   "categoryDefinition": "供商業交易、陳列展售、娛樂、餐飲、消費之場所。",
+   "group": "B-1",
+   "definition": "供娛樂消費，且處封閉或半封閉之場所。"
+  },
+  {
+   "category": "B",
+   "categoryName": "商業類",
+   "categoryDefinition": "供商業交易、陳列展售、娛樂、餐飲、消費之場所。",
+   "group": "B-2",
+   "definition": "供商品批發、展售或商業交易，且使用人替換頻率高之場所。"
+  },
+  {
+   "category": "B",
+   "categoryName": "商業類",
+   "categoryDefinition": "供商業交易、陳列展售、娛樂、餐飲、消費之場所。",
+   "group": "B-3",
+   "definition": "供不特定人餐飲，且直接使用燃具之場所。"
+  },
+  {
+   "category": "B",
+   "categoryName": "商業類",
+   "categoryDefinition": "供商業交易、陳列展售、娛樂、餐飲、消費之場所。",
+   "group": "B-4",
+   "definition": "供不特定人士休息住宿之場所。"
+  },
+  {
+   "category": "C",
+   "categoryName": "工業、倉儲類",
+   "categoryDefinition": "供儲存、包裝、製造、檢驗、研發、組裝及修理物品之場所。",
+   "group": "C-1",
+   "definition": "供儲存、包裝、製造、檢驗、研發、組裝及修理工業物品，且具公害之場所。"
+  },
+  {
+   "category": "C",
+   "categoryName": "工業、倉儲類",
+   "categoryDefinition": "供儲存、包裝、製造、檢驗、研發、組裝及修理物品之場所。",
+   "group": "C-2",
+   "definition": "供儲存、包裝、製造、檢驗、研發、組裝及修理一般物品之場所。"
+  },
+  {
+   "category": "D",
+   "categoryName": "休閒、文教類",
+   "categoryDefinition": "供運動、休閒、參觀、閱覽、教學之場所。",
+   "group": "D-1",
+   "definition": "供低密度使用人口運動休閒之場所。"
+  },
+  {
+   "category": "D",
+   "categoryName": "休閒、文教類",
+   "categoryDefinition": "供運動、休閒、參觀、閱覽、教學之場所。",
+   "group": "D-2",
+   "definition": "供參觀、閱覽、會議之場所。"
+  },
+  {
+   "category": "D",
+   "categoryName": "休閒、文教類",
+   "categoryDefinition": "供運動、休閒、參觀、閱覽、教學之場所。",
+   "group": "D-3",
+   "definition": "供國小學童教學使用之相關場所。（宿舍除外）"
+  },
+  {
+   "category": "D",
+   "categoryName": "休閒、文教類",
+   "categoryDefinition": "供運動、休閒、參觀、閱覽、教學之場所。",
+   "group": "D-4",
+   "definition": "供國中以上各級學校教學使用之相關場所。（宿舍除外）"
+  },
+  {
+   "category": "D",
+   "categoryName": "休閒、文教類",
+   "categoryDefinition": "供運動、休閒、參觀、閱覽、教學之場所。",
+   "group": "D-5",
+   "definition": "供短期職業訓練、各類補習教育及課後輔導之場所。"
+  },
+  {
+   "category": "E",
+   "categoryName": "宗教、殯葬類",
+   "categoryDefinition": "供宗教信徒聚會、殯葬之場所。",
+   "group": "E",
+   "definition": "供宗教信徒聚會、殯葬之場所。"
+  },
+  {
+   "category": "F",
+   "categoryName": "衛生、福利、更生類",
+   "categoryDefinition": "供身體行動能力受到健康、年紀或其他因素影響，需特別照顧之使用場所。",
+   "group": "F-1",
+   "definition": "供醫療照護之場所。"
+  },
+  {
+   "category": "F",
+   "categoryName": "衛生、福利、更生類",
+   "categoryDefinition": "供身體行動能力受到健康、年紀或其他因素影響，需特別照顧之使用場所。",
+   "group": "F-2",
+   "definition": "供身心障礙者教養、醫療、復健、重健、訓練、輔導、服務之場所。"
+  },
+  {
+   "category": "F",
+   "categoryName": "衛生、福利、更生類",
+   "categoryDefinition": "供身體行動能力受到健康、年紀或其他因素影響，需特別照顧之使用場所。",
+   "group": "F-3",
+   "definition": "供兒童及少年照護之場所。"
+  },
+  {
+   "category": "F",
+   "categoryName": "衛生、福利、更生類",
+   "categoryDefinition": "供身體行動能力受到健康、年紀或其他因素影響，需特別照顧之使用場所。",
+   "group": "F-4",
+   "definition": "供限制個人活動之戒護場所。"
+  },
+  {
+   "category": "G",
+   "categoryName": "辦公、服務類",
+   "categoryDefinition": "供商談、接洽、處理一般事務或一般門診、零售、日常服務之場所。",
+   "group": "G-1",
+   "definition": "供商談、接洽、處理一般事務，且使用人替換頻率高之場所。"
+  },
+  {
+   "category": "G",
+   "categoryName": "辦公、服務類",
+   "categoryDefinition": "供商談、接洽、處理一般事務或一般門診、零售、日常服務之場所。",
+   "group": "G-2",
+   "definition": "供商談、接洽、處理一般事務之場所。"
+  },
+  {
+   "category": "G",
+   "categoryName": "辦公、服務類",
+   "categoryDefinition": "供商談、接洽、處理一般事務或一般門診、零售、日常服務之場所。",
+   "group": "G-3",
+   "definition": "供一般門診、零售、日常服務之場所。"
+  },
+  {
+   "category": "H",
+   "categoryName": "住宿類",
+   "categoryDefinition": "供特定人住宿之場所。",
+   "group": "H-1",
+   "definition": "供特定人短期住宿之場所。"
+  },
+  {
+   "category": "H",
+   "categoryName": "住宿類",
+   "categoryDefinition": "供特定人住宿之場所。",
+   "group": "H-2",
+   "definition": "供特定人長期住宿之場所。"
+  },
+  {
+   "category": "I",
+   "categoryName": "危險物品類",
+   "categoryDefinition": "供製造、分裝、販賣、儲存公共危險物品及可燃性高壓氣體之場所。",
+   "group": "I",
+   "definition": "供製造、分裝、販賣、儲存公共危險物品及可燃性高壓氣體之場所。"
+  }
+ ]
+}

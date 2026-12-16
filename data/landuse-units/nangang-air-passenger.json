@@ -1,0 +1,177 @@
+{
+ "id": "nangang-air-passenger",
+ "area": "桃園航空客運園區(大園南港地區)特定區計畫",
+ "unit": "桃園航空客運園區（大園南港地區）特定區細部計畫 土地使用分區管制要點",
+ "scope": "桃園航空客運園區（大園南港地區）特定區細部計畫範圍。",
+ "method": "以 115 年 9 月 24 日公告的細部計畫第一次通盤檢討計畫書所載土地使用分區管制要點為底（市府未附土管要點檔，取自計畫書第 105–109 頁文字層），逐點比對前一版（114 年 8 月 25 日）標出本次修改：刪除第三種住宅區（安置住宅），增列社會福利設施用地。數字表由條文整理後人工檢查。",
+ "checked": "2026-12-15",
+ "base": {
+  "id": "PF000002001456",
+  "points": 13,
+  "previous": {
+   "id": "PF000005000499"
+  }
+ },
+ "zones": [
+  {
+   "zone": "第一種住宅區",
+   "coverage": 50,
+   "floorArea": 180,
+   "point": "3",
+   "publicFacility": false
+  },
+  {
+   "zone": "第二種住宅區",
+   "coverage": 50,
+   "floorArea": 180,
+   "point": "3",
+   "publicFacility": false
+  },
+  {
+   "zone": "商業區（再發展區）",
+   "coverage": 50,
+   "floorArea": 160,
+   "point": "3",
+   "publicFacility": false
+  },
+  {
+   "zone": "商業區",
+   "coverage": 70,
+   "floorArea": 240,
+   "point": "3",
+   "publicFacility": false
+  },
+  {
+   "zone": "航空客運服務專用區",
+   "coverage": 60,
+   "floorArea": 360,
+   "point": "3",
+   "publicFacility": false
+  },
+  {
+   "zone": "宗教專用區",
+   "coverage": 40,
+   "floorArea": 120,
+   "point": "3",
+   "publicFacility": false
+  },
+  {
+   "zone": "電信專用區",
+   "coverage": 50,
+   "floorArea": 200,
+   "point": "3",
+   "publicFacility": false
+  },
+  {
+   "zone": "灌溉設施專用區",
+   "coverage": 10,
+   "floorArea": 20,
+   "rule": "應以原屬陸域土地使用為限",
+   "point": "3",
+   "publicFacility": false
+  },
+  {
+   "zone": "文小用地",
+   "coverage": 50,
+   "floorArea": 150,
+   "point": "3",
+   "publicFacility": true
+  },
+  {
+   "zone": "文中用地",
+   "coverage": 50,
+   "floorArea": 150,
+   "point": "3",
+   "publicFacility": true
+  },
+  {
+   "zone": "文高用地",
+   "coverage": 50,
+   "floorArea": 200,
+   "point": "3",
+   "publicFacility": true
+  },
+  {
+   "zone": "公園用地",
+   "coverage": 15,
+   "floorArea": 30,
+   "point": "3",
+   "publicFacility": true
+  },
+  {
+   "zone": "公園兼兒童遊樂場用地",
+   "coverage": 15,
+   "floorArea": 30,
+   "point": "3",
+   "publicFacility": true
+  },
+  {
+   "zone": "停車場用地",
+   "coverage": 60,
+   "floorArea": 240,
+   "point": "3",
+   "publicFacility": true
+  },
+  {
+   "zone": "變電所用地",
+   "coverage": 50,
+   "floorArea": 200,
+   "rule": "應採屋內型設計，並以高度 1.2 公尺綠籬遮蔽",
+   "point": "3",
+   "publicFacility": true
+  },
+  {
+   "zone": "電力設施用地",
+   "coverage": 50,
+   "floorArea": 200,
+   "point": "3",
+   "publicFacility": true
+  },
+  {
+   "zone": "污水處理廠用地",
+   "coverage": 50,
+   "floorArea": 100,
+   "point": "3",
+   "publicFacility": true
+  },
+  {
+   "zone": "自來水事業用地",
+   "coverage": 50,
+   "floorArea": 200,
+   "point": "3",
+   "publicFacility": true
+  },
+  {
+   "zone": "社會福利設施用地",
+   "coverage": 60,
+   "floorArea": 240,
+   "rule": "作社會住宅使用者，得依住宅法第 33 條規定之項目使用",
+   "point": "3",
+   "publicFacility": true
+  }
+ ],
+ "setbacks": [],
+ "overlays": [],
+ "related": [
+  {
+   "id": "PF000005000434",
+   "relation": "前一版",
+   "note": "111 年第一次通盤檢討第一階段的完整要點，本整編逐點比對的前一版。"
+  },
+  {
+   "id": "PF000005000284",
+   "relation": "沿革",
+   "note": "105 年第一次通盤檢討（貨運暨客運園區）。"
+  },
+  {
+   "id": "PF000005000181",
+   "relation": "沿革",
+   "note": "87 年訂定特定區計畫（OCR）。"
+  }
+ ],
+ "needsReview": [],
+ "tables": {
+  "3": "本點含建蔽率容積率表格，原檔排版已打散；數字見 zones。",
+  "5": "本點含最小建築基地規模表格，原檔排版已打散。"
+ }
+}

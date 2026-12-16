@@ -307,9 +307,9 @@
     "桃園市-GL001431": {
       "url": "https://law.tycg.gov.tw/LawContent.aspx?id=GL001431",
       "format": "html",
-      "sha256": "6363bd3ee0389581064bf0c98c8ee9a32cdcd3b956ca3e3e81ff03a82dbf52b0",
+      "sha256": "7fb83af1f39dcf6e32de1f175718fc46ac366f132b4de3ed8ec71decf1f7fc3e",
       "hashScope": "downloaded-html-file",
-      "observedAt": "2026-11-28T06:31:56+00:00"
+      "observedAt": "2026-12-16T01:03:48+00:00"
     },
     "臺中市-GL002282": {
       "url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL002282",
@@ -377,37 +377,37 @@
     "桃園市-GL000485": {
       "url": "https://law.tycg.gov.tw/LawContent.aspx?id=GL000485",
       "format": "html",
-      "sha256": "409bde02cf00ae04fd55f6e3a3766cfac153f84af06c9fe132cc8e9bbffc51fd",
+      "sha256": "a2bff3003173849f5dc1cbbfe07bad3835e19d15978a3cb80ca533fcb0a44eb1",
       "hashScope": "downloaded-html-file",
-      "observedAt": "2026-11-28T06:31:56+00:00"
+      "observedAt": "2026-12-16T01:03:48+00:00"
     },
     "桃園市-GL001173": {
       "url": "https://law.tycg.gov.tw/LawContent.aspx?id=GL001173",
       "format": "html",
-      "sha256": "16b89bbe0bb94ebc40f2ba0a5591616582031f7d7d0407536cf2c7adfdb6f390",
+      "sha256": "3268a1d20104007bdb99431a5ea5528d0600818b48f973093b45fcdbc9a7aad1",
       "hashScope": "downloaded-html-file",
-      "observedAt": "2026-11-28T06:31:56+00:00"
+      "observedAt": "2026-12-16T01:03:48+00:00"
     },
     "桃園市-GL001317": {
       "url": "https://law.tycg.gov.tw/LawContent.aspx?id=GL001317",
       "format": "html",
-      "sha256": "c610a4d26952ceded6e1c857ad9f6955f9a1fda9587b8640e513685eef27cc8c",
+      "sha256": "b33676ec0626e2661d971600be0812dca497df948c0f046721eee3702a9792b6",
       "hashScope": "downloaded-html-file",
-      "observedAt": "2026-11-28T06:31:56+00:00"
+      "observedAt": "2026-12-16T01:03:48+00:00"
     },
     "桃園市-GL001628": {
       "url": "https://law.tycg.gov.tw/LawContent.aspx?id=GL001628",
       "format": "html",
-      "sha256": "8794faaaeca903c0b93895687382d3aede89ed332470b74c1256245a1b0d1a9f",
+      "sha256": "abafe2922a2b951434bbec5347d4739f9673b0a956d8fcc413448639ae203b80",
       "hashScope": "downloaded-html-file",
-      "observedAt": "2026-11-28T06:31:56+00:00"
+      "observedAt": "2026-12-16T01:03:48+00:00"
     },
     "桃園市-GL000551": {
       "url": "https://law.tycg.gov.tw/LawContent.aspx?id=GL000551",
       "format": "html",
-      "sha256": "39c12e4be7388b19764bf3b7357776517e011510f314eac0a84dd8a042ab84b2",
+      "sha256": "a5cff0e6997f6477fd44d960991306d8fefde767037a26b9803489614eaa4ecc",
       "hashScope": "downloaded-html-file",
-      "observedAt": "2026-11-28T06:31:56+00:00"
+      "observedAt": "2026-12-16T01:03:48+00:00"
     },
     "內政部-GL000734": {
       "url": "https://glrs.moi.gov.tw/LawContent.aspx?id=GL000734",
@@ -615,170 +615,170 @@
     "桃園市-GL001477": {
       "url": "https://law.tycg.gov.tw/LawContent.aspx?id=GL001477",
       "format": "html",
-      "sha256": "c8d46b5c42fefbbc0c926f919de62edfbb9abb7d301c191a86df94d872fdcaa6",
+      "sha256": "84fda1783cbe50b410ec3574c2889fa06417059fb9e597fb3efa19713920a37c",
       "hashScope": "downloaded-html-file",
-      "observedAt": "2026-11-28T06:31:56+00:00"
+      "observedAt": "2026-12-16T01:03:48+00:00"
     },
     "桃園市-GL002557": {
       "url": "https://law.tycg.gov.tw/LawContent.aspx?id=GL002557",
       "format": "html",
-      "sha256": "5d89cc79dc46eaf3adeaa2f1ea5f31752372cba2f5388ed7cac057166bec8974",
+      "sha256": "aacd62d3d2202aac6d006858f5d5353a300deaeaf3177cf14fc75da6134599f6",
       "hashScope": "downloaded-html-file",
-      "observedAt": "2026-11-28T06:31:56+00:00"
+      "observedAt": "2026-12-16T01:03:48+00:00"
     },
     "桃園市-GL002388": {
       "url": "https://law.tycg.gov.tw/LawContent.aspx?id=GL002388",
       "format": "html",
-      "sha256": "a671e98a531d24571538d2bf7d3f3fcceea027c02024fe72b325847c198cc261",
+      "sha256": "a5547c9f027af816e87e15cbd2c6357fa8af08207fa42dc2815f66e0268bfd76",
       "hashScope": "downloaded-html-file",
-      "observedAt": "2026-11-28T06:31:56+00:00"
+      "observedAt": "2026-12-16T01:03:48+00:00"
     },
     "桃園市-GL001293": {
       "url": "https://law.tycg.gov.tw/LawContent.aspx?id=GL001293",
       "format": "html",
-      "sha256": "5d8cefeaa2986fe628e95b42d9d02b8ccadeb521beb59be4ed44b9ff472b0b7d",
+      "sha256": "be09ec35838b7fbe30e4d740b28ace4540eb75d3188bf6f4cdefb63bdfaa4dae",
       "hashScope": "downloaded-html-file",
-      "observedAt": "2026-11-28T06:31:56+00:00"
+      "observedAt": "2026-12-16T01:03:48+00:00"
     },
     "桃園市-GL000347": {
       "url": "https://law.tycg.gov.tw/LawContent.aspx?id=GL000347",
       "format": "html",
-      "sha256": "9026a66e936d6aa095a2062f4866fda39bc4eb01fc262892b572535f994901ad",
+      "sha256": "efb08907a96bc6e05a4bbf7d79f070fad1c67354bd65a70b73a20160d720b0ba",
       "hashScope": "downloaded-html-file",
-      "observedAt": "2026-11-28T06:31:56+00:00"
+      "observedAt": "2026-12-16T01:03:48+00:00"
     },
     "桃園市-GL002697": {
       "url": "https://law.tycg.gov.tw/LawContent.aspx?id=GL002697",
       "format": "html",
-      "sha256": "50ec35c678034820837c8a1466f664261407510b12737e59477e4d754b377845",
+      "sha256": "ffdcc81df74130f658e7aaf719f2a07f448e7fcc6c7b6bba6ca1c5d1c69b622c",
       "hashScope": "downloaded-html-file",
-      "observedAt": "2026-11-28T06:31:56+00:00"
+      "observedAt": "2026-12-16T01:03:48+00:00"
     },
     "桃園市-GL002578": {
       "url": "https://law.tycg.gov.tw/LawContent.aspx?id=GL002578",
       "format": "html",
-      "sha256": "50bfc2b3f4b1a6d83939ce5001e4d9f54df7ca0867c7f3623cd687fa3131d4bc",
+      "sha256": "0ce9c23d1dd13f1e290a920a74058ec720b959031b4dd575dc974675d210ed71",
       "hashScope": "downloaded-html-file",
-      "observedAt": "2026-11-28T06:31:56+00:00"
+      "observedAt": "2026-12-16T01:03:48+00:00"
     },
     "桃園市-GL002530": {
       "url": "https://law.tycg.gov.tw/LawContent.aspx?id=GL002530",
       "format": "html",
-      "sha256": "8bea449d4d99b1c0d9dd23e06f22f30f0774b59978f6f306bac9447c0fde0f6e",
+      "sha256": "2ad59601f0f91e398bd7193bf77842789b0433b642a123ea5acafcff1fd54291",
       "hashScope": "downloaded-html-file",
-      "observedAt": "2026-11-28T06:31:56+00:00"
+      "observedAt": "2026-12-16T01:03:48+00:00"
     },
     "桃園市-GL002531": {
       "url": "https://law.tycg.gov.tw/LawContent.aspx?id=GL002531",
       "format": "html",
-      "sha256": "460152d8c70f8a7642de709dae748ac8db3dbe8389f6a5033196dcaa5d1203ec",
+      "sha256": "e691e42c31bf664e3de7adcb5849920e2a2941ada60381acce9648d1a8926746",
       "hashScope": "downloaded-html-file",
-      "observedAt": "2026-11-28T06:31:56+00:00"
+      "observedAt": "2026-12-16T01:03:48+00:00"
     },
     "桃園市-GL000315": {
       "url": "https://law.tycg.gov.tw/LawContent.aspx?id=GL000315",
       "format": "html",
-      "sha256": "75154797efbe35cc01accace995f42f2d1f6804e686390fc6a0642b02eeb853d",
+      "sha256": "90a678b4a0b52d2325f271c0f0528f0537d0b7147d4057fbf23eb16a86a39067",
       "hashScope": "downloaded-html-file",
-      "observedAt": "2026-11-28T06:31:56+00:00"
+      "observedAt": "2026-12-16T01:03:48+00:00"
     },
     "桃園市-GL001451": {
       "url": "https://law.tycg.gov.tw/LawContent.aspx?id=GL001451",
       "format": "html",
-      "sha256": "71d7c640e819a58090721c05342130f82c31cd49bbefe39464c2c58b453563a5",
+      "sha256": "3f71712504b180c7b055433a8877d05c90d00137545feeb734311a5d133c6d30",
       "hashScope": "downloaded-html-file",
-      "observedAt": "2026-11-28T06:31:56+00:00"
+      "observedAt": "2026-12-16T01:03:48+00:00"
     },
     "桃園市-GL002090": {
       "url": "https://law.tycg.gov.tw/LawContent.aspx?id=GL002090",
       "format": "html",
-      "sha256": "d9e66a3612c4d2c98788567842902ab81156b330fe9efaa6d2b42136bd6af3d6",
+      "sha256": "6b685dffeeec41e3db38f5557a24d3ccdeddf457a4461d6c5cb46392130c9377",
       "hashScope": "downloaded-html-file",
-      "observedAt": "2026-11-28T06:31:56+00:00"
+      "observedAt": "2026-12-16T01:03:48+00:00"
     },
     "桃園市-GL001844": {
       "url": "https://law.tycg.gov.tw/LawContent.aspx?id=GL001844",
       "format": "html",
-      "sha256": "048116cb9be157c966d7e6057f212c5ba0979ebde8b76476feb7e3bc7997e561",
+      "sha256": "1ec12ecaa225adf495a917ebab81175da682daba55079dfb348ec608770de9c1",
       "hashScope": "downloaded-html-file",
-      "observedAt": "2026-11-28T06:31:56+00:00"
+      "observedAt": "2026-12-16T01:03:48+00:00"
     },
     "桃園市-GL001810": {
       "url": "https://law.tycg.gov.tw/LawContent.aspx?id=GL001810",
       "format": "html",
-      "sha256": "bcec55abb5239b0918f7ac68dd09c5cb10805f4143a40a495652df567793b0d9",
+      "sha256": "a6f6928f21d137b9278002b0f172565498c5f91ad0b978fc5610d68ebdd8b74c",
       "hashScope": "downloaded-html-file",
-      "observedAt": "2026-11-28T06:31:56+00:00"
+      "observedAt": "2026-12-16T01:03:48+00:00"
     },
     "桃園市-GL001884": {
       "url": "https://law.tycg.gov.tw/LawContent.aspx?id=GL001884",
       "format": "html",
-      "sha256": "8a4215984f413bbfa57a3624aed5ea637f4b07ff36b705474b4c183e8fbd60b8",
+      "sha256": "457f34e322a15b9f69d3cc20d4842fe3c3183cc26d72d46d3816ca5c280d125d",
       "hashScope": "downloaded-html-file",
-      "observedAt": "2026-11-28T06:31:56+00:00"
+      "observedAt": "2026-12-16T01:03:48+00:00"
     },
     "桃園市-GL001940": {
       "url": "https://law.tycg.gov.tw/LawContent.aspx?id=GL001940",
       "format": "html",
-      "sha256": "b3e571ed2bced6abd49f87d96dc225d3f50702cc55e4669d26deade4221d9458",
+      "sha256": "be403c3530ca7defff0bab138c14fa9ec8382e9ad148763323b2f046d6399449",
       "hashScope": "downloaded-html-file",
-      "observedAt": "2026-11-28T06:31:56+00:00"
+      "observedAt": "2026-12-16T01:03:48+00:00"
     },
     "桃園市-GL001285": {
       "url": "https://law.tycg.gov.tw/LawContent.aspx?id=GL001285",
       "format": "html",
-      "sha256": "abe2301674cb32b7352c7bc2d714f1806b2da3206489aa38ae93c123192aa0e4",
+      "sha256": "a19f096b426ca338defdcda821a7200708b120dda6a11b56ae273d76ac8e4a5d",
       "hashScope": "downloaded-html-file",
-      "observedAt": "2026-11-28T06:31:56+00:00"
+      "observedAt": "2026-12-16T01:03:48+00:00"
     },
     "桃園市-GL001646": {
       "url": "https://law.tycg.gov.tw/LawContent.aspx?id=GL001646",
       "format": "html",
-      "sha256": "6e1e4c432fc61234e1eb28a78e1ccea47c295c3df1ec82ee65e33378f7dd43c7",
+      "sha256": "43699d7fe83cc7d3071a46b46535c65e6ab166df61d911f16b15ff7c2c94861b",
       "hashScope": "downloaded-html-file",
-      "observedAt": "2026-11-28T06:31:56+00:00"
+      "observedAt": "2026-12-16T01:03:48+00:00"
     },
     "桃園市-GL001379": {
       "url": "https://law.tycg.gov.tw/LawContent.aspx?id=GL001379",
       "format": "html",
-      "sha256": "f4471f6e491277a225a813b80ea9d4af2a829456654dd951102f3ab113d27a3f",
+      "sha256": "981db2ec1c339513c2b78523360a1b906b9c5037725415f2fe208472eb287a5b",
       "hashScope": "downloaded-html-file",
-      "observedAt": "2026-11-28T06:31:56+00:00"
+      "observedAt": "2026-12-16T01:03:48+00:00"
     },
     "桃園市-GL000324": {
       "url": "https://law.tycg.gov.tw/LawContent.aspx?id=GL000324",
       "format": "html",
-      "sha256": "ad4016191da5606271391e223ce7cbe5a4c2e82393e84522ffb67f9ea768c60a",
+      "sha256": "59ed5b326f4409c3904ab6e92de7dec421a610c872bb47c038f28d8fdc5ef149",
       "hashScope": "downloaded-html-file",
-      "observedAt": "2026-11-28T06:31:56+00:00"
+      "observedAt": "2026-12-16T01:03:48+00:00"
     },
     "桃園市-GL002495": {
       "url": "https://law.tycg.gov.tw/LawContent.aspx?id=GL002495",
       "format": "html",
-      "sha256": "89c4f6dbba256a4ab2a7fadcc636d242444fed211fd013efe0c8c32851a20c90",
+      "sha256": "300bdc7c6ae4c0b912a13db66858ac48e7c518258cf236b2d9588d498d51047a",
       "hashScope": "downloaded-html-file",
-      "observedAt": "2026-11-28T06:31:56+00:00"
+      "observedAt": "2026-12-16T01:03:48+00:00"
     },
     "桃園市-GL001800": {
       "url": "https://law.tycg.gov.tw/LawContent.aspx?id=GL001800",
       "format": "html",
-      "sha256": "229bf882bf83a57bd29cddd0519a6058fc81d9ef39b8e3e4ff67c3dd672e0c62",
+      "sha256": "8f9b1a15f2c830757f40356c0aa67bde639fc99e536e34aa3b709a1d245a36d3",
       "hashScope": "downloaded-html-file",
-      "observedAt": "2026-11-28T06:31:56+00:00"
+      "observedAt": "2026-12-16T01:03:48+00:00"
     },
     "桃園市-GL001021": {
       "url": "https://law.tycg.gov.tw/LawContent.aspx?id=GL001021",
       "format": "html",
-      "sha256": "f69e08de069fdb1241d1b4e6f18c5f38894bf68fdcd58085f367bced0774bc0a",
+      "sha256": "6112dbd16b606ee9821c6eb6d4df64b4945b5de4382229913f4985dfd2817aad",
       "hashScope": "downloaded-html-file",
-      "observedAt": "2026-11-28T06:31:56+00:00"
+      "observedAt": "2026-12-16T01:03:48+00:00"
     },
     "桃園市-GL001863": {
       "url": "https://law.tycg.gov.tw/LawContent.aspx?id=GL001863",
       "format": "html",
-      "sha256": "c24165a627c1c99dd9218bf057dc093d92927ae339892fba5ff5537f2478396e",
+      "sha256": "e6d7ea6fe5646b85c47ddcd68da87d055076afa1bdb5a5700eccedac208f8709",
       "hashScope": "downloaded-html-file",
-      "observedAt": "2026-11-28T06:31:56+00:00"
+      "observedAt": "2026-12-16T01:03:48+00:00"
     },
     "臺南市-GL001181": {
       "url": "https://law01.tainan.gov.tw/glrsnewsout/LawContent.aspx?id=GL001181",
@@ -1820,86 +1820,86 @@
     "桃園市-GL002430": {
       "url": "https://law.tycg.gov.tw/LawContent.aspx?id=GL002430",
       "format": "html",
-      "sha256": "02f9d91a20aa18264a2b534957c94a675150eb7598b6fe53b4fcc6cb38a4af35",
+      "sha256": "d2ee03694075d825f38de76802131878dd74def87c638c31987494123aea9aff",
       "hashScope": "downloaded-html-file",
-      "observedAt": "2026-11-28T06:31:56+00:00"
+      "observedAt": "2026-12-16T01:03:48+00:00"
     },
     "桃園市-GL002037": {
       "url": "https://law.tycg.gov.tw/LawContent.aspx?id=GL002037",
       "format": "html",
-      "sha256": "f55097f82fd4017dfd12b76b56de9b1bf0ad6ba7214fc94bfe0eb8bc9f06a52a",
+      "sha256": "bc9651452b9473fab3db87d41831f7aa9c7aa9144d083223076ba15cb2fe75fa",
       "hashScope": "downloaded-html-file",
-      "observedAt": "2026-11-28T06:31:56+00:00"
+      "observedAt": "2026-12-16T01:03:48+00:00"
     },
     "桃園市-GL001806": {
       "url": "https://law.tycg.gov.tw/LawContent.aspx?id=GL001806",
       "format": "html",
-      "sha256": "04c962bafc5bca0c3b2de0a8d06928cda446d142d08da45d486df355d8f6e215",
+      "sha256": "c700daa5b87942e7705b943ec80b8bcc81a329ee01d638f30b18dbf44e7099ba",
       "hashScope": "downloaded-html-file",
-      "observedAt": "2026-11-28T06:31:56+00:00"
+      "observedAt": "2026-12-16T01:03:48+00:00"
     },
     "桃園市-GL002432": {
       "url": "https://law.tycg.gov.tw/LawContent.aspx?id=GL002432",
       "format": "html",
-      "sha256": "985b6cb2532bcc63269fca6cf1e0dffed919a15ad091ee6ae8cd8b1381af985b",
+      "sha256": "06073632629512fa875bf41b13559e77c18fdaabfc9f59a31a499c53d6ae98a8",
       "hashScope": "downloaded-html-file",
-      "observedAt": "2026-11-28T06:31:56+00:00"
+      "observedAt": "2026-12-16T01:03:48+00:00"
     },
     "桃園市-GL001011": {
       "url": "https://law.tycg.gov.tw/LawContent.aspx?id=GL001011",
       "format": "html",
-      "sha256": "9f624ce5e227a0f8e401aef86c5ab55293da16f96d1a79e13586e478cee87851",
+      "sha256": "264e984cc7356dfdd9bf79914f5c38d91dedd3ed1df948841f624bae9b0ed388",
       "hashScope": "downloaded-html-file",
-      "observedAt": "2026-11-28T06:31:56+00:00"
+      "observedAt": "2026-12-16T01:03:48+00:00"
     },
     "桃園市-GL000406": {
       "url": "https://law.tycg.gov.tw/LawContent.aspx?id=GL000406",
       "format": "html",
-      "sha256": "28de737b4bba577c69a27f829477323f9ff5375b5b61543dbff862acff361707",
+      "sha256": "3ed9d50e717fd768ec46bc8c1569a82c0db2671a8755c95dc5c34db145fa8c39",
       "hashScope": "downloaded-html-file",
-      "observedAt": "2026-11-28T06:31:56+00:00"
+      "observedAt": "2026-12-16T01:03:48+00:00"
     },
     "桃園市-GL002130": {
       "url": "https://law.tycg.gov.tw/LawContent.aspx?id=GL002130",
       "format": "html",
-      "sha256": "5d31dc355d0bf071d0893c0f5c8f6665946f6408dfed7d294bdd21936c1fe80e",
+      "sha256": "67a3fccfe972a8c68ce90a48d52fe7ce7c5964c70d3b98548fbadf0c0049c5df",
       "hashScope": "downloaded-html-file",
-      "observedAt": "2026-11-28T06:31:56+00:00"
+      "observedAt": "2026-12-16T01:03:48+00:00"
     },
     "桃園市-GL000530": {
       "url": "https://law.tycg.gov.tw/LawContent.aspx?id=GL000530",
       "format": "html",
-      "sha256": "199faa07d3d42631055b8789142106da615ee35f7bf6de374002d0121720ceaf",
+      "sha256": "5d6c616f4cd9fe2bf1e54ac888d026f5679d75a4ddfd9f9cf042d39088a748dc",
       "hashScope": "downloaded-html-file",
-      "observedAt": "2026-11-28T06:31:56+00:00"
+      "observedAt": "2026-12-16T01:03:48+00:00"
     },
     "桃園市-GL001990": {
       "url": "https://law.tycg.gov.tw/LawContent.aspx?id=GL001990",
       "format": "html",
-      "sha256": "3b7f4071fd54ab0779d14e1f76e37352066bd99422772ee4c6be334eef114893",
+      "sha256": "2f16020f632efcfadb44a18cf1ebb15ae41eae58aaed90c7ff4af37c1a5ba40a",
       "hashScope": "downloaded-html-file",
-      "observedAt": "2026-11-28T06:31:56+00:00"
+      "observedAt": "2026-12-16T01:03:48+00:00"
     },
     "桃園市-GL001020": {
       "url": "https://law.tycg.gov.tw/LawContent.aspx?id=GL001020",
       "format": "html",
-      "sha256": "248a2c27a967090b0fb77dcc9dcbb38a65584679d56adf3f7c6bf0983ebba700",
+      "sha256": "14c9ffceb2324c70ca90432cafd5a37eeff9239712781aa17f8f3d64d8db354f",
       "hashScope": "downloaded-html-file",
-      "observedAt": "2026-11-28T06:31:56+00:00"
+      "observedAt": "2026-12-16T01:03:48+00:00"
     },
     "桃園市-GL001014": {
       "url": "https://law.tycg.gov.tw/LawContent.aspx?id=GL001014",
       "format": "html",
-      "sha256": "faad48fe67cebfa90961d5912036a5a188ec0071d52ff6fe1dd6b54851661688",
+      "sha256": "8efeba7630e87fe343363c282475bfbfdaa4a6fb94b5266b716129b02bc93f45",
       "hashScope": "downloaded-html-file",
-      "observedAt": "2026-11-28T06:31:56+00:00"
+      "observedAt": "2026-12-16T01:03:48+00:00"
     },
     "桃園市-GL001016": {
       "url": "https://law.tycg.gov.tw/LawContent.aspx?id=GL001016",
       "format": "html",
-      "sha256": "6da56222b1ff601f1c295e68987810fc956a3bb551c432ae491fef35ad81f54a",
+      "sha256": "e1ac216154030d65d0d5de6d999f318eca8f95fcc54e963b1bd8872307a80df9",
       "hashScope": "downloaded-html-file",
-      "observedAt": "2026-11-28T06:31:56+00:00"
+      "observedAt": "2026-12-16T01:03:48+00:00"
     },
     "澎湖縣-FL022498": {
       "url": "https://law.penghu.gov.tw/glrsnewsout/LawContent.aspx?id=FL022498",
@@ -9597,6 +9597,514 @@
       "observedAt": "2026-11-27T08:04:00+00:00",
       "textMethod": "LawContent.aspx 的內容區文字（textContent，<br> 轉換行）；點次以左緣「一、」切分，換行接回段落、保留款目換行；沿革取 LawContentSource.aspx。",
       "verification": "名稱、修正日期、發文字號取自同頁表頭；點次須從一連續編號。"
+    },
+    "桃園市-GL002707": {
+      "url": "https://law.tycg.gov.tw/LawContent.aspx?id=GL002707",
+      "format": "html",
+      "sha256": "28878f3b6478f7763c641cf4b307dce0fc2536369604e927c8c4a5274a98addf",
+      "hashScope": "downloaded-html-file",
+      "observedAt": "2026-12-16T01:03:48+00:00"
+    },
+    "桃園市-GL001238": {
+      "url": "https://law.tycg.gov.tw/LawContent.aspx?id=GL001238",
+      "format": "html",
+      "sha256": "2c796a3aa62c8fff61e4b04d50b73d294540bb462fa6abd9ede13768cbd20904",
+      "hashScope": "downloaded-html-file",
+      "observedAt": "2026-12-16T01:03:48+00:00"
+    },
+    "桃園市-GL001476": {
+      "url": "https://law.tycg.gov.tw/LawContent.aspx?id=GL001476",
+      "format": "html",
+      "sha256": "e40e565ffc2eabbbe42c30bbecd6441451369f74d4cbdd3cf13c85bc000876d6",
+      "hashScope": "downloaded-html-file",
+      "observedAt": "2026-12-16T01:03:48+00:00"
+    },
+    "桃園市-GL001234": {
+      "url": "https://law.tycg.gov.tw/LawContent.aspx?id=GL001234",
+      "format": "html",
+      "sha256": "c7bf46622ce9a012872aa69d7bb9ecc5b190ce0dcd82ca7d6e209ca21bfecae4",
+      "hashScope": "downloaded-html-file",
+      "observedAt": "2026-12-16T01:03:48+00:00"
+    },
+    "桃園市-GL002705": {
+      "url": "https://law.tycg.gov.tw/LawContent.aspx?id=GL002705",
+      "format": "html",
+      "sha256": "bc7c7a5b275004dcc97bb82ae4c07c1a5ed0bb413670a9349788223f657c954d",
+      "hashScope": "downloaded-html-file",
+      "observedAt": "2026-12-16T01:03:48+00:00"
+    },
+    "桃園市-GL001204": {
+      "url": "https://law.tycg.gov.tw/LawContent.aspx?id=GL001204",
+      "format": "html",
+      "sha256": "fb0ebfe2f99324adfbb322c2a088fc7b22865b1bbf7b89f012c9d4917ecca633",
+      "hashScope": "downloaded-html-file",
+      "observedAt": "2026-12-16T01:03:48+00:00"
+    },
+    "桃園市-GL002373": {
+      "url": "https://law.tycg.gov.tw/LawContent.aspx?id=GL002373",
+      "format": "html",
+      "sha256": "a102bac9b3a24800dc08ab5656a281e934d9c36a207c64bf0142252c776badc3",
+      "hashScope": "downloaded-html-file",
+      "observedAt": "2026-12-16T01:03:48+00:00"
+    },
+    "桃園市-GL002356": {
+      "url": "https://law.tycg.gov.tw/LawContent.aspx?id=GL002356",
+      "format": "html",
+      "sha256": "8963d811190089dc583ba1aa1c3492913e5edcb18dfe2eaa4f6085f778531ed9",
+      "hashScope": "downloaded-html-file",
+      "observedAt": "2026-12-16T01:03:48+00:00"
+    },
+    "桃園市-GL001017": {
+      "url": "https://law.tycg.gov.tw/LawContent.aspx?id=GL001017",
+      "format": "html",
+      "sha256": "d799f721db175da90fece9adf0b594cb4124eee89af4d44377c00d34f8b9d7bb",
+      "hashScope": "downloaded-html-file",
+      "observedAt": "2026-12-16T01:03:48+00:00"
+    },
+    "桃園市-GL001153": {
+      "url": "https://law.tycg.gov.tw/LawContent.aspx?id=GL001153",
+      "format": "html",
+      "sha256": "1ab15a491211cc059fd5024aa0b4bf48959c2453a842e701bfe1b50ab34eb91e",
+      "hashScope": "downloaded-html-file",
+      "observedAt": "2026-12-16T01:03:48+00:00"
+    },
+    "桃園市-GL000554": {
+      "url": "https://law.tycg.gov.tw/LawContent.aspx?id=GL000554",
+      "format": "html",
+      "sha256": "32948974e46334add962b19b9bb811b1363767b20dd12849e213ee8a0ee7b28f",
+      "hashScope": "downloaded-html-file",
+      "observedAt": "2026-12-16T01:03:48+00:00"
+    },
+    "桃園市-GL002071": {
+      "url": "https://law.tycg.gov.tw/LawContent.aspx?id=GL002071",
+      "format": "html",
+      "sha256": "c9c009e080a383f31a1ea4b735e5f70e22672dca871d4a3ca48324857a9d7307",
+      "hashScope": "downloaded-html-file",
+      "observedAt": "2026-12-16T01:03:48+00:00"
+    },
+    "桃園市-GL001801": {
+      "url": "https://law.tycg.gov.tw/LawContent.aspx?id=GL001801",
+      "format": "html",
+      "sha256": "b8ff6405b63972ddc2cd3cbbd441be897cfd2bd336dca1ef80b904e898ff348d",
+      "hashScope": "downloaded-html-file",
+      "observedAt": "2026-12-16T01:03:48+00:00"
+    },
+    "桃園市-GL001330": {
+      "url": "https://law.tycg.gov.tw/LawContent.aspx?id=GL001330",
+      "format": "html",
+      "sha256": "d89f042a2472fe6a4c1fc68eb0ebea562a0f2da2c4302e0ea39559de20abc52a",
+      "hashScope": "downloaded-html-file",
+      "observedAt": "2026-12-16T01:03:48+00:00"
+    },
+    "桃園市-GL001807": {
+      "url": "https://law.tycg.gov.tw/LawContent.aspx?id=GL001807",
+      "format": "html",
+      "sha256": "7221543d85581576ad3934f4e0b7d12988353fceee3247b1e513f06463afa0fb",
+      "hashScope": "downloaded-html-file",
+      "observedAt": "2026-12-16T01:03:48+00:00"
+    },
+    "桃園市-GL001824": {
+      "url": "https://law.tycg.gov.tw/LawContent.aspx?id=GL001824",
+      "format": "html",
+      "sha256": "da222776d605087d97182821a6e1573fe38c268c9e5daf094cda60381bfeea41",
+      "hashScope": "downloaded-html-file",
+      "observedAt": "2026-12-16T01:03:48+00:00"
+    },
+    "桃園市-GL001823": {
+      "url": "https://law.tycg.gov.tw/LawContent.aspx?id=GL001823",
+      "format": "html",
+      "sha256": "8235cbb1c0c8b624798c16c087e8b66713b7924ee7a1f1f106b090c79a8ff82f",
+      "hashScope": "downloaded-html-file",
+      "observedAt": "2026-12-16T01:03:48+00:00"
+    },
+    "桃園市-GL001926": {
+      "url": "https://law.tycg.gov.tw/LawContent.aspx?id=GL001926",
+      "format": "html",
+      "sha256": "970e9a47f18c774e579d42b53e88ed57717ea8f0196bc7babdcf0751ad561ab4",
+      "hashScope": "downloaded-html-file",
+      "observedAt": "2026-12-16T01:03:48+00:00"
+    },
+    "桃園市-GL001030": {
+      "url": "https://law.tycg.gov.tw/LawContent.aspx?id=GL001030",
+      "format": "html",
+      "sha256": "3280dbe19e07a2c7e94a602e2a29886c9a668397a809ceb7c1b18d5bdf378a32",
+      "hashScope": "downloaded-html-file",
+      "observedAt": "2026-12-16T01:03:48+00:00"
+    },
+    "桃園市-GL002035": {
+      "url": "https://law.tycg.gov.tw/LawContent.aspx?id=GL002035",
+      "format": "html",
+      "sha256": "0eaf9e3afa9b5a0f27e3124eaa10e3e36455dca9aa9dab8cbb2ae7b24c1cc006",
+      "hashScope": "downloaded-html-file",
+      "observedAt": "2026-12-16T01:03:48+00:00"
+    },
+    "桃園市-GL001158": {
+      "url": "https://law.tycg.gov.tw/LawContent.aspx?id=GL001158",
+      "format": "html",
+      "sha256": "32e9f7c98558719801d65c7b8eb33cf5ddacb1da79ba4282a88c4818bc3e61d3",
+      "hashScope": "downloaded-html-file",
+      "observedAt": "2026-12-16T01:03:48+00:00"
+    },
+    "桃園市-GL002381": {
+      "url": "https://law.tycg.gov.tw/LawContent.aspx?id=GL002381",
+      "format": "html",
+      "sha256": "dcf13f0767136093f58f7d16cef7dd721d98bd9d58f5b43b81ef373b53d5d604",
+      "hashScope": "downloaded-html-file",
+      "observedAt": "2026-12-16T01:03:48+00:00"
+    },
+    "桃園市-GL000775": {
+      "url": "https://law.tycg.gov.tw/LawContent.aspx?id=GL000775",
+      "format": "html",
+      "sha256": "8281408cf68c07584aac618e13772514c9dbc4b1dcaa091de20f30224de1ddf0",
+      "hashScope": "downloaded-html-file",
+      "observedAt": "2026-12-16T01:03:48+00:00"
+    },
+    "桃園市-GL002353": {
+      "url": "https://law.tycg.gov.tw/LawContent.aspx?id=GL002353",
+      "format": "html",
+      "sha256": "0e775ac47c522b32365633bc48e3991895149231ac51766e4a3c57a0ea798424",
+      "hashScope": "downloaded-html-file",
+      "observedAt": "2026-12-16T01:03:48+00:00"
+    },
+    "桃園市-GL001786": {
+      "url": "https://law.tycg.gov.tw/LawContent.aspx?id=GL001786",
+      "format": "html",
+      "sha256": "4f14701ed4146bf8a5ba5d010604ab13464b33efec17b340718e48864e658104",
+      "hashScope": "downloaded-html-file",
+      "observedAt": "2026-12-16T01:03:48+00:00"
+    },
+    "桃園市-GL001326": {
+      "url": "https://law.tycg.gov.tw/LawContent.aspx?id=GL001326",
+      "format": "html",
+      "sha256": "bec4ce93d4df6f51c79a8fcb5dbbbb48740f5f3f7807e6c51897466789212d51",
+      "hashScope": "downloaded-html-file",
+      "observedAt": "2026-12-16T01:03:48+00:00"
+    },
+    "桃園市-GL002341": {
+      "url": "https://law.tycg.gov.tw/LawContent.aspx?id=GL002341",
+      "format": "html",
+      "sha256": "ea90345d01d7bd29b903eeac4ec9e51315b15ec0411ed69c9c66b6effee3bb3b",
+      "hashScope": "downloaded-html-file",
+      "observedAt": "2026-12-16T01:03:48+00:00"
+    },
+    "桃園市-GL002282": {
+      "url": "https://law.tycg.gov.tw/LawContent.aspx?id=GL002282",
+      "format": "html",
+      "sha256": "a7ee4d521c6317208512e8ddc5e29504a509c02bbfc01e66e97a876eb5b0676e",
+      "hashScope": "downloaded-html-file",
+      "observedAt": "2026-12-16T01:03:48+00:00"
+    },
+    "桃園市-GL000730": {
+      "url": "https://law.tycg.gov.tw/LawContent.aspx?id=GL000730",
+      "format": "html",
+      "sha256": "7e1dc7afd37c269012bedd2e835f10436b6eff681afdb6f70ea10445efbc616d",
+      "hashScope": "downloaded-html-file",
+      "observedAt": "2026-12-16T01:03:48+00:00"
+    },
+    "桃園市-GL001909": {
+      "url": "https://law.tycg.gov.tw/LawContent.aspx?id=GL001909",
+      "format": "html",
+      "sha256": "922cb70c4f7bc02f9915ff80724e93fbcf7146f1768d951b21c4a8637e9d0c26",
+      "hashScope": "downloaded-html-file",
+      "observedAt": "2026-12-16T01:03:48+00:00"
+    },
+    "桃園市-GL001247": {
+      "url": "https://law.tycg.gov.tw/LawContent.aspx?id=GL001247",
+      "format": "html",
+      "sha256": "f1dd4e00f0642adb2b634fc15e740a8e1b14e694fcd9a1b14d38f3c082bf440d",
+      "hashScope": "downloaded-html-file",
+      "observedAt": "2026-12-16T01:03:48+00:00"
+    },
+    "桃園市-GL000229": {
+      "url": "https://law.tycg.gov.tw/LawContent.aspx?id=GL000229",
+      "format": "html",
+      "sha256": "64d3f6d04bbb0f0a0fc08992fa9403fd18602306557031789c4ac948565c41ae",
+      "hashScope": "downloaded-html-file",
+      "observedAt": "2026-12-16T01:03:48+00:00"
+    },
+    "桃園市-GL001203": {
+      "url": "https://law.tycg.gov.tw/LawContent.aspx?id=GL001203",
+      "format": "html",
+      "sha256": "68ed22f8a9563c23f3928fb4914adc42f1219e80e473c157cf12e30b317e0856",
+      "hashScope": "downloaded-html-file",
+      "observedAt": "2026-12-16T01:03:48+00:00"
+    },
+    "桃園市-GL001819": {
+      "url": "https://law.tycg.gov.tw/LawContent.aspx?id=GL001819",
+      "format": "html",
+      "sha256": "4a8d531ce5a9ee15ec1e3566d258fba43921c9963ecc3eb958b43108b8ce55ff",
+      "hashScope": "downloaded-html-file",
+      "observedAt": "2026-12-16T01:03:48+00:00"
+    },
+    "桃園市-GL001022": {
+      "url": "https://law.tycg.gov.tw/LawContent.aspx?id=GL001022",
+      "format": "html",
+      "sha256": "173e92a9af04ef57f6f75ae0f29c1227d11758d497a8de85e5053c9789a7662f",
+      "hashScope": "downloaded-html-file",
+      "observedAt": "2026-12-16T01:03:48+00:00"
+    },
+    "桃園市-GL002343": {
+      "url": "https://law.tycg.gov.tw/LawContent.aspx?id=GL002343",
+      "format": "html",
+      "sha256": "420683f837d07a99d782c4b4fded2d10df6e76a1ceac4bef40e3c4d1ab106143",
+      "hashScope": "downloaded-html-file",
+      "observedAt": "2026-12-16T01:03:48+00:00"
+    },
+    "桃園市-GL001440": {
+      "url": "https://law.tycg.gov.tw/LawContent.aspx?id=GL001440",
+      "format": "html",
+      "sha256": "6fe66cb4a3fb01198a9a1f4cfe9e1321bf7e5d28d3fc40876d2c0f7051ea70be",
+      "hashScope": "downloaded-html-file",
+      "observedAt": "2026-12-16T01:03:48+00:00"
+    },
+    "桃園市-GL000570": {
+      "url": "https://law.tycg.gov.tw/LawContent.aspx?id=GL000570",
+      "format": "html",
+      "sha256": "285b7ddcaaac80aa4a06f763df1b60b7ffa7b70f7a1e3c9303c964eea385067d",
+      "hashScope": "downloaded-html-file",
+      "observedAt": "2026-12-16T01:03:48+00:00"
+    },
+    "桃園市-GL001010": {
+      "url": "https://law.tycg.gov.tw/LawContent.aspx?id=GL001010",
+      "format": "html",
+      "sha256": "8a20f1e8e90a517c9cc9177f656f039602b4267e5e2fbee79da9f1c98e695801",
+      "hashScope": "downloaded-html-file",
+      "observedAt": "2026-12-16T01:03:48+00:00"
+    },
+    "桃園市-GL002189": {
+      "url": "https://law.tycg.gov.tw/LawContent.aspx?id=GL002189",
+      "format": "html",
+      "sha256": "9f621eb8c1c6c9a752cda6ef2ebe79eeeda6310bef7a6a76ecde3482383073ad",
+      "hashScope": "downloaded-html-file",
+      "observedAt": "2026-12-16T01:03:48+00:00"
+    },
+    "桃園市-GL000487": {
+      "url": "https://law.tycg.gov.tw/LawContent.aspx?id=GL000487",
+      "format": "html",
+      "sha256": "3cdf2547ba0a8a5c3c306e49766fed67bf7ba7a2cca2c0fb586910d1fa01ac5d",
+      "hashScope": "downloaded-html-file",
+      "observedAt": "2026-12-16T01:03:48+00:00"
+    },
+    "桃園市-GL001846": {
+      "url": "https://law.tycg.gov.tw/LawContent.aspx?id=GL001846",
+      "format": "html",
+      "sha256": "898e76ce13316355af099077182a01a56ef12f8049dff59f3d189e4f863e0fb1",
+      "hashScope": "downloaded-html-file",
+      "observedAt": "2026-12-16T01:03:48+00:00"
+    },
+    "桃園市-GL002034": {
+      "url": "https://law.tycg.gov.tw/LawContent.aspx?id=GL002034",
+      "format": "html",
+      "sha256": "0820652b5e215a1b96869722c8d671740907dd027336ded3f372bfe96ffd7cec",
+      "hashScope": "downloaded-html-file",
+      "observedAt": "2026-12-16T01:03:48+00:00"
+    },
+    "桃園市-GL000528": {
+      "url": "https://law.tycg.gov.tw/LawContent.aspx?id=GL000528",
+      "format": "html",
+      "sha256": "7fc2082c8e3c5ab8bd398071204a43434aeb8dbbc0c1fb6560965c99e39d02cd",
+      "hashScope": "downloaded-html-file",
+      "observedAt": "2026-12-16T01:03:48+00:00"
+    },
+    "桃園市-GL000483": {
+      "url": "https://law.tycg.gov.tw/LawContent.aspx?id=GL000483",
+      "format": "html",
+      "sha256": "011ed09c1cfcae92e56fc4bf942ca72140760f6100c672a98d1c347bab6d9721",
+      "hashScope": "downloaded-html-file",
+      "observedAt": "2026-12-16T01:03:48+00:00"
+    },
+    "桃園市-GL002156": {
+      "url": "https://law.tycg.gov.tw/LawContent.aspx?id=GL002156",
+      "format": "html",
+      "sha256": "79af7bf07c05b694761b685f5fe96a6cbe2d87cc464fdebd56e6a1b006bda693",
+      "hashScope": "downloaded-html-file",
+      "observedAt": "2026-12-16T01:03:48+00:00"
+    },
+    "桃園市-GL000531": {
+      "url": "https://law.tycg.gov.tw/LawContent.aspx?id=GL000531",
+      "format": "html",
+      "sha256": "225bd2f4aea36d77d39779348ab6f9c7ae2cac3d66270eff6b491a96e2e93756",
+      "hashScope": "downloaded-html-file",
+      "observedAt": "2026-12-16T01:03:48+00:00"
+    },
+    "桃園市-GL001018": {
+      "url": "https://law.tycg.gov.tw/LawContent.aspx?id=GL001018",
+      "format": "html",
+      "sha256": "edd31c9c62907fa0c1897f0a4ee126bc3988d939ad279571580391c2efb856f8",
+      "hashScope": "downloaded-html-file",
+      "observedAt": "2026-12-16T01:03:48+00:00"
+    },
+    "桃園市-GL001569": {
+      "url": "https://law.tycg.gov.tw/LawContent.aspx?id=GL001569",
+      "format": "html",
+      "sha256": "cc2ca671cc6a71b33923eb027590886ef2cdb84a4e49df5ce86517af08f50d9a",
+      "hashScope": "downloaded-html-file",
+      "observedAt": "2026-12-16T01:03:48+00:00"
+    },
+    "桃園市-GL002073": {
+      "url": "https://law.tycg.gov.tw/LawContent.aspx?id=GL002073",
+      "format": "html",
+      "sha256": "1d03cf171edf888f5714f11ba8482ef36dc8df0872fd85fdd2b8cc24385b3d94",
+      "hashScope": "downloaded-html-file",
+      "observedAt": "2026-12-16T01:03:48+00:00"
+    },
+    "桃園市-GL000550": {
+      "url": "https://law.tycg.gov.tw/LawContent.aspx?id=GL000550",
+      "format": "html",
+      "sha256": "0714c8446cef447ac1a2932439591db076bb5fde7d335f58fca924633e2ef47a",
+      "hashScope": "downloaded-html-file",
+      "observedAt": "2026-12-16T01:03:48+00:00"
+    },
+    "桃園市-GL000740": {
+      "url": "https://law.tycg.gov.tw/LawContent.aspx?id=GL000740",
+      "format": "html",
+      "sha256": "8adcba6a2fb741c576d56a5323e2564f561b81b1832903de02bfe25bc927b72f",
+      "hashScope": "downloaded-html-file",
+      "observedAt": "2026-12-16T01:03:48+00:00"
+    },
+    "桃園市-GL002394": {
+      "url": "https://law.tycg.gov.tw/LawContent.aspx?id=GL002394",
+      "format": "html",
+      "sha256": "101d082383c481cc18bb1da9725d8ecb42740fa547257e2bb9ddc1f3bd800637",
+      "hashScope": "downloaded-html-file",
+      "observedAt": "2026-12-16T01:03:48+00:00"
+    },
+    "K0120001": {
+      "url": "https://law.moj.gov.tw/api/ch/law/xml",
+      "format": "xml",
+      "sha256": "211ed3454b9a02f63096ec177dc9c776c6cd7282dad494ceda27eb8ccae333ae",
+      "hashScope": "downloaded-xml-file",
+      "observedAt": "2026-11-24T03:02:49+00:00",
+      "snapshot": "2026/11/13 上午 12:00:00",
+      "schema": "moj-openapi-v1",
+      "archiveSha256": "6f994987dd832a6fa0b3c414bad96f91da2b34271a2e06c45744d7504d70ebf4",
+      "schemaSha256": "2f76231e5db02ca8af9a7da2b04b160974bb2624e7947f6adbd2281d7b898516",
+      "archiveMember": "ChLaw.xml",
+      "lawId": "K0120001",
+      "bulkKey": "CF"
+    },
+    "K0120005": {
+      "url": "https://law.moj.gov.tw/api/ch/order/xml",
+      "format": "xml",
+      "sha256": "807ec222918faf58f75d2b36abb0dea2dd98ddab6080c6c76dbb0855a6e9ec92",
+      "hashScope": "downloaded-xml-file",
+      "observedAt": "2026-11-24T03:03:27+00:00",
+      "snapshot": "2026/11/13 上午 12:00:00",
+      "schema": "moj-openapi-v1",
+      "archiveSha256": "2dad6bf2f0b6fb0ae28936849e5e9d147714ed4f59ebe3574af1ec27304183a0",
+      "schemaSha256": "2f76231e5db02ca8af9a7da2b04b160974bb2624e7947f6adbd2281d7b898516",
+      "archiveMember": "ChOrder.xml",
+      "lawId": "K0120005",
+      "bulkKey": "CM"
+    },
+    "K0120007": {
+      "url": "https://law.moj.gov.tw/api/ch/order/xml",
+      "format": "xml",
+      "sha256": "807ec222918faf58f75d2b36abb0dea2dd98ddab6080c6c76dbb0855a6e9ec92",
+      "hashScope": "downloaded-xml-file",
+      "observedAt": "2026-11-24T03:03:27+00:00",
+      "snapshot": "2026/11/13 上午 12:00:00",
+      "schema": "moj-openapi-v1",
+      "archiveSha256": "2dad6bf2f0b6fb0ae28936849e5e9d147714ed4f59ebe3574af1ec27304183a0",
+      "schemaSha256": "2f76231e5db02ca8af9a7da2b04b160974bb2624e7947f6adbd2281d7b898516",
+      "archiveMember": "ChOrder.xml",
+      "lawId": "K0120007",
+      "bulkKey": "CM"
+    },
+    "桃園市-urdb-1057523": {
+      "url": "https://ws.tycg.gov.tw/Download.ashx?u=LzAwMS9VcGxvYWQvMTM5L3JlbGZpbGUvMTQzODEvMTA1NzUyMy85OGNjYWVkMy1jMjQyLTRiMGItOTM3NC01NzFlNWU5YWU4OTIucGRm&n=5qGD5ZyS5biC76im5biC6KiI55Wr5Zyf5Zyw6K6K76SB6LKg5pOU5Zue6aWL5a%2bp6K2w5Y6f5YmHLnBkZg%3d%3d",
+      "sourcePage": "https://urdb.tycg.gov.tw/News_Content.aspx?n=10783&s=1057523",
+      "listPage": "https://urdb.tycg.gov.tw/News.aspx?n=10783&sms=14381",
+      "format": "pdf",
+      "file": "data/formal-sources/tycg-urban/1057523.pdf",
+      "sha256": "618aa24901177ea37a505f348319452e05c24d578dc868ea400decd79ffc589a",
+      "hashScope": "downloaded-pdf-file",
+      "observedAt": "2026-12-16T01:07:00+00:00",
+      "fetchedBy": "Taiwan connection (urdb.tycg.gov.tw refuses foreign hosts)",
+      "textMethod": "PDF 文字層（pdftotext -layout）；依「一、」分點，換行接回，款目另起一行；表格依原檔逐列整理並比對每格文字。"
+    },
+    "桃園市-urdb-1598013": {
+      "url": "https://ws.tycg.gov.tw/Download.ashx?u=LzAwMS9VcGxvYWQvMTM5L3JlbGZpbGUvMTQzODEvMTU5ODAxMy9lODhlYTU1MC0zMjJjLTQ1MmQtYTJjYS1mZTJmNWFkOTRkYjMucGRm&n=MTE0MTAyMeaxuuitsOS%2fruato%2bahg%2bWckuW4gumDveW4guioiOeVq%2bWul%2baVmeWwiOeUqOWNgOaqouiojuiuiuabtOWvqeitsOWOn%2bWJhy5wZGY%3d",
+      "sourcePage": "https://urdb.tycg.gov.tw/News_Content.aspx?n=10783&s=1598013",
+      "listPage": "https://urdb.tycg.gov.tw/News.aspx?n=10783&sms=14381",
+      "format": "pdf",
+      "file": "data/formal-sources/tycg-urban/1598013.pdf",
+      "sha256": "96c9680340d3b0d87790e228ecaf1df792cf500d2aec695354d61284ad92adce",
+      "hashScope": "downloaded-pdf-file",
+      "observedAt": "2026-12-16T01:07:00+00:00",
+      "fetchedBy": "Taiwan connection (urdb.tycg.gov.tw refuses foreign hosts)",
+      "textMethod": "PDF 文字層（pdftotext -layout）；依「一、」分點，換行接回，款目另起一行；表格依原檔逐列整理並比對每格文字。"
+    },
+    "桃園市-urdb-1057507": {
+      "url": "https://ws.tycg.gov.tw/Download.ashx?u=LzAwMS9VcGxvYWQvMTM5L1JlbEZpbGUvMTQzODEvMTA1NzUwNy%2fmoYPlnJLluILpg73luILoqIjnlavlt6Xmpa3ljYDorormm7Topo%2fnr4QucGRm&n=5qGD5ZyS5biC6YO95biC6KiI55Wr5bel5qWt5Y2A6K6K5pu06KaP56%2bELnBkZg%3d%3d",
+      "sourcePage": "https://urdb.tycg.gov.tw/News_Content.aspx?n=10783&s=1057507",
+      "listPage": "https://urdb.tycg.gov.tw/News.aspx?n=10783&sms=14381",
+      "format": "pdf",
+      "file": "data/formal-sources/tycg-urban/1057507.pdf",
+      "sha256": "4329261b3a700997cd04135556b7b7bd613eac33bd872120547b212b1f20109e",
+      "hashScope": "downloaded-pdf-file",
+      "observedAt": "2026-12-16T01:07:00+00:00",
+      "fetchedBy": "Taiwan connection (urdb.tycg.gov.tw refuses foreign hosts)",
+      "textMethod": "PDF 文字層（pdftotext -layout）；依「一、」分點，換行接回，款目另起一行；表格依原檔逐列整理並比對每格文字。"
+    },
+    "桃園市-urdb-1057515": {
+      "url": "https://ws.tycg.gov.tw/Download.ashx?u=LzAwMS9VcGxvYWQvMTM5L1JlbEZpbGUvMTQzODEvMTA1NzUxNS%2fmoYPlnJLluILpg73luILoqIjnlavlt6Xmpa3ljYDorormm7TngrrphqvnmYLlsIjnlKjljYDlr6norbDljp%2fliYco5a6a56i%2fKS5wZGY%3d&n=5qGD5ZyS5biC6YO95biC6KiI55Wr5bel5qWt5Y2A6K6K5pu054K66Yar55mC5bCI55So5Y2A5a%2bp6K2w5Y6f5YmHKOWumueovykucGRm",
+      "sourcePage": "https://urdb.tycg.gov.tw/News_Content.aspx?n=10783&s=1057515",
+      "listPage": "https://urdb.tycg.gov.tw/News.aspx?n=10783&sms=14381",
+      "format": "pdf",
+      "file": "data/formal-sources/tycg-urban/1057515.pdf",
+      "sha256": "b3ba3bf4313596973e1186d76c659ad2b0f7e5e2dc4d88c9daa6b118c6f20e76",
+      "hashScope": "downloaded-pdf-file",
+      "observedAt": "2026-12-16T01:07:00+00:00",
+      "fetchedBy": "Taiwan connection (urdb.tycg.gov.tw refuses foreign hosts)",
+      "textMethod": "PDF 文字層（pdftotext -layout）；依「一、」分點，換行接回，款目另起一行；表格依原檔逐列整理並比對每格文字。"
+    },
+    "桃園市-urdb-1463723": {
+      "url": "https://ws.tycg.gov.tw/Download.ashx?u=LzAwMS9VcGxvYWQvMTM5L3JlbGZpbGUvMTQzODEvMTQ2MzcyMy9hOTBkYTVlOC03MmJlLTQzN2MtYjJiOC1lYTVmMGM1OTc3NWUucGRm&n=MTE0MDMyOOahg%2bWckuW4gumDveW4guioiOeVq%2bahiOS7tuWvqeitsOS6i%2bmgheiZleeQhuWOn%2bWJhy5wZGY%3d",
+      "sourcePage": "https://urdb.tycg.gov.tw/News_Content.aspx?n=10783&s=1463723",
+      "listPage": "https://urdb.tycg.gov.tw/News.aspx?n=10783&sms=14381",
+      "format": "pdf",
+      "file": "data/formal-sources/tycg-urban/1463723.pdf",
+      "sha256": "128b6571d3fc5fee25400d5be6a4a0d67d347a59224f5dde56e8253cae1a2f21",
+      "hashScope": "downloaded-pdf-file",
+      "observedAt": "2026-12-16T01:07:00+00:00",
+      "fetchedBy": "Taiwan connection (urdb.tycg.gov.tw refuses foreign hosts)",
+      "textMethod": "PDF 文字層（pdftotext -layout）；依「一、」分點，換行接回，款目另起一行；表格依原檔逐列整理並比對每格文字。"
+    },
+    "桃園市-GL002433": {
+      "url": "https://law.tycg.gov.tw/LawContent.aspx?id=GL002433",
+      "format": "html",
+      "sha256": "16553bac6612f06dcd7e5c17cc02031a64cf3456679548299b3bc0b99d2fabf2",
+      "hashScope": "downloaded-html-file",
+      "observedAt": "2026-12-16T01:55:54+00:00"
+    },
+    "桃園市-GL002223": {
+      "url": "https://law.tycg.gov.tw/LawContent.aspx?id=GL002223",
+      "format": "html",
+      "sha256": "bf4a2e5230f00db461db520b952472ff20b288814bcba28862a1beab2b11284d",
+      "hashScope": "downloaded-html-file",
+      "observedAt": "2026-12-16T01:55:54+00:00"
+    },
+    "桃園市-GL000625": {
+      "url": "https://law.tycg.gov.tw/LawContent.aspx?id=GL000625",
+      "format": "html",
+      "sha256": "885890fb411842ddbc7d61976b030ff69dbb2f9bbcdfe71a472da094a6e443e3",
+      "hashScope": "downloaded-html-file",
+      "observedAt": "2026-12-16T01:55:54+00:00"
+    },
+    "桃園市-GL000314": {
+      "url": "https://law.tycg.gov.tw/LawContent.aspx?id=GL000314",
+      "format": "html",
+      "sha256": "b560be09545d6894a7ad5fc8cb4efde9c3f578599bb86785cca8759f35da91e6",
+      "hashScope": "downloaded-html-file",
+      "observedAt": "2026-12-16T01:55:54+00:00"
+    },
+    "桃園市-GL002390": {
+      "url": "https://law.tycg.gov.tw/LawContent.aspx?id=GL002390",
+      "format": "html",
+      "sha256": "7be28edd6ffb7329e981182771eb1299f148ca04274c9e8cacacbb3308a040d8",
+      "hashScope": "downloaded-html-file",
+      "observedAt": "2026-12-16T01:55:54+00:00"
     }
   }
 }

@@ -1,0 +1,63 @@
+{
+ "id": "yangmei-sanlong",
+ "area": "楊梅都市計畫",
+ "unit": "楊梅都市計畫（三龍新村、金門新村及鄰近地區）細部計畫 土地使用分區管制要點",
+ "scope": "三龍新村、金門新村及鄰近地區細部計畫範圍。",
+ "method": "以 2006-10-12 公告的完整土管要點為底；條文取自原檔文字層，OCR 頁未逐字核對（標 ocr 的數字請開原檔確認）。數字表（zones）由條文自動擷取後人工檢查，可能不完整，沒列到的分區請讀條文；退縮等規定以條文為準。",
+ "checked": "2026-12-15",
+ "base": {
+  "id": "PF000005000060",
+  "points": 13,
+  "ocrChecked": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "style": "di",
+  "ocrNumbersChecked": [
+   7,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13
+  ]
+ },
+ "zones": [
+  {
+   "zone": "住宅區",
+   "coverage": 50,
+   "floorArea": 200,
+   "point": "2"
+  },
+  {
+   "zone": "機關用地及社教用地",
+   "coverage": 50,
+   "floorArea": 250,
+   "point": "3"
+  },
+  {
+   "zone": "公園用地",
+   "coverage": 10,
+   "floorArea": 20,
+   "point": "5"
+  },
+  {
+   "zone": "停車場用地",
+   "coverageByUse": {
+    "平面使用": 10,
+    "立體使用": 80
+   },
+   "floorArea": 320,
+   "point": "4"
+  }
+ ],
+ "setbacks": [],
+ "overlays": [],
+ "related": [],
+ "needsReview": []
+}

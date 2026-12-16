@@ -93,7 +93,41 @@ data/structured-tables/<id>.json 是人工對照官方原文整理的大表，�
 - change-of-use-subordinate：同辦法附表五主從用途關係表。rows {subordinate 從屬用途, main 主用途, value ○△╳}。
 - taoyuan-urban-zoning-coverage／taoyuan-public-facility-coverage：都市計畫法桃園市施行細則附表一（第 35 條，土地使用分區）與第四十四條附表二（公共設施用地）的建蔽率、容積率。每分區一列：zone、coverageText／floorAreaText（原文）、coverage／floorArea（上限 %，原文有但書或另訂時為 null）、coverageBase／floorAreaBase（「百分之 N，但…」的 N）、coverageByUse／floorAreaByUse（依用途分列，如停車場平面／立體、學校國中以下／高中（職）／大專以上）。都市計畫書或土管要點另有較嚴格規定者從其規定。
 - nonurban-permitted-uses：非都市土地使用管制規則附表一。一個細目一列：landuseNo、landuse、item（容許使用項目）、free（免經申請許可使用細目）、permit（需經許可使用細目）、condition（附帶條件原文）、sameAs（原表寫「同○○用地」時照錄）、pages（原檔頁碼）。
+- taoyuan-urban-zoning-coverage／taoyuan-public-facility-coverage 另有 history：106 年 6 月 16 日至 108 年 1 月 18 日的舊版附表（官方歷史法規頁的附件、sha256、與現行的差異）。附表一自 106 年起未變；附表二舊版沒有體育場用地。
+- use-groups：建築物使用類組及變更使用辦法附表一。每組別一列：category、categoryName、categoryDefinition、group（A-1…I）、definition。
+- use-group-examples：同辦法附表二（使用項目舉例）。每項一列：group、no、item（原文）、condition（「樓地板面積在五百平方公尺以上之下列場所」等前提，沒有時為 null）、places（依頓號拆開的場所名稱，括號說明照錄）。表列只是舉例。
+- taoyuan-zoning-uses：都市計畫法桃園市施行細則各使用分區的使用限制。每條一列：zone、article、mode（banned 不得為下列使用、allowedOnly 以下列使用為限、approval 經核准得為下列使用、prohibitedActs 禁止行為、allowed 得為下列使用）、intro（前言原文）、以 mode 為名的款目清單 [{ref, text, subs}]、exception（前言但書）、moreParagraphs（第二項以下原文）、conditional [{item, condition, article}]（各款目但書與另條例外，如第十五條大型商場及飲食店）。
+- fire-place-classes：各類場所消防安全設備設置標準第十二條。每目一列：class（甲、乙、丙、丁、戊類）、ref（第十二條第N款第M目）、item、places。
+- fire-equipment-places：同標準第十四條至第三十條之一，應設置各種消防安全設備的場所。每條一列：equipment、article、intro、places [{ref, text, subs, classes}]、conditional、moreParagraphs；classes 是該款引用的第十二條類別與目（如「甲類第6目」），自動擷取，以原文為準。第十八條為表格，未收。
+多條文的表在 source.articles 列出其他來源條文與 sha256，任一條文變動都會標 stale。
 每張表的 source 記取材的條文或附件（kind、article 或 title／url）與當時原文的 sha256；表格在附件時另記 source.table。建置時比對現行條文或附件的 sha256，不符就在發布的檔與 manifest 標 stale: true、sourceCheck 列出比對結果：表示原文已變、整理可能過時，請改讀官方原文並更新整理。
+
+## 土管要點整編（桃園市）
+public/data/landuse.json 收的是每一次公告，本身不判斷哪份現行。整編把一個計畫單位（一個細部計畫或主要計畫的土地使用分區管制要點）整理成現行版：data/landuse-units/<id>.json 是人工設定（以哪份完整公告為底、前一版是哪份、其他公告和它的關係、OCR 修正、數字表、待確認），scripts/build-landuse-units.py 從 landuse.json 的頁面文字切點、套設定，寫到 public/data/landuse-units/<id>.json 與 index.json。單元清單見 public/data/landuse-units/index.json。
+- base：底稿公告 {id, date, docNo, title, url, sourceSha256}；points：每一點 {no, chapter, text, pages, source, ocr, ocrChecked, corrections, changedInBase, previous, replaces, table}。text 取自原檔文字層，不重打；OCR 頁的點 ocrChecked=true 表示已逐字對照原檔圖面；ocrNumbersChecked=true 表示其中的數字（建蔽率、容積率、距離、面積、數量）已對照原檔圖面，文字沒有逐字核對（設定檔 base.ocrNumbersChecked 列點號）。omittedPages：該點跨過、但內容不在 text 裡的頁，要開原檔看——有文字層的點遇到掃描的圖面頁（OCR 大多不是整行文字），圖面的 OCR 不收；設定檔 cuts 截掉附圖或附錄時用 pages 指定剩下的頁。changedInBase=true 是這次公告與前一版（previous.source）比對有改的點，previous.text 是前一版文字，沒有 previous 表示新增。table 標示該點含表格（文字層排版會打散，數字以 zones 為準）。
+- zones：{zone, coverage, floorArea（上限 %）, coverageByUse, rule, point, publicFacility, sameAs}；setbacks：{condition, distance（公尺）, rule, point}；overlays：增額容積、容積調派、最小開發規模等疊加規定；related：同計畫區其他公告與關係（沿革、已併入、前一版、主要計畫另有規定、另有細部計畫）；needsReview：整理時發現要再確認的地方（如主要計畫與細部計畫數字不一致、附圖範圍）。supersededBy：整個計畫區已併入另一個計畫、由另一個整編的條文管制時，填那個整編的 id（例如 yangmei-ic → yangmei-detail），本整編只當沿革；index 也帶這個欄位。含表格的點（tables）比對前後版時把字當成一袋：數字相同、一版的字都在另一版裡、多出的只是重複出現的字（表頭重複），算沒有修改；少了或多了一個詞仍算修改。
+- public/data/landuse-units/areas.json：每個計畫區的整編涵蓋情形 {units, documents, claimed, pending:[{id, date, title, reason}]}；pending 是還沒有整編單元交代的公告與原因（文字層亂碼、對照表格式、早期掃描 OCR 品質不足、沒有土管條文、尚未整編）。人工判定的原因寫在 data/landuse-units-pending.json。
+- OCR 頁的點沒有逐字核對時 ocrChecked 為空，從這些點擷取的數字在 zones 標 ocr: true，引用前請開原檔；index 的 ocrUnchecked 是這類點數，ocrNumbersUnchecked 是數字也還沒核對的點數。「(一)」點號最多縮排六個空白（有的文字層把「(十一)」縮得比「(十)」深）。base.style 標示點號格式（cn「一、」、cn-wide 縮排較深的「一、」、paren「(一)」、arabic「1.」、di 只認「第N點」）。
+- manifest.landuseUnits（scripts/landuse-units.mjs）列出每個單元的 url、sha256、base、ocrUnchecked、stale、baseChanged、newerDocs，以及 areas（每區的單元與待整編公告數）。每次建置比對目前的 landuse.json：底稿公告文字變了（baseChanged），或整編建置之後 landuse.json 新增了同計畫區、日期比底稿新的公告（newerDocs；areas.json 的 seen 記錄建置當時已看過的公告），就標 stale: true——表示整編可能過時，請先讀較新的公告。只在 public/data/manifest.json，不進 App 內建 manifest 與離線包。
+- 對照表格式的公告（只有「原條文／修正條文／說明」對照表）：scripts/extract-landuse-column.py 從原檔 PDF（sha256 須與 landuse.json 相同）讀出修正後那一欄，寫到 data/landuse-units/columns/<id>.json {id, sha256, column, fill, label, pages:[{n, ocr, box, text, keptFromOriginal}]}。有文字層的頁依表格線切欄讀文字；掃描頁依表格線逐格切圖交 PaddleOCR。加 --fill 時逐格讀，修正欄寫「維持原條文」的格子改取同列原條文欄（keptFromOriginal 記筆數）；同一點跨列或跨頁、只在第一格寫「維持原條文」時，之後修正欄空白的列也取原條文欄，直到出現新的點號或修正文字，寫「刪除」與表頭列不收。設定裡 base.column: true 就用這個檔切點；previous.column 可指定另一個檔（例如較新對照表的「原條文」欄當前一版）；previous.map {新點號: 舊點號或 null} 指定對照表上的對應，避免把新增的點誤配到文字相近的舊點。base.style 另有 da（「壹、貳、」）。
+- 計畫書當底稿：有些公告市府只放都市計畫書（PF000002）、沒有土管要點檔，landuse.json 收不到。scripts/extract-plan-book-pages.py 把計畫書裡的土管要點頁存成 data/landuse-units/books/<書號>.json（格式同 landuse.json 的一筆，另有 source: plan-book、pageRange），build-landuse-units.py 把它當成一般公告，可做 base、previous、amendments 或 related；計畫書裡是對照表的，同樣用 scripts/extract-landuse-column.py 讀「變更後條文」欄（例如大溪埔頂 111 年社福用地案）；文字層編碼錯亂（多半不是中文字）的頁會自動改用 OCR（例如小烏來 111 年第一階段）；整編的 base 會標 planBook: true 與 pageRange。laterPlans：之後的計畫書已人工比對過土管要點的，記 {book, date, docNo, title, url, pages, sameAsBase, note}（例如高鐵特定區 115 年第二次通盤檢討，土管與底稿相同）。
+- amendments：之後的部分修訂 [{id, points:[{no, text, pages}]}]，取代或新增該點（point 的 source 是修訂公告、replaces 是被取代的版本）。
+- 整編只是方便閱讀：個案仍以原公告書圖與主管機關認定為準；基地屬於哪個細部計畫要查都市計畫圖或土地使用分區證明。
+
+## 都委會審議原則（桃園市）
+桃園市都市計畫委員會訂的審議原則不在桃園市法規網，而是公告在都發局都市計畫科「法規」頁（urdb.tycg.gov.tw/News.aspx?n=10783&sms=14381）的 PDF。scripts/import-tycg-urban-rules.py 讀 data/formal-sources/tycg-urban/<頁面 s 參數>.pdf（臺灣網路下載後原檔保存，sha256 記在 provenance），寫成 data/tycg-urban-rules-laws.json，併入 laws.json 與目錄，每週同步照原樣保留（sync-laws.py 的獨立來源清單）。
+- id 為 桃園市-urdb-<s>，kind「地方規定」，url 是都發局公告頁，attachments 第一個是原檔 PDF（附件全文另有逐頁文字）。
+- 收錄：土地變更負擔回饋審議原則（112.12.25 第 85 次）、宗教專用區檢討變更審議原則（114.10.21 修正）、工業區變更規範、工業區變更為醫療專用區回饋原則（106.6.2 第 15 次）、案件審議事項處理原則（114.03.28 第 94 次）。
+- 文字取自 PDF 文字層（相容漢字轉回一般碼位），依「一、」分點，款目另起一行；表格（回饋比例表、目的事業主管機關表、案件審議事項處理原則表 1、表 2）依原檔逐列整理成「A → B：比例」等一行一列，並逐格比對原檔文字。流程圖與附圖不轉文字。
+- 這些是都委會的審議原則，不是法規命令；個案回饋比例與方式以都市計畫書、都委會決議為準。都發局網站拒絕國外連線，有新版時要從臺灣下載原檔、更新 import 程式的頁面參數後重跑。
+
+## 都市設計準則（桃園市）
+都市設計準則（或都市設計管制要點、管制準則）寫在各案的都市計畫書（urplanning.tycg.gov.tw 的 PF000002 檔），不在土管要點檔裡。data/urban-design/<id>.json 是人工設定：哪一份計畫書（book、sha256）、第幾頁到第幾頁（pages）、名稱（name）、原書標題（heading）、適用範圍（scope）、對應的土管整編單元（units）、取代哪一筆（supersedes）。scripts/sync-urban-design.py 下載該計畫書、核對 sha256（市府換檔就停下，要重看頁碼），逐頁取文字層，沒有文字層的頁用 PaddleOCR（ocr: true，圖面頁只留圖說並標 figure: true，空白頁不收），寫到 public/data/urban-design/<id>.json 與 index.json。
+- 每筆：{id, area, name, heading, scope, note, units, supersedes, plan:{caseId, area, title, kind, type, docNo, date, book, url, sha256}, pages:[{n（計畫書 PDF 頁碼）, text, ocr, figure}], ocrChecked, corrections}。
+- 都市設計準則設定檔的 endBefore：章節在最後一頁中段結束時，從這段文字起的下一節不收（例如林口工五第 39 頁的「五、回饋計畫」）。
+- manifest.urbanDesign（scripts/urban-design.mjs）列出每筆的 url、sha256、計畫、頁碼、units、ocrPages，被較新一筆取代的標 supersededBy。只在 public/data/manifest.json，不進 App 內建 manifest 與離線包。
+- 本庫不判斷哪份是現行版本；同一計畫區之後可能有新的計畫書。掃描的計畫書（約一半）沒有文字層，還沒逐份 OCR，收錄以有文字層、能定位章節的為主。
+- 找章節的工具：scripts/scan-plan-books.py 與 .github/workflows/plan-books.yml 讀全部計畫書的文字層（只放 artifact，不 commit）。掃描版計畫書另用 --ocr data/plan-book-scans.json（{書號: 掃描或字型錯亂的頁}）以 Tesseract 粗讀，只用來找標題；比對標題前先做 NFKC（文字層常用相容字元，「都」「市」等字不是一般碼位）。
 
 ## 法規附件全文
 scripts/sync-attachments.py 下載每部法規列出的官方附件（附表、附件、圖例、書表、總說明），轉成逐頁文字，寫到 public/data/attachments/<法規 ID>.json（網址 /data/attachments/<URL 編碼的檔名>），總表 index.json。manifest.attachments 列出每部法規附件檔的 url、sha256、附件數、有文字的附件數、缺檔數、OCR 頁數、人工整理數；只在 public/data/manifest.json，不進 App 內建 manifest 與離線包。

@@ -1,0 +1,47 @@
+name: Read Taoyuan plan books
+# One-off, manual: read the text layer of every 都市計畫書 (PF000002*.pdf, about 17 GB) on
+# urplanning.tycg.gov.tw in parallel shards and keep only the text, as artifacts, for locating
+# 都市設計準則 chapters (scripts/scan-plan-books.py); with ocr, Tesseract on the scanned books instead.
+# Nothing is committed.
+on:
+  workflow_dispatch:
+    inputs:
+      shards:
+        description: Parallel download jobs
+        default: '20'
+      ocr:
+        description: OCR the scanned books listed in data/plan-book-scans.json instead of reading text layers
+        type: boolean
+        default: false
+permissions:
+  contents: read
+jobs:
+  plan:
+    runs-on: ubuntu-24.04
+    outputs:
+      shards: ${{ steps.plan.outputs.shards }}
+    steps:
+      - id: plan
+        run: python3 -c "import json;n=int('${{ inputs.shards }}');print('shards='+json.dumps(list(range(n))))" >> "$GITHUB_OUTPUT"
+  read:
+    needs: plan
+    runs-on: ubuntu-24.04
+    timeout-minutes: 350
+    strategy:
+      fail-fast: false
+      matrix:
+        shard: ${{ fromJSON(needs.plan.outputs.shards) }}
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+      - uses: actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1 # v6
+        with:
+          python-version: '3.12'
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq --no-install-recommends poppler-utils ${{ inputs.ocr && 'tesseract-ocr tesseract-ocr-chi-tra' || '' }}
+      - run: python -m pip install -r requirements.txt
+      - run: python scripts/scan-plan-books.py --shards ${{ inputs.shards }} --shard ${{ matrix.shard }} --sizes data/plan-book-sizes.json --out books-${{ matrix.shard }}.jsonl.gz ${{ inputs.ocr && '--ocr data/plan-book-scans.json' || '' }}
+      - if: always()
+        uses: actions/upload-artifact@b7c566a772e6b6bfb58ed0dc250532a479d7789f # v6
+        with:
+          name: plan-books-${{ matrix.shard }}
+          path: books-${{ matrix.shard }}.jsonl.gz
+          retention-days: 7

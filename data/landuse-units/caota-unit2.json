@@ -1,0 +1,72 @@
+{
+ "id": "caota-unit2",
+ "area": "觀音(草漯地區)都市計畫",
+ "unit": "觀音（草漯地區）都市計畫（第二次通盤檢討）（第二階段重劃地區第二區整體開發單元）土地使用分區管制要點",
+ "scope": "第二階段重劃地區第二區整體開發單元範圍。",
+ "method": "以 2009-07-07 公告的完整土管要點為底；條文取自原檔文字層，OCR 頁未逐字核對（標 ocr 的數字請開原檔確認）。數字表（zones）由條文自動擷取後人工檢查，可能不完整，沒列到的分區請讀條文；退縮等規定以條文為準。",
+ "checked": "2026-12-15",
+ "base": {
+  "id": "PF000005000345",
+  "points": 12,
+  "ocrChecked": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10
+  ],
+  "style": "di",
+  "ocrNumbersChecked": [
+   11,
+   12
+  ]
+ },
+ "zones": [
+  {
+   "zone": "第二種住宅區",
+   "coverage": 50,
+   "floorArea": 180,
+   "point": "2"
+  },
+  {
+   "zone": "第二種商業區",
+   "coverage": 80,
+   "floorArea": 240,
+   "point": "3"
+  },
+  {
+   "zone": "學校用地（高中職以下）",
+   "coverage": 50,
+   "floorArea": 200,
+   "point": "4"
+  },
+  {
+   "zone": "零售市場用地",
+   "coverage": 60,
+   "floorArea": 240,
+   "point": "5"
+  },
+  {
+   "zone": "機關用地",
+   "coverage": 50,
+   "floorArea": 250,
+   "point": "6"
+  },
+  {
+   "zone": "學校用地（國中以下）",
+   "coverage": 50,
+   "floorArea": 150,
+   "point": "4",
+   "ocr": false
+  }
+ ],
+ "setbacks": [],
+ "overlays": [],
+ "related": [],
+ "needsReview": []
+}

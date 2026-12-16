@@ -1,0 +1,348 @@
+{
+ "id": "linkou-main",
+ "area": "林口特定區計畫",
+ "unit": "林口特定區計畫 土地使用分區管制要點（桃園市、新北市共用）",
+ "scope": "林口特定區計畫全區（桃園市龜山、蘆竹部分與新北市部分）；各細部計畫或個案變更另有規定者依其規定（第二點）。",
+ "method": "以 2026-11-25 公告的完整土管要點為底，逐點比對前一版（2025-08-20）標出本次修改；條文取自原檔文字層。數字表（zones）由條文自動擷取後人工檢查，可能不完整，沒列到的分區請讀條文；退縮等規定以條文為準。",
+ "checked": "2026-12-15",
+ "base": {
+  "id": "PF000005000529",
+  "points": 65,
+  "ocrChecked": [],
+  "lastPage": 35,
+  "previous": {
+   "id": "PF000005000497"
+  },
+  "ocrNumbersChecked": [
+   65
+  ]
+ },
+ "tables": {
+  "13": "本點含表格，原檔文字層排版已打散；數字見 zones。",
+  "17": "本點含表格，原檔文字層排版已打散；數字見 zones。",
+  "21": "本點含表格，原檔文字層排版已打散；數字見 zones。",
+  "23": "本點含表格，原檔文字層排版已打散；數字見 zones。",
+  "31": "本點含表格，原檔文字層排版已打散；數字見 zones。",
+  "34": "本點含表格，原檔文字層排版已打散；數字見 zones。",
+  "44": "本點含表格，原檔文字層排版已打散；數字見 zones。"
+ },
+ "zones": [
+  {
+   "zone": "第一種住宅區",
+   "coverage": 40,
+   "floorArea": 120,
+   "point": "13"
+  },
+  {
+   "zone": "第二種住宅區",
+   "coverage": 50,
+   "floorArea": 150,
+   "point": "13"
+  },
+  {
+   "zone": "中心商業區",
+   "coverage": 70,
+   "floorArea": 500,
+   "point": "17"
+  },
+  {
+   "zone": "鄰里商業區",
+   "coverage": 70,
+   "floorArea": 280,
+   "point": "17"
+  },
+  {
+   "zone": "第一種產業專用區",
+   "coverage": 60,
+   "floorArea": 210,
+   "point": "21"
+  },
+  {
+   "zone": "第二種產業專用區",
+   "coverage": 70,
+   "floorArea": 420,
+   "point": "21"
+  },
+  {
+   "zone": "第二種產業專用區",
+   "coverage": 60,
+   "floorArea": 360,
+   "point": "21"
+  },
+  {
+   "zone": "第四種產業專用區",
+   "coverage": 60,
+   "floorArea": 210,
+   "point": "21"
+  },
+  {
+   "zone": "第六種產業專用區",
+   "coverage": 60,
+   "floorArea": 300,
+   "point": "21"
+  },
+  {
+   "zone": "文教區（特）",
+   "coverage": 50,
+   "floorArea": 250,
+   "point": "23"
+  },
+  {
+   "zone": "文教區（供私立聖心小學使用）",
+   "coverage": 40,
+   "floorArea": 160,
+   "point": "23"
+  },
+  {
+   "zone": "文教區（供私立聖心女子高中使用）",
+   "coverage": 40,
+   "floorArea": 200,
+   "point": "23"
+  },
+  {
+   "zone": "文教區（供私立徐匯高中使用）",
+   "coverage": 40,
+   "floorArea": 200,
+   "point": "23"
+  },
+  {
+   "zone": "文教區（供私立醒吾高中使用）",
+   "coverage": 40,
+   "floorArea": 200,
+   "point": "23"
+  },
+  {
+   "zone": "文教區（供私立醒吾科技大學使用）",
+   "coverage": 40,
+   "floorArea": 200,
+   "point": "23"
+  },
+  {
+   "zone": "文教區（供私立黎明技術學院使用）",
+   "coverage": 40,
+   "floorArea": 200,
+   "point": "23"
+  },
+  {
+   "zone": "海濱遊憩區",
+   "coverage": 5,
+   "floorArea": 15,
+   "point": "25"
+  },
+  {
+   "zone": "古蹟保存區、保存區、宗教專用區、宗教專用區(附)",
+   "coverage": 40,
+   "floorArea": 120,
+   "point": "28"
+  },
+  {
+   "zone": "安養中心專用區",
+   "coverage": 40,
+   "floorArea": 160,
+   "point": "29"
+  },
+  {
+   "zone": "第一種醫療專用區",
+   "coverage": 50,
+   "floorArea": 200,
+   "point": "31"
+  },
+  {
+   "zone": "第三種醫療專用區",
+   "coverage": 50,
+   "floorArea": 300,
+   "point": "31"
+  },
+  {
+   "zone": "第四種醫療專用區",
+   "coverage": 40,
+   "floorArea": 160,
+   "point": "31"
+  },
+  {
+   "zone": "第五種醫療專用區",
+   "coverage": 50,
+   "floorArea": 150,
+   "point": "31"
+  },
+  {
+   "zone": "第六種醫療專用區",
+   "coverage": 40,
+   "floorArea": 160,
+   "point": "31"
+  },
+  {
+   "zone": "醫療專用區（供幼兒園使用）",
+   "coverage": 40,
+   "floorArea": 160,
+   "point": "31"
+  },
+  {
+   "zone": "戶外復健訓練專用區",
+   "coverage": 5,
+   "floorArea": 10,
+   "point": "32"
+  },
+  {
+   "zone": "第一種電磁波專用區",
+   "coverage": 40,
+   "floorArea": 100,
+   "point": "34"
+  },
+  {
+   "zone": "第二種電磁波專用區",
+   "coverage": 40,
+   "floorArea": 100,
+   "point": "34"
+  },
+  {
+   "zone": "養生文化專用區",
+   "coverage": 50,
+   "floorArea": 150,
+   "point": "35"
+  },
+  {
+   "zone": "加油站專用區",
+   "coverage": 40,
+   "floorArea": 120,
+   "point": "36"
+  },
+  {
+   "zone": "捷運車站專用區",
+   "coverage": 70,
+   "floorArea": 280,
+   "point": "37"
+  },
+  {
+   "zone": "自來水事業專用區",
+   "coverage": 50,
+   "floorArea": 250,
+   "point": "40"
+  },
+  {
+   "zone": "自來水事業專用區（特）",
+   "coverage": 50,
+   "floorArea": 150,
+   "point": "41"
+  },
+  {
+   "zone": "機關用地",
+   "coverage": 50,
+   "floorArea": 250,
+   "point": "42"
+  },
+  {
+   "zone": "國中以下",
+   "coverage": 40,
+   "floorArea": 160,
+   "point": "44"
+  },
+  {
+   "zone": "高（中）職",
+   "coverage": 40,
+   "floorArea": 200,
+   "point": "44"
+  },
+  {
+   "zone": "專科以上",
+   "coverage": 40,
+   "floorArea": 200,
+   "point": "44"
+  },
+  {
+   "zone": "社會福利用地",
+   "coverage": 50,
+   "floorArea": 250,
+   "point": "45"
+  },
+  {
+   "zone": "社會福利設施用地（特）",
+   "coverage": 60,
+   "floorArea": 300,
+   "point": "46"
+  },
+  {
+   "zone": "市場用地",
+   "coverage": 60,
+   "floorArea": 240,
+   "point": "48"
+  },
+  {
+   "zone": "自來水事業用地",
+   "coverage": 50,
+   "floorArea": 250,
+   "point": "49"
+  },
+  {
+   "zone": "變電所用地",
+   "coverage": 50,
+   "floorArea": 250,
+   "point": "52"
+  },
+  {
+   "zone": "旅遊服務設施用地",
+   "coverage": 20,
+   "floorArea": 60,
+   "point": "53"
+  }
+ ],
+ "setbacks": [],
+ "overlays": [],
+ "related": [
+  {
+   "id": "PF000005000497",
+   "relation": "前一版",
+   "note": "114 年 8 月增修訂機場捷運 A8 站增額容積規定的完整要點，本整編逐點比對的前一版。"
+  },
+  {
+   "id": "PF000005000338",
+   "relation": "沿革",
+   "note": "108 年配合機場捷運 A8 站實施增額容積。"
+  },
+  {
+   "id": "PF000005000278",
+   "relation": "沿革",
+   "note": "106 年第二次專案通盤檢討。"
+  },
+  {
+   "id": "PF000005000170",
+   "relation": "沿革",
+   "note": "101 年第三次通盤檢討（內政部都委會第 754 次會議部分）。"
+  },
+  {
+   "id": "PF000005000169",
+   "relation": "沿革",
+   "note": "100 年第三次通盤檢討（第 760 次會議部分，僅新北市變更）。"
+  },
+  {
+   "id": "PF000005000168",
+   "relation": "沿革",
+   "note": "100 年第三次通盤檢討（第 740 次會議部分）。"
+  },
+  {
+   "id": "PF000005000373",
+   "relation": "沿革",
+   "note": "110 年第四次通盤檢討第二階段。"
+  },
+  {
+   "id": "PF000005000274",
+   "relation": "沿革",
+   "note": "75 年第一次通盤檢討（OCR）。"
+  },
+  {
+   "id": "PF000005000462",
+   "relation": "沿革",
+   "note": "73 年特殊使用區管制規則（OCR）。"
+  }
+ ],
+ "needsReview": [
+  {
+   "point": "65",
+   "issue": "第六十五點（桃園市增額容積）後段在 OCR 頁：數字已對照原檔圖面，文字沒有逐字核對。"
+  },
+  {
+   "point": "2",
+   "issue": "各細部計畫（如工五工業區、A7 站區、壽山巖觀音寺附近地區）或個案變更另有規定者依其規定。"
+  }
+ ]
+}

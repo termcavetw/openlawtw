@@ -1,0 +1,313 @@
+{
+ "id": "zhongli-pingzhen-detail",
+ "area": "中壢平鎮都市計畫",
+ "unit": "中壢平鎮細部計畫 土地使用分區管制要點（全區通用）",
+ "scope": "中壢平鎮都市計畫區。已公告實施的細部計畫地區（如運動公園、A21、中原營區、老街溪、臺鐵地下化沿線等）依該細部計畫書規定，未載明者才適用本要點（第二點）。",
+ "method": "以 115 年 4 月 30 日公告的完整「變更後土地使用分區管制要點」為底，逐點比對前一版（114 年 8 月 14 日）標出本次修改；OCR 頁（第二十七、二十八點）對照原檔圖面核對。",
+ "checked": "2026-12-14",
+ "base": {
+  "id": "PF000005000517",
+  "lastPage": 7,
+  "points": 28,
+  "ocrChecked": [
+   27,
+   28
+  ],
+  "previous": {
+   "id": "PF000005000495",
+   "lastPage": 6
+  }
+ },
+ "tables": {
+  "18": "本點含多目標使用表格，原檔文字層排版已打散。"
+ },
+ "zones": [
+  {
+   "zone": "住宅區",
+   "coverage": 60,
+   "floorArea": 200,
+   "point": "3"
+  },
+  {
+   "zone": "住宅區(特)",
+   "coverage": 60,
+   "floorArea": 260,
+   "rule": "不得再作為容積移轉接受基地",
+   "point": "3"
+  },
+  {
+   "zone": "商業區",
+   "coverage": 80,
+   "floorArea": 380,
+   "point": "4"
+  },
+  {
+   "zone": "商業區(附)",
+   "rule": "捷運地下穿越段；其餘依商業區規定（80%／380%）",
+   "coverage": 80,
+   "floorArea": 380,
+   "point": "4",
+   "sameAs": "商業區"
+  },
+  {
+   "zone": "文教區",
+   "coverage": 50,
+   "floorArea": 200,
+   "point": "5"
+  },
+  {
+   "zone": "行政區",
+   "coverage": 50,
+   "floorArea": 120,
+   "point": "6"
+  },
+  {
+   "zone": "加油站專用區",
+   "coverage": 40,
+   "floorArea": 100,
+   "point": "7"
+  },
+  {
+   "zone": "農會專用區",
+   "coverage": 50,
+   "floorArea": 250,
+   "point": "8"
+  },
+  {
+   "zone": "宗教專用區",
+   "coverage": 40,
+   "floorArea": 120,
+   "point": "9"
+  },
+  {
+   "zone": "營區",
+   "coverage": 40,
+   "floorArea": 120,
+   "point": "10"
+  },
+  {
+   "zone": "電信專用區",
+   "coverage": 50,
+   "floorArea": 250,
+   "rule": "電信專用區一得作施行細則第 33 條第 1 項第 5 款商業設施，電信專用區二不得",
+   "point": "11"
+  },
+  {
+   "zone": "文大用地",
+   "coverage": 50,
+   "floorArea": 200,
+   "point": "12",
+   "publicFacility": true
+  },
+  {
+   "zone": "市場用地",
+   "coverage": 60,
+   "floorArea": 240,
+   "rule": "應經都市設計審議（含交通影響分析）",
+   "point": "13",
+   "publicFacility": true
+  },
+  {
+   "zone": "停車場用地（平面使用）",
+   "coverage": 10,
+   "rule": "高度不得大於 7 公尺",
+   "point": "14",
+   "publicFacility": true
+  },
+  {
+   "zone": "停車場用地（立體使用）",
+   "coverage": 80,
+   "floorArea": 480,
+   "rule": "作多目標使用時容積率不得大於 400%",
+   "point": "14",
+   "publicFacility": true
+  },
+  {
+   "zone": "停車場用地(兼供捷運使用)",
+   "coverage": 10,
+   "floorArea": 20,
+   "rule": "立體使用時建蔽率 80%、容積率 960%；附屬使用不得超過法定容積二分之一；至少提供公共停車 156 席汽車、870 席機車",
+   "point": "15",
+   "publicFacility": true
+  },
+  {
+   "zone": "社區活動中心用地",
+   "coverage": 50,
+   "floorArea": 250,
+   "point": "16",
+   "publicFacility": true
+  },
+  {
+   "zone": "變電所用地",
+   "coverage": 50,
+   "floorArea": 250,
+   "point": "17",
+   "publicFacility": true
+  },
+  {
+   "zone": "滯洪池兼公園用地",
+   "coverage": 10,
+   "floorArea": 15,
+   "point": "18",
+   "publicFacility": true
+  },
+  {
+   "zone": "捷運車站用地、捷運車站用地(兼供道路使用)",
+   "coverage": 60,
+   "floorArea": 380,
+   "rule": "捷運設施部分不計入總樓地板面積",
+   "point": "19",
+   "publicFacility": true
+  },
+  {
+   "zone": "交通用地",
+   "coverage": 70,
+   "floorArea": 380,
+   "rule": "鐵路、捷運設施及地下停車場不計入容積；自周界至少退縮 5 公尺",
+   "point": "20",
+   "publicFacility": true
+  },
+  {
+   "zone": "道路用地(兼供捷運系統使用)、道路用地(兼供捷運車站使用)",
+   "rule": "建蔽率、容積率不予規定",
+   "point": "21",
+   "publicFacility": true
+  }
+ ],
+ "setbacks": [
+  {
+   "condition": "臨接計畫道路未達 15 公尺",
+   "distance": 3.5,
+   "point": "22"
+  },
+  {
+   "condition": "臨接計畫道路 15 公尺以上",
+   "distance": 4,
+   "point": "22"
+  },
+  {
+   "condition": "公共設施及公用事業用地",
+   "distance": 4,
+   "rule": "4 公尺以上",
+   "point": "22"
+  },
+  {
+   "condition": "交通用地自周界",
+   "distance": 5,
+   "point": "20"
+  },
+  {
+   "condition": "退縮部分得計入法定空地，不得設汽車停車空間及圍牆；自道路境界線至少 1.5 公尺植栽綠化、其餘設人行步道；基地情形特殊者依「桃園市都市計畫地區基地情形特殊者退縮建築處理原則」",
+   "point": "22"
+  }
+ ],
+ "overlays": [
+  {
+   "name": "容積調派",
+   "rule": "住宅區、商業區、工業區、產業專用區建築基地應優先申請容積調派（調出基地為中原營區第一種產業專用區普忠段 3 地號，總量 16,610.92 平方公尺），最高以基準容積率 20% 為限，全數申請後始得辦理容積移轉",
+   "point": "25"
+  },
+  {
+   "name": "增額容積",
+   "rule": "實施範圍（附圖 1～9）內住宅區、商業區、工業區、產業專用區、車站專用區得申請增額容積，最高以基準容積率 20% 為限；符合基地規模與臨路條件者得捐建公益性設施另給公益性增額容積；順序為容積調派→增額容積→容積移轉",
+   "point": "26"
+  },
+  {
+   "name": "地下開挖率",
+   "rule": "建築基地面積達 1,500 平方公尺以上者，地下開挖率不得超過 80%（經都市設計審議通過者得不受限）",
+   "point": "23"
+  },
+  {
+   "name": "停車",
+   "rule": "住宅區、商業區總樓地板面積 250 平方公尺以下設汽、機車各一部，超過部分每 150 平方公尺各增設一部",
+   "point": "24"
+  }
+ ],
+ "related": [
+  {
+   "id": "PF000005000041",
+   "relation": "沿革",
+   "note": "90 年主要計畫土管要點（OCR），已由其後版本取代。"
+  },
+  {
+   "id": "PF000005000043",
+   "relation": "沿革",
+   "note": "99 年增修訂土管要點，已由其後版本取代。"
+  },
+  {
+   "id": "PF000005000342",
+   "relation": "沿革",
+   "note": "109 年擬定中壢平鎮細部計畫土管要點（第一版完整要點）。"
+  },
+  {
+   "id": "PF000005000463",
+   "relation": "沿革",
+   "note": "111 年修訂停車場用地(兼供捷運使用)，內容已併入現行第十五點。"
+  },
+  {
+   "id": "PF000005000495",
+   "relation": "前一版",
+   "note": "114 年 8 月 14 日完整要點（配合中原營區及紅樓、燃藜第容積調派），本整編逐點比對的前一版。"
+  },
+  {
+   "id": "PF000005000362",
+   "relation": "已併入",
+   "note": "全市捷運場站周邊增額容積（109 年），內容已納入現行第二十六點。"
+  },
+  {
+   "id": "PF000005000420",
+   "relation": "已併入",
+   "note": "全市增額容積公益性設施（110 年），內容已納入現行第二十六點。"
+  },
+  {
+   "id": "PF000005000521",
+   "relation": "另有細部計畫",
+   "note": "運動公園生活園區細部計畫，另見本庫「中壢平鎮・運動公園」整編，另見整編 zhongli-pingzhen-sports-park。"
+  },
+  {
+   "id": "PF000005000514",
+   "relation": "另有細部計畫",
+   "note": "A21 車站周邊細部計畫（115 年 3 月 13 日修訂），另見整編 zhongli-pingzhen-a21。"
+  },
+  {
+   "id": "PF000005000478",
+   "relation": "另有細部計畫",
+   "note": "中原營區細部計畫（114 年 2 月 27 日修訂），另見整編 zhongli-pingzhen-zhongyuan-camp。"
+  },
+  {
+   "id": "PF000005000456",
+   "relation": "另有細部計畫",
+   "note": "老街溪兩側都市更新第一期細部計畫（112 年 12 月 14 日），另見整編 zhongli-pingzhen-laojie-river。"
+  },
+  {
+   "id": "PF000005000393",
+   "relation": "另有細部計畫",
+   "note": "臺鐵地下化車站周邊及沿線（第一階段）細部計畫（110 年 6 月 30 日，同日另有 7 份個別街廓要點），另見整編 zhongli-pingzhen-tra-underground。"
+  },
+  {
+   "id": "PF000005000409",
+   "relation": "另有細部計畫",
+   "note": "慈濟中壢園區細部計畫（110 年），另見整編 zhongli-pingzhen-tzuchi。"
+  },
+  {
+   "id": "PF000005000408",
+   "relation": "另有細部計畫",
+   "note": "工三十一變更細部計畫（110 年），另見整編 zhongli-pingzhen-ind31。"
+  },
+  {
+   "id": "PF000005000479",
+   "relation": "另有細部計畫",
+   "note": "內壢國中東南側地區細部計畫，另見整編 zhongli-pingzhen-neili-se。"
+  }
+ ],
+ "needsReview": [
+  {
+   "point": "2",
+   "issue": "本要點只是全區通用版。基地若在已公告的細部計畫範圍內（見 related 的「另有細部計畫」），先依該細部計畫書，本要點只補其未載明部分；基地屬於哪一個細部計畫須查都市計畫圖或土地使用分區證明。"
+  },
+  {
+   "point": "26",
+   "issue": "增額容積實施範圍以附圖 1～9 為準，本整編未收附圖。"
+  }
+ ]
+}

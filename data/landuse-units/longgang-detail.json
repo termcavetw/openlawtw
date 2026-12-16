@@ -1,0 +1,114 @@
+{
+ "id": "longgang-detail",
+ "area": "中壢(龍岡地區)都市計畫",
+ "unit": "中壢（龍岡地區）細部計畫 土地使用分區管制要點（全區通用）",
+ "scope": "中壢（龍岡地區）都市計畫區（已另擬細部計畫且另有規定者從其規定）。",
+ "method": "以 2026-04-30 公告的完整土管要點為底，逐點比對前一版（2022-01-20）標出本次修改；條文取自原檔文字層。數字表（zones）由條文自動擷取後人工檢查，可能不完整，沒列到的分區請讀條文；退縮等規定以條文為準。",
+ "checked": "2026-12-15",
+ "base": {
+  "id": "PF000005000518",
+  "points": 19,
+  "ocrChecked": [],
+  "previous": {
+   "id": "PF000005000470"
+  }
+ },
+ "zones": [
+  {
+   "zone": "住宅區",
+   "coverage": 60,
+   "floorArea": 200,
+   "point": "2"
+  },
+  {
+   "zone": "商業區",
+   "coverage": 80,
+   "floorArea": 320,
+   "point": "3"
+  },
+  {
+   "zone": "乙種工業區（包括零星工業區）",
+   "coverage": 70,
+   "floorArea": 210,
+   "point": "4"
+  },
+  {
+   "zone": "加油站專用區",
+   "coverage": 40,
+   "floorArea": 120,
+   "point": "5"
+  },
+  {
+   "zone": "電信專用區",
+   "coverage": 50,
+   "floorArea": 250,
+   "point": "6"
+  },
+  {
+   "zone": "文教區（供私立南亞技術學院使用）",
+   "coverage": 50,
+   "floorArea": 250,
+   "point": "7"
+  },
+  {
+   "zone": "零售市場用地",
+   "coverage": 60,
+   "floorArea": 240,
+   "point": "8"
+  },
+  {
+   "zone": "機關用地",
+   "coverage": 50,
+   "floorArea": 250,
+   "point": "9"
+  },
+  {
+   "zone": "停車場用地（立體使用）",
+   "coverage": 80,
+   "floorArea": 400,
+   "point": "11"
+  },
+  {
+   "zone": "社會福利設施用地",
+   "coverage": 50,
+   "floorArea": 250,
+   "point": "12"
+  },
+  {
+   "zone": "體育場用地",
+   "coverage": 60,
+   "floorArea": 250,
+   "point": "13"
+  }
+ ],
+ "setbacks": [],
+ "overlays": [],
+ "related": [
+  {
+   "id": "PF000005000470",
+   "relation": "前一版",
+   "note": "111 年修訂的完整要點，本整編逐點比對的前一版。"
+  },
+  {
+   "id": "PF000005000128",
+   "relation": "沿革",
+   "note": "96 年增修訂土管要點。"
+  },
+  {
+   "id": "PF000005000266",
+   "relation": "沿革",
+   "note": "89 年第一次通盤檢討（OCR）。"
+  }
+ ],
+ "needsReview": [],
+ "cuts": [
+  {
+   "point": "19",
+   "before": "G26(原GE05)",
+   "note": "之後是附圖 1–5（增額容積實施範圍、細部計畫地區）的圖說",
+   "pages": [
+    4
+   ]
+  }
+ ]
+}

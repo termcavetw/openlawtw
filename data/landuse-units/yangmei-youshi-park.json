@@ -1,0 +1,66 @@
+{
+ "id": "yangmei-youshi-park",
+ "area": "楊梅都市計畫",
+ "unit": "楊梅都市計畫（幼獅路一段東側產業遊樂區）細部計畫 土地使用分區管制要點",
+ "scope": "幼獅路一段東側產業遊樂區細部計畫範圍。",
+ "method": "以 2022-11-14 公告的完整土管要點為底；條文取自原檔文字層，OCR 頁未逐字核對（標 ocr 的數字請開原檔確認）。數字表（zones）由條文自動擷取後人工檢查，可能不完整，沒列到的分區請讀條文；退縮等規定以條文為準。",
+ "checked": "2026-12-15",
+ "base": {
+  "id": "PF000005000476",
+  "points": 12,
+  "ocrChecked": [],
+  "ocrNumbersChecked": [
+   11,
+   12
+  ]
+ },
+ "tables": {
+  "2": "本點含表格，原檔文字層排版已打散；數字見 zones。"
+ },
+ "zones": [
+  {
+   "zone": "產業遊樂區(一)",
+   "coverage": 40,
+   "floorArea": 85,
+   "point": "2"
+  },
+  {
+   "zone": "產業遊樂區(二)",
+   "coverage": 40,
+   "floorArea": 85,
+   "point": "2"
+  },
+  {
+   "zone": "公園用地",
+   "coverage": 15,
+   "floorArea": 30,
+   "point": "2"
+  },
+  {
+   "zone": "廣場兼停車場用地（平面）",
+   "coverage": 10,
+   "floorArea": 20,
+   "point": "2"
+  },
+  {
+   "zone": "廣場兼停車場用地（立體）",
+   "coverage": 80,
+   "floorArea": 320,
+   "point": "2"
+  }
+ ],
+ "setbacks": [],
+ "overlays": [],
+ "related": [],
+ "needsReview": [],
+ "cuts": [
+  {
+   "point": "12",
+   "before": "20K*證",
+   "note": "之後是圖 42–45（建築退縮示意圖）的 OCR",
+   "pages": [
+    5
+   ]
+  }
+ ]
+}

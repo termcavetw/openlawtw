@@ -158,6 +158,24 @@
       ]
     },
     {
+      "source": "/data/landuse-units/(.*)",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "no-cache, must-revalidate"
+        }
+      ]
+    },
+    {
+      "source": "/data/urban-design/(.*)",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "no-cache, must-revalidate"
+        }
+      ]
+    },
+    {
       "source": "/data/attachments/(.*)",
       "headers": [
         {

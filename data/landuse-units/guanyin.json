@@ -1,0 +1,129 @@
+{
+ "id": "guanyin",
+ "area": "觀音都市計畫",
+ "unit": "觀音細部計畫 土地使用分區管制要點",
+ "scope": "觀音都市計畫細部計畫範圍。",
+ "method": "以 113 年 4 月 16 日公告的完整土管要點為底；原檔文字層亂碼，條文取自 PaddleOCR 辨識，第四至十二點（第 59 頁）已對照原檔圖面核對。數字表由條文擷取後人工檢查，可能不完整。",
+ "checked": "2026-12-15",
+ "base": {
+  "id": "PF000005000458",
+  "points": 18,
+  "ocrChecked": [
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12
+  ],
+  "style": "paren",
+  "ocrNumbersChecked": [
+   1,
+   2,
+   3,
+   13,
+   14,
+   15,
+   16,
+   17,
+   18
+  ]
+ },
+ "zones": [
+  {
+   "zone": "住宅區",
+   "coverage": 60,
+   "floorArea": 200,
+   "point": "2"
+  },
+  {
+   "zone": "住宅區(特)",
+   "coverage": 60,
+   "floorArea": 110,
+   "point": "4"
+  },
+  {
+   "zone": "商業區",
+   "coverage": 80,
+   "floorArea": 280,
+   "point": "5"
+  },
+  {
+   "zone": "乙種工業區",
+   "coverage": 70,
+   "floorArea": 140,
+   "point": "6"
+  },
+  {
+   "zone": "宗教專用區",
+   "coverage": 60,
+   "floorArea": 160,
+   "point": "7"
+  },
+  {
+   "zone": "車站專用區",
+   "coverage": 40,
+   "floorArea": 120,
+   "point": "8"
+  },
+  {
+   "zone": "市場用地",
+   "coverage": 60,
+   "floorArea": 240,
+   "point": "9"
+  },
+  {
+   "zone": "機關用地",
+   "coverage": 50,
+   "floorArea": 250,
+   "point": "10"
+  },
+  {
+   "zone": "電信專用區",
+   "coverage": 50,
+   "floorArea": 250,
+   "point": "11"
+  },
+  {
+   "zone": "郵政專用區",
+   "coverage": 50,
+   "floorArea": 250,
+   "point": "12"
+  },
+  {
+   "zone": "學校用地",
+   "coverage": 50,
+   "floorArea": 150,
+   "point": "13"
+  },
+  {
+   "zone": "加油站專用區",
+   "coverage": 40,
+   "floorArea": 80,
+   "point": "14"
+  }
+ ],
+ "setbacks": [],
+ "overlays": [],
+ "related": [
+  {
+   "id": "PF000005000306",
+   "relation": "沿革",
+   "note": "95 年第三次通盤檢討（OCR）。"
+  },
+  {
+   "id": "PF000005000305",
+   "relation": "沿革",
+   "note": "88 年第二次通盤檢討。"
+  },
+  {
+   "id": "PF000005000307",
+   "relation": "沿革",
+   "note": "101 年郵政事業土地專案通盤檢討。"
+  }
+ ],
+ "needsReview": []
+}

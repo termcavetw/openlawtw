@@ -1,0 +1,16 @@
+{
+ "id": "nankan-north-freeway-school",
+ "book": "PF000002001399",
+ "pages": [
+  56,
+  60
+ ],
+ "name": "南崁地區都市計畫（高速公路北側，文高一用地變更）都市設計管制準則與生態校園都市設計管制準則",
+ "heading": "附錄二 都市設計管制準則、附錄三 生態校園都市設計管制準則",
+ "scope": "高速公路北側細部計畫中原文高一用地變更為住宅區、油業事業用地及文小用地的範圍。",
+ "units": [
+  "nankan-north-freeway"
+ ],
+ "supersedes": [],
+ "sha256": "780b26ae046665ff80a77d471947bfb0b11a28a39750edccfcf2a942af89b9a1"
+}

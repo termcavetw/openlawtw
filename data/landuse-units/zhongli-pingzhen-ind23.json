@@ -1,0 +1,62 @@
+{
+ "id": "zhongli-pingzhen-ind23",
+ "area": "中壢平鎮都市計畫",
+ "unit": "中壢平鎮主要計畫（原部分工二十三工業區變更為住宅區）細部計畫 土地使用分區管制要點",
+ "scope": "原部分工二十三工業區變更為住宅區的細部計畫範圍。",
+ "method": "以 112 年 11 月 10 日公告的土管要點為底；原檔文字層亂碼，條文取自 PaddleOCR 辨識，第一至六點已對照原檔圖面核對。數字表由條文擷取後人工檢查，可能不完整。",
+ "checked": "2026-12-15",
+ "base": {
+  "id": "PF000005000451",
+  "points": 12,
+  "ocrChecked": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "style": "di",
+  "ocrNumbersChecked": [
+   7,
+   8,
+   9,
+   10,
+   11,
+   12
+  ]
+ },
+ "zones": [
+  {
+   "zone": "第二種住宅區",
+   "coverage": 50,
+   "floorArea": 200,
+   "point": "3"
+  },
+  {
+   "zone": "公園用地",
+   "coverage": 10,
+   "floorArea": 20,
+   "point": "4"
+  },
+  {
+   "zone": "第一種住宅區（再發展地區）",
+   "coverage": 50,
+   "floorArea": 120,
+   "rule": "個別建築開發者容積率 120%；整體開發另有獎勵（第二點）",
+   "point": "2"
+  }
+ ],
+ "setbacks": [],
+ "overlays": [],
+ "related": [],
+ "needsReview": [],
+ "corrections": [
+  {
+   "point": "9",
+   "from": "每150應增設",
+   "to": "每150㎡應增設",
+   "note": "對照原檔圖面補 OCR 漏讀的㎡"
+  }
+ ]
+}

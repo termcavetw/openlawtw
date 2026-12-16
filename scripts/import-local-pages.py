@@ -27,6 +27,13 @@ if report.exists():
     for failure in json.loads(report.read_text(encoding='utf-8')).get('localFailures', []):
         if failure.get('url') and failure.get('id'):
             by_url.setdefault(failure['url'], failure['id'])
+# laws newly listed in data/extension-seed.json that have never been fetched: their URL as sync-laws.py builds it
+seed = json.loads((ROOT / 'data/extension-seed.json').read_text(encoding='utf-8'))
+for name, val in seed['local'].items():
+    site, code = val['site'], val['id']
+    host = seed['hosts'].get(site) or seed.get('sites', {}).get(site, {}).get('host')
+    if host and site not in ('臺北市', '新北市', '臺中市'):
+        by_url.setdefault(host + '/LawContent.aspx?id=' + code, site + '-' + code)
 cache = Path(a.cache)
 cache.mkdir(parents=True, exist_ok=True)
 ids, unknown = [], []

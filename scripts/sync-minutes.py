@@ -104,10 +104,23 @@ def ocr_text(pdf, page):
     return ocr_engine.ocr_page(pdf, page)[0]
 
 
+GARBLE_OK = set('，。、；：「」『』（）〔〕【】％．～—…│｜■□○●△▲※＋－＝／')
+
+
+def garbled(text):
+    """A text layer whose font carries no usable Unicode map comes out as Cyrillic, Greek, Syriac and other unrelated
+    letters (e.g. 「ΟǵՐӻ୔」 for 「三、住宅區」, digits shifted by one). Such a page has to be read from the image."""
+    body = re.sub(r'\s', '', text)
+    if len(body) < 40:
+        return False
+    ok = sum(1 for c in body if '\u4e00' <= c <= '\u9fff' or c.isascii() or c in GARBLE_OK)
+    return ok / len(body) < 0.6
+
+
 def extract_pages(pdf, workers=2):
     def one(page):
         native = native_text(pdf, page)
-        if len(re.sub(r'\s', '', native)) >= NATIVE_MIN:
+        if len(re.sub(r'\s', '', native)) >= NATIVE_MIN and not garbled(native):
             return {'n': page, 'ocr': False, 'text': clean(native)}
         return {'n': page, 'ocr': True, 'text': clean(ocr_text(pdf, page))}
     with ThreadPoolExecutor(max_workers=workers) as pool:

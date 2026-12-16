@@ -1,0 +1,185 @@
+{
+ "schemaVersion": 1,
+ "id": "zhongli-pingzhen-ind31",
+ "area": "中壢平鎮都市計畫",
+ "unit": "中壢平鎮主要計畫（原「工三十一」工業區變更為商業區及公園用地）細部計畫 土地使用分區管制要點",
+ "scope": "原工三十一工業區變更為商業區及公園用地的細部計畫範圍。",
+ "method": "以 2021-09-01 公告的完整土管要點為底；條文取自原檔文字層，OCR 頁未逐字核對（標 ocr 的數字請開原檔確認）。數字表由條文自動擷取後人工檢查；退縮等規定以條文為準。",
+ "checked": "2026-12-15",
+ "note": "整編是方便閱讀的現行版本：以最新一次完整公告為底，套用之後的部分修訂；條文文字取自原檔文字層，OCR 頁經對照原檔圖面修正。數字表是依條文整理，個案仍以原公告書圖與主管機關認定為準。",
+ "base": {
+  "id": "PF000005000408",
+  "date": "2021-09-01",
+  "docNo": "府都計1100198843號",
+  "title": "擬定中壢平鎮主要計畫(原「工三十一」工業區變更為商業區及公園用地)細部計畫案",
+  "url": "https://urplanning.tycg.gov.tw/tycgfiles/Plans/Final/PF000005000408.pdf",
+  "sourceSha256": "5e274c9368519f865a6a26f1c544cb2f35a413732dc93f87a861ed15804cf0d3"
+ },
+ "documents": {
+  "PF000005000408": {
+   "id": "PF000005000408",
+   "date": "2021-09-01",
+   "docNo": "府都計1100198843號",
+   "title": "擬定中壢平鎮主要計畫(原「工三十一」工業區變更為商業區及公園用地)細部計畫案",
+   "url": "https://urplanning.tycg.gov.tw/tycgfiles/Plans/Final/PF000005000408.pdf"
+  }
+ },
+ "points": [
+  {
+   "no": "1",
+   "pages": [
+    1
+   ],
+   "text": "本要點依都市計畫法第22條及同法桃園市施行細則第39條規定訂定\n之。",
+   "source": "PF000005000408",
+   "ocr": true,
+   "ocrChecked": false,
+   "ocrNumbersChecked": true
+  },
+  {
+   "no": "2",
+   "pages": [
+    1
+   ],
+   "text": "本計畫範圍劃定下列土地使用分區及公共設施用地：\n(一)商業區。\n(二)公園用地。",
+   "source": "PF000005000408",
+   "ocr": true,
+   "ocrChecked": false,
+   "ocrNumbersChecked": true
+  },
+  {
+   "no": "3",
+   "pages": [
+    1
+   ],
+   "text": "本計畫區內各土地使用分區及公共設施用地建蔽率及容積率不得大於\n下表規定：\n項目 | 種類 | 建蔽率 | 容積率\n土地使用分區 | 商業區 | 80% | 300%\n公共設施用地 | 公園用地 | 15% | 45%",
+   "table": "本點含建蔽率容積率表格（OCR，已對照原檔），數字見 zones。",
+   "source": "PF000005000408",
+   "ocr": true,
+   "ocrChecked": true,
+   "ocrNumbersChecked": true
+  },
+  {
+   "no": "4",
+   "pages": [
+    1
+   ],
+   "text": "基地申請建築時，其供作住宅使用部分之樓地板面積，不得超過申請\n建築基地總樓地板面積之50%；且不得設置於三樓(含三樓)以下。依\n實際住商使用需求合理規劃樓層配置，並以一宗土地同一建築執照，\n一次申請為原則。另兼供住宅及商業使用之樓層應有各自獨立之梯廳。",
+   "source": "PF000005000408",
+   "ocr": true,
+   "ocrChecked": false,
+   "ocrNumbersChecked": true
+  },
+  {
+   "no": "5",
+   "pages": [
+    1
+   ],
+   "text": "計畫範圍內之商業區及公園用地應自臨計畫道路側至少退縮4公尺以\n上建築；商業區臨接公園用地之範圍內，至少退縮4公尺以上建築。\n前項退縮部分得計入法定空地，不得設置汽車停車空間及圍牆，且該\n退縮部分應自道路境界線留設1.5公尺寬之植栽綠化，並優先種植喬\n木，其餘設置人行步道。",
+   "source": "PF000005000408",
+   "ocr": true,
+   "ocrChecked": false,
+   "ocrNumbersChecked": true
+  },
+  {
+   "no": "6",
+   "pages": [
+    1
+   ],
+   "text": "建築基地開挖率不得大於80%，且與周邊建築基地境界線應保持適當\n安全距離。",
+   "source": "PF000005000408",
+   "ocr": true,
+   "ocrChecked": false,
+   "ocrNumbersChecked": true
+  },
+  {
+   "no": "7",
+   "pages": [
+    1
+   ],
+   "text": "建築基地不得適用開放空間容積獎勵規定，其他適用之容積獎勵上限\n以基準容積20%為上限，與容積移轉合計不得超過基準容積之50%。",
+   "source": "PF000005000408",
+   "ocr": true,
+   "ocrChecked": false,
+   "ocrNumbersChecked": true
+  },
+  {
+   "no": "8",
+   "pages": [
+    1
+   ],
+   "text": "建築基地內之法定空地應留設二分之一以上植栽綠化，其植栽種類以\n原生植物為原則，並保有雨水滲透功能。",
+   "source": "PF000005000408",
+   "ocr": true,
+   "ocrChecked": false,
+   "ocrNumbersChecked": true
+  },
+  {
+   "no": "9",
+   "pages": [
+    1,
+    2
+   ],
+   "text": "商業區之建築基地於申請建築時，應依以下規定之1.2倍留設停車位，\n並應滿足開發階段實質交通影響評估核實之停車位數。\n建築總樓地板面積在250平方公尺以下者，應留設一部汽車及機車停\n車空間，如超過250平方公尺者，超過部分每150平方公尺應增設各\n一部汽車及機車停車空間。",
+   "source": "PF000005000408",
+   "ocr": true,
+   "ocrChecked": false,
+   "ocrNumbersChecked": true
+  },
+  {
+   "no": "10",
+   "pages": [
+    2
+   ],
+   "text": "為形塑良好出入口意象，紓解商業活動可能之人群聚集，並引導行人\n通往公園等開放空間，建築基地於計畫道路相交處留設最小100平方\n公尺之街角廣場，得依實際需求配置適當街道傢俱。為利本案劃設之\n公園用地及鄰近公23用地串連整合，商業區南側(如圖三十五)需保持\n開放性，並予植栽綠化，且不得配置建築物及車道。另基地出入車行\n動線原則應由中豐路側進出。",
+   "source": "PF000005000408",
+   "ocr": true,
+   "ocrChecked": false,
+   "ocrNumbersChecked": true
+  },
+  {
+   "no": "11",
+   "pages": [
+    2
+   ],
+   "text": "本計畫區之開發建築，應於發照前經「桃園市都市設計審議委員會」\n審議通過後，始得核發建造執照，變更建造執照時亦同。",
+   "source": "PF000005000408",
+   "ocr": true,
+   "ocrChecked": false,
+   "ocrNumbersChecked": true
+  },
+  {
+   "no": "12",
+   "pages": [
+    2
+   ],
+   "text": "計畫內土地及建築物之使用應依本要點之規定辦理，本要點未規定\n者，適用其他有關法令規定。",
+   "source": "PF000005000408",
+   "ocr": true,
+   "ocrChecked": false,
+   "ocrNumbersChecked": true
+  }
+ ],
+ "zones": [
+  {
+   "zone": "商業區",
+   "coverage": 80,
+   "floorArea": 300,
+   "point": "3"
+  },
+  {
+   "zone": "公園用地",
+   "coverage": 15,
+   "floorArea": 45,
+   "point": "3"
+  }
+ ],
+ "setbacks": [],
+ "overlays": [],
+ "related": [],
+ "needsReview": [],
+ "laterPlans": [],
+ "known": [
+  "PF000005000408"
+ ]
+}

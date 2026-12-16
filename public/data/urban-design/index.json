@@ -1,0 +1,774 @@
+{
+ "schemaVersion": 1,
+ "source": "桃園市政府都市發展局 都市計畫書圖查詢（urplanning.tycg.gov.tw）都市計畫書",
+ "note": "每筆是某一份都市計畫書裡的都市設計準則（或都市設計管制要點）章節；本庫不判斷是否為現行版本，引用前請確認基地所屬計畫與之後有沒有新的公告。",
+ "items": {
+  "bade-bade-2025": {
+   "area": "八德(八德地區)都市計畫",
+   "name": "八德（八德地區）細部計畫都市設計準則",
+   "date": "2025-09-22",
+   "docNo": "府都計1140262257號",
+   "planTitle": "變更八德(八德地區)細部計畫(修訂土地使用分區管制要點)案",
+   "pages": [
+    43,
+    47
+   ],
+   "units": [
+    "bade-bade-detail"
+   ],
+   "supersedes": [
+    "bade-bade"
+   ],
+   "file": "bade-bade-2025.json",
+   "ocrPages": 0,
+   "sha256": "942704e37366d40dafba7d91c3fd656d2fa319e16432ce0316628ae2dab7cfe2"
+  },
+  "bade-bade": {
+   "area": "八德(八德地區)都市計畫",
+   "name": "八德（八德地區）細部計畫都市設計準則",
+   "date": "2022-02-15",
+   "docNo": "府都計1110008653號",
+   "planTitle": "變更八德(八德地區)細部計畫(第一次通盤檢討)(第一階段)案",
+   "pages": [
+    137,
+    140
+   ],
+   "units": [
+    "bade-bade-detail"
+   ],
+   "supersedes": [],
+   "file": "bade-bade.json",
+   "ocrPages": 0,
+   "sha256": "89acad63c28b1460e8db54e7bb1b2b681ea6b53fac09c2c553979896b5c8782a"
+  },
+  "bade-danan-guangfeng": {
+   "area": "八德(大湳地區)都市計畫",
+   "name": "八德（大湳地區）都市計畫（廣豐桃園廠及鄰近地區）細部計畫都市設計準則",
+   "date": "2002-03-12",
+   "docNo": "府城鄉0910049469號",
+   "planTitle": "擬定八德(大湳地區)都市計畫(廣豐桃園廠及鄰近地區)細部計畫案",
+   "pages": [
+    37,
+    41
+   ],
+   "units": [
+    "bade-danan-guangfeng"
+   ],
+   "supersedes": [],
+   "file": "bade-danan-guangfeng.json",
+   "ocrPages": 0,
+   "sha256": "16e62d3c030ebc1d7607a16734767a8c3a53ef509d10e5d0972ab4c92ca234ab"
+  },
+  "bade-danan-ji1": {
+   "area": "八德(大湳地區)都市計畫",
+   "name": "八德（大湳地區）新增整體開發地區（原機一）都市設計管制準則",
+   "date": "2022-07-21",
+   "docNo": "府都國1110194248號",
+   "planTitle": "擬定八德（大湳地區）細部計畫土地使用分區管制要點案",
+   "pages": [
+    23,
+    26
+   ],
+   "units": [
+    "bade-danan-detail"
+   ],
+   "supersedes": [],
+   "file": "bade-danan-ji1.json",
+   "ocrPages": 0,
+   "sha256": "b007e5e2227d252fe59ed5fd840715df52649043cc668a8ee6da3f6b50503d7a"
+  },
+  "bade-danan": {
+   "area": "八德(大湳地區)都市計畫",
+   "name": "八德（大湳地區）都市計畫都市設計管制準則",
+   "date": "2020-09-10",
+   "docNo": "府都計1090206514號",
+   "planTitle": "變更八德(大湳地區)都市計畫(第三次通盤檢討)(含都市計畫圖重製)(第三階段)案",
+   "pages": [
+    41,
+    43
+   ],
+   "units": [
+    "bade-danan-detail"
+   ],
+   "supersedes": [],
+   "file": "bade-danan.json",
+   "ocrPages": 0,
+   "sha256": "a0a4645fc5f02096c6768a28793fcb2fef3808d4071784cb10c643e6a86918c2"
+  },
+  "daxi-oldtown": {
+   "area": "大溪都市計畫",
+   "name": "大溪老城區都市設計準則",
+   "date": "2018-08-23",
+   "docNo": "府都計1070187718號",
+   "planTitle": "變更大溪都市計畫（第三次通盤檢討）（含都市計畫圖重製）（第一階段）案",
+   "pages": [
+    89,
+    97
+   ],
+   "units": [
+    "daxi"
+   ],
+   "supersedes": [],
+   "file": "daxi-oldtown.json",
+   "ocrPages": 0,
+   "sha256": "7ca9241f75c60b4ca090b13d3811fec84302120c6a8dacac98a7ffbb776d4465"
+  },
+  "daxi-puding-camp": {
+   "area": "大溪鎮(埔頂地區)都市計畫",
+   "name": "大溪鎮（埔頂地區）細部計畫（埔頂營區整體開發）都市設計管制要點",
+   "date": "2023-08-01",
+   "docNo": "府都計1120206948號",
+   "planTitle": "擬定大溪鎮（埔頂地區）細部計畫（配合埔頂營區整體開發)案",
+   "pages": [
+    31,
+    31
+   ],
+   "units": [
+    "daxi-puding-camp"
+   ],
+   "supersedes": [],
+   "file": "daxi-puding-camp.json",
+   "ocrPages": 0,
+   "sha256": "5e2c618e688b3bfd40abb16426f8aa2d15a822d302b4cadaa39cf0ea7b65dd7f"
+  },
+  "daxi-puding": {
+   "area": "大溪鎮(埔頂地區)都市計畫",
+   "name": "大溪鎮（埔頂地區）細部計畫都市設計準則",
+   "date": "2020-05-11",
+   "docNo": "府都計1090084436號",
+   "planTitle": "變更大溪鎮(埔頂地區)細部計畫(訂正書圖不符部分及修訂都市設計準則)案",
+   "pages": [
+    34,
+    34
+   ],
+   "units": [
+    "daxi-puding"
+   ],
+   "supersedes": [],
+   "file": "daxi-puding.json",
+   "ocrPages": 0,
+   "sha256": "df828464e7b1c6e07bf39a58ffe899d6bd52fac06ec50960aaa27926ceda9e9a"
+  },
+  "four-district-ind11": {
+   "area": "中壢市(過嶺地區)楊梅鎮(高榮地區)新屋鄉(頭洲地區)觀音鄉(富源地區)都市計畫",
+   "name": "中壢市（過嶺）楊梅鎮（高榮）新屋鄉（頭洲）觀音鄉（富源）都市計畫（工十一工業區為住宅區）細部計畫都市設計準則",
+   "date": "2006-06-16",
+   "docNo": "府城鄉0950169449號",
+   "planTitle": "變更中壢市(過嶺地區)楊梅鎮(高榮地區)新屋鄉(頭洲地區)觀音鄉(富源地區)都市計畫(工十一工業區為住宅區)細部計畫案",
+   "pages": [
+    46,
+    47
+   ],
+   "units": [
+    "four-district-ind11"
+   ],
+   "supersedes": [],
+   "file": "four-district-ind11.json",
+   "ocrPages": 2,
+   "sha256": "6bd08608fcfa21808f3a4d8d55e6bd504fc112645ba6076bea40cab27018fd9b"
+  },
+  "fuxing": {
+   "area": "復興都市計畫",
+   "name": "復興都市計畫都市設計管制準則",
+   "date": "2013-02-06",
+   "docNo": "府城都1020030454號",
+   "planTitle": "變更復興都市計畫(第四次通盤檢討)案",
+   "pages": [
+    96,
+    98
+   ],
+   "units": [
+    "fuxing"
+   ],
+   "supersedes": [],
+   "file": "fuxing.json",
+   "ocrPages": 0,
+   "sha256": "64190ff0e33be4af0866d520d673f8371c89a5e9c006e67a75127ff976b17b54"
+  },
+  "guanyin-admin-center": {
+   "area": "觀音都市計畫",
+   "name": "觀音都市計畫（新行政中心）都市設計準則",
+   "date": "2008-04-30",
+   "docNo": "府城規0970126622號",
+   "planTitle": "變更觀音都市計畫（配合新行政中心設置計畫〉",
+   "pages": [
+    65,
+    70
+   ],
+   "units": [
+    "guanyin"
+   ],
+   "supersedes": [],
+   "file": "guanyin-admin-center.json",
+   "ocrPages": 1,
+   "sha256": "ee35f9ceb111f051674f6c95e2d13d3c27021d3bde4d21d8d376ce0a809e0b9e"
+  },
+  "guishan-ind-commercial": {
+   "area": "龜山都市計畫",
+   "name": "龜山都市計畫（部分工業區為商業區、住宅區等）細部計畫都市設計管制準則",
+   "date": "2025-09-22",
+   "docNo": "府都計1140262257號",
+   "planTitle": "變更龜山都市計畫(部分工業區為商業區、住宅區、公園用地、道路用地、廣場兼停車場用地、綠地；部分住宅區為道路用地；部分綠地為商業區、住宅區、道路用地)細部計畫(修訂土地使用分區管制要點)案",
+   "pages": [
+    27,
+    29
+   ],
+   "units": [
+    "guishan-ind-commercial"
+   ],
+   "supersedes": [],
+   "file": "guishan-ind-commercial.json",
+   "ocrPages": 0,
+   "sha256": "060c21be9cd0dbbc774254ceed28efb03e5d81cc52e1247e8a29002e7f3bbe1b"
+  },
+  "hsr-taoyuan": {
+   "area": "高速鐵路桃園車站特定區計畫",
+   "name": "高速鐵路桃園車站特定區都市設計管制準則",
+   "date": "2026-09-24",
+   "docNo": "府都計1150268006號",
+   "planTitle": "變更高速鐵路桃園車站特定區細部計畫(第二次通盤檢討)案",
+   "pages": [
+    125,
+    134
+   ],
+   "units": [
+    "hsr-taoyuan"
+   ],
+   "supersedes": [],
+   "file": "hsr-taoyuan.json",
+   "ocrPages": 1,
+   "sha256": "6adbd19c06f0817b010f9afa0a51038ef34d1002a493d72ba6ba052048a70315"
+  },
+  "linkou-ind5": {
+   "area": "林口特定區計畫",
+   "name": "林口特定區（工五工業區）細部計畫都市設計管制事項",
+   "date": "2026-11-18",
+   "docNo": "府都計1150321956號",
+   "planTitle": "變更林口特定區(工五工業區)細部計畫(115年第2季申請變更乙種工業區為第五種產業專用區）案",
+   "pages": [
+    37,
+    39
+   ],
+   "units": [
+    "linkou-ind5-zone5-2026"
+   ],
+   "supersedes": [],
+   "file": "linkou-ind5.json",
+   "ocrPages": 0,
+   "sha256": "862a28eb7c01a5e22f0a8400a87fd09921d43354a4d73161f2c0ffa78f76b86e"
+  },
+  "longgang-military-village": {
+   "area": "中壢(龍岡地區)都市計畫",
+   "name": "中壢（龍岡地區）都市計畫（眷村文化專用區）細部計畫都市設計管制準則",
+   "date": "2014-12-03",
+   "docNo": "府城都1030290179號",
+   "planTitle": "擬定中壢(龍岡地區)都市計畫(眷村文化專用區)細部計畫案",
+   "pages": [
+    23,
+    26
+   ],
+   "units": [
+    "longgang-military-village"
+   ],
+   "supersedes": [],
+   "file": "longgang-military-village.json",
+   "ocrPages": 0,
+   "sha256": "09a1f424b247cd15ce2fcb1bac4d9b55b9c172c083287f692f4df82da7a80e5c"
+  },
+  "longgang-sports-park": {
+   "area": "中壢(龍岡地區)都市計畫",
+   "name": "中壢（龍岡地區）主要計畫（運動公園生活園區整體開發計畫）細部計畫都市設計準則",
+   "date": "2026-05-22",
+   "docNo": "府都綜1150132475號",
+   "planTitle": "變更中壢（龍岡地區）主要計畫（配合運動公園生活園區整體開發計畫）細部計畫（修訂體育場用地土地使用分區管制要點）計畫書案",
+   "pages": [
+    68,
+    71
+   ],
+   "units": [
+    "longgang-sports-park"
+   ],
+   "supersedes": [],
+   "file": "longgang-sports-park.json",
+   "ocrPages": 0,
+   "sha256": "54f179cd05eed5009586a67cc0d6a09c7866e82d8e069ed7026fb5c08c119f60"
+  },
+  "nangang-air-passenger": {
+   "area": "桃園航空客運園區(大園南港地區)特定區計畫",
+   "name": "桃園航空貨運園區暨客運園區（大園南港地區）特定區計畫 土地使用分區與都市設計管制要點",
+   "date": "2000-01-21",
+   "docNo": "(89)府工都8995號",
+   "planTitle": "變更桃園航空貨運園區暨客運園區(大園南港地區)特定區計畫(配合區段徵收及都市設計變更計畫暨訂定都市設計管制)案",
+   "pages": [
+    74,
+    133
+   ],
+   "units": [
+    "nangang-air-passenger"
+   ],
+   "supersedes": [],
+   "file": "nangang-air-passenger.json",
+   "ocrPages": 2,
+   "sha256": "63a004c52ff27c51864eb89f66983399498b04f9cb91b6434c2b2585195f2ec8"
+  },
+  "nankan-a10-2025": {
+   "area": "南崁地區都市計畫",
+   "name": "南崁地區都市計畫（A10 車站周邊土地開發計畫）細部計畫都市設計準則",
+   "date": "2025-12-09",
+   "docNo": "府都計1140346261號",
+   "planTitle": "變更南崁地區都市計畫(配合桃園國際機場聯外捷運系統A10車站周邊土地開發計畫)細部計畫(修訂土地使用分區管制要點)案",
+   "pages": [
+    40,
+    44
+   ],
+   "units": [
+    "nankan-a10"
+   ],
+   "supersedes": [
+    "nankan-a10"
+   ],
+   "file": "nankan-a10-2025.json",
+   "ocrPages": 0,
+   "sha256": "93e4f24adfc27988915b911086d50e9efcfcb005b95b3533d081a5676a11d3f2"
+  },
+  "nankan-a10": {
+   "area": "南崁地區都市計畫",
+   "name": "南崁地區都市計畫（A10 車站周邊土地開發計畫）細部計畫都市設計準則",
+   "date": "2020-12-31",
+   "docNo": "府都綜1090311069號",
+   "planTitle": "變更南崁地區都市計畫（配合桃園國際機場聯外捷運系統A10車站周邊土地開發計畫）細部計畫（配合區段徵收工程及人民陳情意見）（第一階段）案",
+   "pages": [
+    45,
+    49
+   ],
+   "units": [
+    "nankan-a10"
+   ],
+   "supersedes": [],
+   "file": "nankan-a10.json",
+   "ocrPages": 0,
+   "sha256": "56bb1f23363b96c6c3de35d4f2db94c7364e95f2b07be6b7d53ccef85c89712b"
+  },
+  "nankan-jingguo": {
+   "area": "南崁地區都市計畫",
+   "name": "南崁地區都市計畫（經國特區第一期開發計畫）細部計畫都市設計管制準則",
+   "date": "2025-12-09",
+   "docNo": "府都計1140346261號",
+   "planTitle": "變更南崁地區都市計畫(經國特區第一期開發計畫)細部計畫(第一階段)(修訂土地使用分區管制要點)案",
+   "pages": [
+    45,
+    51
+   ],
+   "units": [
+    "nankan-jingguo"
+   ],
+   "supersedes": [],
+   "file": "nankan-jingguo.json",
+   "ocrPages": 0,
+   "sha256": "af5493dbfd3d6aed936c6ef77e6458ea6f9785e8d338b4fcc070988e7179f100"
+  },
+  "nankan-north-freeway-school": {
+   "area": "南崁地區都市計畫",
+   "name": "南崁地區都市計畫（高速公路北側，文高一用地變更）都市設計管制準則與生態校園都市設計管制準則",
+   "date": "2025-05-15",
+   "docNo": "府都計1140123640號",
+   "planTitle": "變更南崁地區都市計畫(高速公路北側)細部計畫(文高一用地為住宅區、油業事業用地及文小用地)案",
+   "pages": [
+    56,
+    60
+   ],
+   "units": [
+    "nankan-north-freeway"
+   ],
+   "supersedes": [],
+   "file": "nankan-north-freeway-school.json",
+   "ocrPages": 0,
+   "sha256": "879a2c56a5396382d110c1be81ce224ea76a29ee2d5b575ec9642adfbceb498d"
+  },
+  "pingzhen-shanziding-ind": {
+   "area": "平鎮(山子頂地區)都市計畫",
+   "name": "平鎮（山仔頂地區）都市計畫（部分乙種工業區為住宅區等）細部計畫都市設計管制要點",
+   "date": "2010-03-23",
+   "docNo": "府城規0990092478號",
+   "planTitle": "擬定平鎮（山仔頂地區）都市計畫（部分乙種工業區為住宅區、道路用地、公園用地、兒童遊樂場用地、廣場用地、停車場用地及汙水處理廠用地）細部計畫",
+   "pages": [
+    58,
+    63
+   ],
+   "units": [
+    "pingzhen-shanziding-ind"
+   ],
+   "supersedes": [],
+   "file": "pingzhen-shanziding-ind.json",
+   "ocrPages": 0,
+   "sha256": "916ba4b07ac274e72a0c1a253ec1fa6ac62731c1ab1ed5be0463b5e206d8b85a"
+  },
+  "shimen-history": {
+   "area": "石門都市計畫",
+   "name": "石門歷史風貌地區都市設計準則",
+   "date": "2024-04-12",
+   "docNo": "府都計1130084711號",
+   "planTitle": "變更石門細部計畫(土地使用分區管制要點)(配合石門水庫至新竹聯通管工程)案",
+   "pages": [
+    30,
+    37
+   ],
+   "units": [
+    "shimen-detail"
+   ],
+   "supersedes": [],
+   "file": "shimen-history.json",
+   "ocrPages": 0,
+   "sha256": "0b5a48b5d28fe6f3e9e5b47add9cee20c9385e9883ec05cac9115ad72c02c07b"
+  },
+  "taoyuan-ind-b-residential": {
+   "area": "桃園市都市計畫",
+   "name": "桃園市都市計畫（部分乙種工業區為住宅區等）細部計畫都市設計管制要點",
+   "date": "2025-09-22",
+   "docNo": "府都計1140262257號",
+   "planTitle": "變更桃園市都市計畫（部分乙種工業區為住宅區、公園用地、綠地用地及道路用地；部分農業區為住宅區；部分道路用地修正開發方式）細部計畫(修訂土地使用分區管制要點)案",
+   "pages": [
+    25,
+    28
+   ],
+   "units": [
+    "taoyuan-ind-b-residential"
+   ],
+   "supersedes": [],
+   "file": "taoyuan-ind-b-residential.json",
+   "ocrPages": 0,
+   "sha256": "bc948a8786c3e488489bee10be69c9f11bf3299fd35d82620519e718a2b85d7e"
+  },
+  "taoyuan-tra-underground": {
+   "area": "桃園市都市計畫",
+   "name": "桃園市都市計畫（臺鐵地下化車站周邊及沿線地區）都市設計準則",
+   "date": "2021-06-30",
+   "docNo": "府都綜1100155418號",
+   "planTitle": "訂定桃園市都市計畫(臺鐵都會區捷運化桃園段地下化建設計畫車站周邊及沿線地區)(第一階段)細部計畫土地使用分區管制要點及都市設計準則案",
+   "pages": [
+    13,
+    17
+   ],
+   "units": [
+    "taoyuan-tra-underground"
+   ],
+   "supersedes": [],
+   "file": "taoyuan-tra-underground.json",
+   "ocrPages": 0,
+   "sha256": "d6076fc88538db2def7f3b73e1d05fb7737a43582a86e641f54abbd44b80cb0d"
+  },
+  "taoyuan-wenzhong-north": {
+   "area": "桃園市都市計畫",
+   "name": "桃園市都市計畫（文中北路北側文教區）細部計畫都市設計管制準則",
+   "date": "2011-07-29",
+   "docNo": "府城都1000289713號",
+   "planTitle": "擬定桃園市都市計畫（文中北路北側文教區）細部計畫案",
+   "pages": [
+    31,
+    33
+   ],
+   "units": [
+    "taoyuan-wenzhong-n"
+   ],
+   "supersedes": [],
+   "file": "taoyuan-wenzhong-north.json",
+   "ocrPages": 0,
+   "sha256": "e9d71c1a45e3ca21a0f095366828b400f5085e9dccfa122a97931d82e9c956b1"
+  },
+  "xinwu-monument": {
+   "area": "新屋都市計畫",
+   "name": "新屋細部計畫古蹟保存區周邊地區都市設計原則",
+   "date": "2022-09-08",
+   "docNo": "府都計1110237070號",
+   "planTitle": "變更新屋細部計畫土地使用分區管制要點案",
+   "pages": [
+    24,
+    24
+   ],
+   "units": [
+    "xinwu"
+   ],
+   "supersedes": [],
+   "file": "xinwu-monument.json",
+   "ocrPages": 0,
+   "sha256": "5fb846903f216a6134f3763a83f399dbef96cadf5eeae605634d29e6c8d40833"
+  },
+  "yangmei-fugang-2025": {
+   "area": "楊梅鎮(富岡、豐野地區)都市計畫",
+   "name": "楊梅鎮（富岡、豐野地區）細部計畫都市設計準則",
+   "date": "2025-09-22",
+   "docNo": "府都計1140262257號",
+   "planTitle": "變更楊梅鎮(富岡、豐野地區)細部計畫(修訂土地使用分區管制要點)案",
+   "pages": [
+    33,
+    37
+   ],
+   "units": [
+    "yangmei-fugang"
+   ],
+   "supersedes": [
+    "yangmei-fugang"
+   ],
+   "file": "yangmei-fugang-2025.json",
+   "ocrPages": 0,
+   "sha256": "85faf6084446658f8d341e29eae7bd140b8b1614001f1a6d5ab02937f9f03816"
+  },
+  "yangmei-fugang-railyard": {
+   "area": "楊梅鎮(富岡、豐野地區)都市計畫",
+   "name": "楊梅鎮（富岡、豐野地區）細部計畫（配合臺鐵富岡電聯車基地興建工程）都市設計管制準則",
+   "date": "2008-11-10",
+   "docNo": "府城規0970365697號",
+   "planTitle": "擬定楊梅鎮（富岡、豐野地區）細部計畫（配合台鐵富岡電聯車基地興建工程）案",
+   "pages": [
+    28,
+    33
+   ],
+   "units": [
+    "yangmei-fugang"
+   ],
+   "supersedes": [],
+   "file": "yangmei-fugang-railyard.json",
+   "ocrPages": 5,
+   "sha256": "6c6ab31a41aa28260abe7e95579bff4d878a7c66b5869b84fd4e782aa053dac9"
+  },
+  "yangmei-fugang": {
+   "area": "楊梅鎮(富岡、豐野地區)都市計畫",
+   "name": "楊梅（富岡、豐野地區）細部計畫都市設計準則",
+   "date": "2022-11-15",
+   "docNo": "府都計1110313644號",
+   "planTitle": "變更楊梅(富岡、豐野地區)細部計畫(第三次通盤檢討)(土地使用分區管制要點)(第一階段)案",
+   "pages": [
+    28,
+    32
+   ],
+   "units": [
+    "yangmei-fugang"
+   ],
+   "supersedes": [],
+   "file": "yangmei-fugang.json",
+   "ocrPages": 0,
+   "sha256": "4a4941efdac2d0c350cc7b1d20979f8a9a3a72256385061740109e73ccffb0b2"
+  },
+  "yangmei-youshi-park": {
+   "area": "楊梅都市計畫",
+   "name": "楊梅都市計畫（幼獅路一段東側產業遊樂區）細部計畫都市設計準則",
+   "date": "2022-11-14",
+   "docNo": "府都計1110312033號",
+   "planTitle": "擬定楊梅都市計畫(幼獅路一段東側產業遊樂區)細部計畫案",
+   "pages": [
+    114,
+    118
+   ],
+   "units": [
+    "yangmei-youshi-park"
+   ],
+   "supersedes": [],
+   "file": "yangmei-youshi-park.json",
+   "ocrPages": 0,
+   "sha256": "5801d138bf85c968ce527dc3de7a07f19ee0247191428b25179589ba00075b77"
+  },
+  "zhongli-ic-a20-2026": {
+   "area": "高速公路中壢及內壢交流道附近特定區計畫",
+   "name": "高速公路中壢及內壢交流道附近特定區計畫（A20 車站周邊土地開發計畫）細部計畫都市設計準則",
+   "date": "2026-03-13",
+   "docNo": "府都計1150059623號",
+   "planTitle": "變更高速公路中壢及內壢交流道附近特定區計畫(配合桃園國際機場聯外捷運系統A20車站周邊土地開發計畫)細部計畫(修訂土地使用分區管制要點)案",
+   "pages": [
+    47,
+    50
+   ],
+   "units": [
+    "zhongli-ic-a20"
+   ],
+   "supersedes": [
+    "zhongli-ic-a20"
+   ],
+   "file": "zhongli-ic-a20-2026.json",
+   "ocrPages": 0,
+   "sha256": "fdb16724ad745794dbfcfd5645e9f6b99007b1033c8b5ec6de601b7b6e804a10"
+  },
+  "zhongli-ic-a20": {
+   "area": "高速公路中壢及內壢交流道附近特定區計畫",
+   "name": "高速公路中壢及內壢交流道附近特定區計畫（A20 車站周邊土地開發計畫）細部計畫都市設計管制準則",
+   "date": "2019-12-10",
+   "docNo": "府都計1080257587號",
+   "planTitle": "擬定高速公路中壢及內壢交流道附近特定區計畫（配合桃園國際機場聯外捷運系統A20車站周邊土地開發計畫）細部計畫案(有增額容積規定)",
+   "pages": [
+    78,
+    84
+   ],
+   "units": [
+    "zhongli-ic-a20"
+   ],
+   "supersedes": [],
+   "file": "zhongli-ic-a20.json",
+   "ocrPages": 0,
+   "sha256": "697cb13e2b9024bc8566f06b6d1373e253b04a8861b953c170c269040a885b84"
+  },
+  "zhongli-ic-a21": {
+   "area": "高速公路中壢及內壢交流道附近特定區計畫",
+   "name": "高速公路中壢及內壢交流道附近特定區計畫（A21 車站周邊土地開發計畫）細部計畫都市設計準則",
+   "date": "2026-03-13",
+   "docNo": "府都計1150059623號",
+   "planTitle": "變更高速公路中壢及內壢交流道附近特定區計畫（配合桃園國際機場聯外捷運系統A21車站周邊土地開發計畫）細部計畫(修訂土地使用分區管制要點)案",
+   "pages": [
+    42,
+    46
+   ],
+   "units": [
+    "zhongli-ic-a21"
+   ],
+   "supersedes": [],
+   "file": "zhongli-ic-a21.json",
+   "ocrPages": 0,
+   "sha256": "2dfa612e2d84e22a872cb3554d19d105c14be624907da0bde8e45f78babc00c1"
+  },
+  "zhongli-pingzhen-a21": {
+   "area": "中壢平鎮都市計畫",
+   "name": "中壢平鎮主要計畫（A21 車站周邊土地開發計畫）細部計畫都市設計準則",
+   "date": "2026-03-13",
+   "docNo": "府都計1150059623號",
+   "planTitle": "變更中壢平鎮主要計畫（配合桃園國際機場聯外捷運系統建設計畫A21車站周邊土地開發計畫）細部計畫(修訂土地使用分區管制要點)案",
+   "pages": [
+    44,
+    48
+   ],
+   "units": [
+    "zhongli-pingzhen-a21"
+   ],
+   "supersedes": [],
+   "file": "zhongli-pingzhen-a21.json",
+   "ocrPages": 0,
+   "sha256": "924318601922a12f508c0bb33aafa904087d04cec3a675f647fafe169a701965"
+  },
+  "zhongli-pingzhen-laojie-river": {
+   "area": "中壢平鎮都市計畫",
+   "name": "中壢平鎮都市擴大修訂計畫（老街溪兩側地區都市更新第一期開發計畫）細部計畫都市設計管制準則",
+   "date": "2023-12-14",
+   "docNo": "府都計1120344440號",
+   "planTitle": "變更中壢平鎮主要計畫(配合老街溪兩側地區都市更新第一期開發計畫)細部計畫土地使用分區管制要點案",
+   "pages": [
+    29,
+    33
+   ],
+   "units": [
+    "zhongli-pingzhen-laojie-river"
+   ],
+   "supersedes": [],
+   "file": "zhongli-pingzhen-laojie-river.json",
+   "ocrPages": 0,
+   "sha256": "277807948b1035a04202521f0fccc010bcb6911f010a3977501b5caed47ea3b6"
+  },
+  "zhongli-pingzhen-sports-park": {
+   "area": "中壢平鎮都市計畫",
+   "name": "中壢平鎮主要計畫（運動公園生活園區整體開發計畫）細部計畫都市設計準則",
+   "date": "2026-05-22",
+   "docNo": "府都綜1150132475號",
+   "planTitle": "變更中壢平鎮主要計畫（配合運動公園生活園區整體開發計畫）細部計畫（修訂體育場用地土地使用分區管制要點）案",
+   "pages": [
+    69,
+    72
+   ],
+   "units": [
+    "zhongli-pingzhen-sports-park"
+   ],
+   "supersedes": [],
+   "file": "zhongli-pingzhen-sports-park.json",
+   "ocrPages": 0,
+   "sha256": "8e996de885773a8b871fba04838cbca0e374526fe1238265856c1fe77d500c80"
+  },
+  "zhongli-pingzhen-tra-2021": {
+   "area": "中壢平鎮都市計畫",
+   "name": "中壢平鎮都市計畫（臺鐵地下化車站周邊及沿線地區）都市設計準則（110 年）",
+   "date": "2021-06-30",
+   "docNo": "府都綜1100156708號",
+   "planTitle": "訂定中壢平鎮主要計畫(臺鐵都會區捷運化桃園段地下化建設計畫車站周邊及沿線地區) (第一階段)細部計畫土地使用分區管制要點及都市設計準則案",
+   "pages": [
+    17,
+    22
+   ],
+   "units": [
+    "zhongli-pingzhen-tra-underground"
+   ],
+   "supersedes": [],
+   "file": "zhongli-pingzhen-tra-2021.json",
+   "ocrPages": 0,
+   "sha256": "3bbf937a251b7be643419e5c40f3f0687b6f809c77d223f509d06acbf2fee39d"
+  },
+  "zhongli-pingzhen-tra": {
+   "area": "中壢平鎮都市計畫",
+   "name": "中壢平鎮細部計畫（臺鐵地下化車站周邊及沿線地區）都市設計準則（111 年）",
+   "date": "2022-03-21",
+   "docNo": "府都計1110058603號",
+   "planTitle": "變更中壢平鎮細部計畫(土地使用分區管制要點)(修訂停車場用地(兼供捷運使用)規定)案",
+   "pages": [
+    44,
+    45
+   ],
+   "units": [
+    "zhongli-pingzhen-tra-underground",
+    "zhongli-pingzhen-detail"
+   ],
+   "supersedes": [
+    "zhongli-pingzhen-tra-2021"
+   ],
+   "file": "zhongli-pingzhen-tra.json",
+   "ocrPages": 0,
+   "sha256": "9254ed0888676cd39c160738746ce3675c7923142fd86567cc5a3c99913800e0"
+  },
+  "zhongli-pingzhen-tzuchi": {
+   "area": "中壢平鎮都市計畫",
+   "name": "中壢平鎮主要計畫（慈濟慈善事業中壢園區）細部計畫都市設計管制準則",
+   "date": "2021-06-21",
+   "docNo": "府都計1100138570號",
+   "planTitle": "擬定中壢平鎮主要計畫(部分農業區為社會福利專用區、水利事業專用區及公園用地)(供慈濟慈善事業中壢園區使用)細部計畫案",
+   "pages": [
+    48,
+    51
+   ],
+   "units": [
+    "zhongli-pingzhen-tzuchi"
+   ],
+   "supersedes": [],
+   "file": "zhongli-pingzhen-tzuchi.json",
+   "ocrPages": 0,
+   "sha256": "dfc410264dad0db6089eb04af1fa5fb20cf1869975f93ed7a457da5a7731535f"
+  },
+  "zhongli-pingzhen-zhongyuan-camp": {
+   "area": "中壢平鎮都市計畫",
+   "name": "中壢平鎮主要計畫（中原營區整體開發）細部計畫都市設計管制要點",
+   "date": "2022-07-05",
+   "docNo": "府都計字第1110176765號",
+   "planTitle": "擬定中壢平鎮主要計畫（配合中原營區整體開發）細部計畫案",
+   "pages": [
+    56,
+    57
+   ],
+   "units": [
+    "zhongli-pingzhen-zhongyuan-camp"
+   ],
+   "supersedes": [],
+   "file": "zhongli-pingzhen-zhongyuan-camp.json",
+   "ocrPages": 0,
+   "sha256": "fc0fafd25b91c402b7f6f3718bbaaec63b921f4f59b5560a88cefc777c7d8130"
+  },
+  "zonggwan-west-warehouse": {
+   "area": "縱貫公路桃園內壢間都市計畫",
+   "name": "縱貫公路桃園內壢間都市計畫（西側倉儲區等變更為住宅區）細部計畫都市設計管制準則",
+   "date": "2016-10-25",
+   "docNo": "府都計1050232280號",
+   "planTitle": "變更變更縱貫公路桃園內壢間都市計畫(計畫區西側倉儲區、周遭南北農業區、綠地及部分鐵路用地為住宅區、道路用地)細部計畫案",
+   "pages": [
+    110,
+    118
+   ],
+   "units": [
+    "zonggwan-west-warehouse"
+   ],
+   "supersedes": [],
+   "file": "zonggwan-west-warehouse.json",
+   "ocrPages": 0,
+   "sha256": "8341a6466a369cc13e397f3b4961fdbbb53b45f1268b30a2aaab92aefc01cf8f"
+  }
+ }
+}

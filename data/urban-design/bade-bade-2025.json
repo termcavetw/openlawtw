@@ -1,0 +1,18 @@
+{
+ "id": "bade-bade-2025",
+ "book": "PF000002001404",
+ "pages": [
+  43,
+  47
+ ],
+ "name": "八德（八德地區）細部計畫都市設計準則",
+ "heading": "柒、變更後都市設計準則",
+ "scope": "八德（八德地區）細部計畫整體開發地區（新增地區）。",
+ "units": [
+  "bade-bade-detail"
+ ],
+ "supersedes": [
+  "bade-bade"
+ ],
+ "sha256": "a47f8149235d52ac87f77b48231f775c6cfad13b5d49cab0e8bc1543a10a7d66"
+}

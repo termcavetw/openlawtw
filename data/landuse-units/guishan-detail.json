@@ -1,0 +1,122 @@
+{
+ "id": "guishan-detail",
+ "area": "龜山都市計畫",
+ "unit": "龜山細部計畫 土地使用分區管制要點（全區通用）",
+ "scope": "龜山都市計畫區。已公告實施的細部計畫地區（不含僅單獨訂定土管要點者）細部計畫另有規定者從其規定，未載明者適用本要點（第二點）。",
+ "method": "以 2022-07-21 公告的完整土管要點為底；條文取自原檔文字層。數字表（zones）由條文自動擷取後人工檢查，可能不完整，沒列到的分區請讀條文；退縮等規定以條文為準。",
+ "checked": "2026-12-14",
+ "base": {
+  "id": "PF000005000426",
+  "points": 23,
+  "ocrChecked": []
+ },
+ "tables": {
+  "3": "本點含表格，原檔文字層排版已打散；數字見 zones。",
+  "10": "本點含表格，原檔文字層排版已打散；數字見 zones。"
+ },
+ "zones": [
+  {
+   "zone": "第一種住宅區",
+   "coverage": 60,
+   "floorArea": 200,
+   "point": "3"
+  },
+  {
+   "zone": "第二種住宅區",
+   "coverage": 40,
+   "floorArea": 260,
+   "point": "3"
+  },
+  {
+   "zone": "商業區",
+   "coverage": 80,
+   "floorArea": 320,
+   "point": "4"
+  },
+  {
+   "zone": "乙種工業區",
+   "coverage": 70,
+   "floorArea": 210,
+   "point": "5"
+  },
+  {
+   "zone": "宗教專用區",
+   "coverage": 40,
+   "floorArea": 120,
+   "point": "6"
+  },
+  {
+   "zone": "文教區",
+   "coverage": 50,
+   "floorArea": 200,
+   "point": "7"
+  },
+  {
+   "zone": "電信專用區",
+   "coverage": 50,
+   "floorArea": 250,
+   "point": "8"
+  },
+  {
+   "zone": "機關用地",
+   "coverage": 50,
+   "floorArea": 250,
+   "point": "9"
+  },
+  {
+   "zone": "學校用地（國中以下）",
+   "coverage": 50,
+   "floorArea": 150,
+   "point": "10"
+  },
+  {
+   "zone": "學校用地（高中職，含私立職校）",
+   "coverage": 50,
+   "floorArea": 200,
+   "point": "10"
+  },
+  {
+   "zone": "私立銘傳大學用地",
+   "coverage": 40,
+   "floorArea": 160,
+   "point": "11"
+  },
+  {
+   "zone": "市場用地",
+   "coverage": 60,
+   "floorArea": 240,
+   "point": "12"
+  },
+  {
+   "zone": "郵政事業用地",
+   "coverage": 50,
+   "floorArea": 250,
+   "point": "13"
+  }
+ ],
+ "setbacks": [],
+ "overlays": [],
+ "related": [
+  {
+   "id": "PF000005000427",
+   "relation": "主要計畫",
+   "note": "111 年主要計畫土管要點專案通盤檢討（同日公告）。"
+  },
+  {
+   "id": "PF000005000471",
+   "relation": "沿革",
+   "note": "95 年第三次通盤檢討（OCR）。"
+  },
+  {
+   "id": "PF000005000113",
+   "relation": "沿革",
+   "note": "84 年土管要點專案通盤檢討（OCR）。"
+  }
+ ],
+ "needsReview": [
+  {
+   "point": "2",
+   "issue": "基地若在已公告的細部計畫（如陸光二村、陸光三村、精忠五村、部分工業區變更為商業區等）內，先依該細部計畫書。"
+  }
+ ]
+}
