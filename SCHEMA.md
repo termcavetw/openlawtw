@@ -150,7 +150,7 @@ index.json 每部法規的 transcriptions 列出有整理的附件（attachment 
 部分縣市法規網拒絕國外連線（GitHub 上的每週同步連不到）：可用臺灣網路的瀏覽器把頁面與附件存成 {url: base64} 包，再用 scripts/import-local-pages.py（法規頁，交給 sync-laws.py --add-only --only-laws 解析）與 sync-attachments.py --import（附件）匯入。抓不到時保留上次擷取的內容。
 
 ## 最近變更與各地同步狀態
-manifest.recentChanges：最近 90 天內本庫觀測到有變動的法規，依版本封存（data/history.json、data/versions）比對每部法規最新兩次封存，[{id, name, region, modified（現行修正日期）, recordedAt（本庫觀測時間，不是官方日期）, kinds, changedArticles}]。kinds：條文修正（條文與修正日期都變）、條文差異（修正日期未變，多為官方勘誤或本庫重新解析）、註記移除／註記新增（如「函告…無效」註記）、附件更新、修正日期、名稱；只有空白差異的不列。manifest.regionSync：各地區法規數、最近與最久一次向官方核對的時間（newestRetrieved、oldestRetrieved）、最近一次每週同步連不到或需人工確認的筆數（failedLastWeeklyRun），以及該次同步時間 lastWeeklyRun；有失敗的地區另有 refreshedSinceRun（之後已從臺灣補抓核對，retrieved 晚於該次同步）、notRefreshed（仍未核對、且仍在本庫的筆數）與 failureReason（一則原因）。每週同步在 GitHub（國外）執行，拒絕國外連線的縣市網站一定失敗，要看 notRefreshed 判斷資料是否過時。連線失敗的原因會附上逐位址的 TCP 結果（如「IPv4 …: timed out」），手動檢查可跑 .github/workflows/probe.yml 或 scripts/probe-hosts.py。兩者都只在 public manifest。
+manifest.recentChanges：最近 90 天內本庫觀測到有變動的法規，依版本封存（data/history.json、data/versions）比對每部法規最新兩次封存，[{id, name, region, modified（現行修正日期）, recordedAt（本庫觀測時間，不是官方日期）, kinds, changedArticles}]。kinds：條文修正（條文與修正日期都變）、條文差異（修正日期未變，多為官方勘誤或本庫重新解析）、註記移除／註記新增（如「函告…無效」註記）、附件更新、修正日期、名稱；只有空白差異的不列。manifest.regionSync：各地區法規數、最近與最久一次向官方核對的時間（newestRetrieved、oldestRetrieved）、最近一次每週同步連不到或需人工確認的筆數（failedLastWeeklyRun），以及該次同步時間 lastWeeklyRun；有失敗的地區另有 refreshedSinceRun（之後已從臺灣補抓核對，retrieved 晚於該次同步）、notRefreshed（仍未核對、且仍在本庫的筆數）與 failureReason（仍未核對的法規中的一則原因；全部補抓後不列）。每週同步在 GitHub（國外）執行，拒絕國外連線的縣市網站一定失敗，要看 notRefreshed 判斷資料是否過時。連線失敗的原因會附上逐位址的 TCP 結果（如「IPv4 …: timed out」），手動檢查可跑 .github/workflows/probe.yml 或 scripts/probe-hosts.py。兩者都只在 public manifest。
 
 ## 查找與離線
 索引只儲存文件位置與 CJK 字元、雙字的 delta-varint/base64 posting lists，沒有再次複製整段原文。候選交集後才載入對應法規／函釋，並用精確條號、別名、全部關鍵字及原文再驗證。
@@ -173,6 +173,8 @@ Service Worker 管理下的已知法規網址由已驗證介面開啟，再讀�
 
 `Law.document` 保存官方 PDF 的來源、來源頁、頁數、SHA-256、擷取日及版本說明。PDF 與逐頁抽取文字由 `data/documents/catalog.json` 管理；`manifest.documents[lawId]` 指向按需下載的內容定址分片（原始 PDF base64 + 頁面搜尋文字）。PDF 原始位元組保留，不重繪尺寸圖。`coverage: link` 仍表示尚無結構化全文，UI 另顯示「圖文 PDF」；不能用文字抽取代替官方圖表。PDF 日期獨立於 MOI 索引修正日期，重新抓取 HTML 不等於更新 PDF。
 
+
+每週同步遇到以原文文件收錄、且文件取自該法規頁本身的法規（沒有專用解析器者），不再切條文，而是核對官方頁面與收錄的文件是否相同：HTML 文件比對正文（去除空白），PDF 文件比對頁面附件是否仍是同一個檔案連結。相同就更新擷取時間（status「已核對官方頁面（內容與收錄的原文文件相同）」）；不同則保留舊資料並回報「需重新收錄文件」。
 
 ## 原文文件與全站文件搜尋（2026-09-29）
 

@@ -335,9 +335,9 @@
     "新竹縣-FL026964": {
       "url": "https://hclaw.hsinchu.gov.tw/law/LawContent.aspx?id=FL026964",
       "format": "html",
-      "sha256": "30c6544f308867a9fa51cc24e556cc84e04c2a25311a906fbcc21ab4821506d0",
+      "sha256": "529945dafdd03c7d2615841586548c7d14742844efdfd2a70027e4eca2c13f70",
       "hashScope": "downloaded-html-file",
-      "observedAt": "2026-11-28T06:39:15+00:00"
+      "observedAt": "2026-12-16T02:55:52+00:00"
     },
     "新竹市-FL022481": {
       "url": "https://law.hccg.gov.tw/LawContent.aspx?id=FL022481",
@@ -349,23 +349,23 @@
     "苗栗縣-FL026450": {
       "url": "https://law.miaoli.gov.tw/glrsnewsout/LawContent.aspx?id=FL026450",
       "format": "html",
-      "sha256": "7473276179ed05efd2f82fa604c4847152bed728a64f724ba4cff6f884dd9eab",
+      "sha256": "efa5a1699dc2b9aefbb4dc64552d0062beac22691c99921b7ef5cedfa1e6858c",
       "hashScope": "downloaded-html-file",
-      "observedAt": "2026-12-07T01:59:47+00:00"
+      "observedAt": "2026-12-16T02:55:52+00:00"
     },
     "臺東縣-FL021926": {
       "url": "https://law.taitung.gov.tw/LawContent.aspx?id=FL021926",
       "format": "html",
-      "sha256": "e6f8f21d06825808c395ef369b9062b767c6188c83115ed007759d4ab18303e1",
+      "sha256": "4d333f8e4fa9a2a0b8c1a167d71b030017db9fb68a39026a46dc0e1b7dc281a0",
       "hashScope": "downloaded-html-file",
-      "observedAt": "2026-11-28T06:39:19+00:00"
+      "observedAt": "2026-12-16T02:55:52+00:00"
     },
     "澎湖縣-FL026758": {
       "url": "https://law.penghu.gov.tw/glrsnewsout/LawContent.aspx?id=FL026758",
       "format": "html",
-      "sha256": "6ffd476ded759a162e75a053459171d51349eb349c7eca2ed6455b92f350a572",
+      "sha256": "1e4a9fcd5033650843f4195fc95dc9dde876bb3047d5f84439787f6777bdec3d",
       "hashScope": "downloaded-html-file",
-      "observedAt": "2026-11-28T06:39:18+00:00"
+      "observedAt": "2026-12-16T02:55:52+00:00"
     },
     "南投縣-FL021919": {
       "url": "https://glrs.nantou.gov.tw/glrsout/LawContent.aspx?id=FL021919",
@@ -412,16 +412,16 @@
     "內政部-GL000734": {
       "url": "https://glrs.moi.gov.tw/LawContent.aspx?id=GL000734",
       "format": "html",
-      "sha256": "dc52ec7a5385f2ef425cfb1a49726b0bd35a4fee568747aa42ea075d6705f246",
+      "sha256": "97b50ca9b95e30c95357322f5e30f2f51b310e26556c2b1cae79f25a238b7774",
       "hashScope": "downloaded-html-file",
-      "observedAt": "2026-11-28T06:39:16+00:00"
+      "observedAt": "2026-12-16T02:55:52+00:00"
     },
     "內政部-GL000180": {
       "url": "https://glrs.moi.gov.tw/LawContent.aspx?id=GL000180",
       "format": "html",
-      "sha256": "64a418b87587ade3626e41e8a4a6085b72c06439ad936525ee070532d8da15b0",
+      "sha256": "288db4e4404082ff5688fc87742f6a757208650f302a35105c159e94f5b276ce",
       "hashScope": "downloaded-html-file",
-      "observedAt": "2026-11-28T06:39:16+00:00"
+      "observedAt": "2026-12-16T02:55:52+00:00"
     },
     "彰化縣-FL031576": {
       "url": "https://lawsearch.chcg.gov.tw/GLRSNEWSOUT/LawContent.aspx?id=FL031576",
@@ -433,9 +433,9 @@
     "農業部-FL014521": {
       "url": "https://law.moa.gov.tw/LawContent.aspx?id=FL014521",
       "format": "html",
-      "sha256": "5d416d1af4e9ae1a21a7583501c1a53297c6d6719385a26c9ff0993c2d8d3f4b",
+      "sha256": "1b7bbca55454e6396c6a95ca10fb03b8b43470de3e4e5ea406c24e9ee5880db1",
       "hashScope": "downloaded-html-file",
-      "observedAt": "2026-09-28T01:56:51+00:00"
+      "observedAt": "2026-12-16T02:55:52+00:00"
     },
     "彰化縣-FL026531": {
       "url": "https://lawsearch.chcg.gov.tw/GLRSNEWSOUT/LawContent.aspx?id=FL026531",
@@ -517,9 +517,9 @@
     "連江縣-GL000083": {
       "url": "https://law.matsu.gov.tw/LawContent.aspx?id=GL000083",
       "format": "html",
-      "sha256": "39148c494f84bf0ced2fc819182e9ac79bb9368405eeb3fd30b6aa9722a54a33",
+      "sha256": "0e34c7382e73d49c26afc50f6b228c39914718c7039b018aa39e73a0b738ad99",
       "hashScope": "downloaded-html-file",
-      "observedAt": "2026-09-28T04:36:26+00:00"
+      "observedAt": "2026-12-16T02:55:52+00:00"
     },
     "連江縣-GL000088": {
       "url": "https://law.matsu.gov.tw/LawContent.aspx?id=GL000088",
@@ -804,9 +804,9 @@
     "臺南市-GL002067": {
       "url": "https://law01.tainan.gov.tw/glrsnewsout/LawContent.aspx?id=GL002067",
       "format": "html",
-      "sha256": "f9971d05fc362b3721e5a0df1be8beded02d43e1ee950f50b77dbac1f15ed028",
+      "sha256": "9f6e3cdd5bf3b863f2c9fe730d024434c0b3e3991951af0a17349cc072d2fc38",
       "hashScope": "downloaded-html-file",
-      "observedAt": "2026-09-28T03:31:30+00:00"
+      "observedAt": "2026-12-16T02:55:52+00:00"
     },
     "臺南市-GL002046": {
       "url": "https://law01.tainan.gov.tw/glrsnewsout/LawContent.aspx?id=GL002046",
@@ -863,13 +863,6 @@
       "sha256": "40c1d42e905a9806ced7ea8a77b261847b6a67f8a7b83cbcb172732d749885cc",
       "hashScope": "downloaded-html-file",
       "observedAt": "2026-12-14T09:06:44+00:00"
-    },
-    "臺南市-FL057950": {
-      "url": "https://law01.tainan.gov.tw/glrsnewsout/LawContent.aspx?id=FL057950",
-      "format": "html",
-      "sha256": "d3fb4e273a3374f281b795c27b9199651da412d77db09adbb3dab159d433847c",
-      "hashScope": "downloaded-html-file",
-      "observedAt": "2026-09-28T03:31:56+00:00"
     },
     "臺南市-GL000655": {
       "url": "https://law01.tainan.gov.tw/glrsnewsout/LawContent.aspx?id=GL000655",
@@ -1092,9 +1085,9 @@
     "屏東縣-FL026602": {
       "url": "https://ptlaw.pthg.gov.tw/LawContent.aspx?id=FL026602",
       "format": "html",
-      "sha256": "5a83b1f5d903658c0f8ca8f447f604faa6a742701d619432451aab2895a96570",
+      "sha256": "362c3b1e4116c411ecd81b59d7ff1b55fa4259145850bee200e9b76d62e1e932",
       "hashScope": "downloaded-html-file",
-      "observedAt": "2026-11-28T06:39:20+00:00"
+      "observedAt": "2026-12-16T02:55:52+00:00"
     },
     "南投縣-GL000654": {
       "url": "https://glrs.nantou.gov.tw/glrsout/LawContent.aspx?id=GL000654",
@@ -1106,16 +1099,16 @@
     "屏東縣-FL026596": {
       "url": "https://ptlaw.pthg.gov.tw/LawContent.aspx?id=FL026596",
       "format": "html",
-      "sha256": "8f93a9272535510cc049e4394f3dcc3f2bc9de967849fbcafa747e7c30bd0b8a",
+      "sha256": "99d4bacdfdb08d8e906034800d1d6c31b0627bd7e964ef0a0df02f9322934b92",
       "hashScope": "downloaded-html-file",
-      "observedAt": "2026-11-28T06:39:20+00:00"
+      "observedAt": "2026-12-16T02:55:52+00:00"
     },
     "屏東縣-FL052537": {
       "url": "https://ptlaw.pthg.gov.tw/LawContent.aspx?id=FL052537",
       "format": "html",
-      "sha256": "4e0cfeec32003092a04b7896a3b404afea6f3a1fa715ec5485628297542215e1",
+      "sha256": "ef260b5a79172b8303143969f1a2218779e56863e9b9f57dfca33f335a13ab91",
       "hashScope": "downloaded-html-file",
-      "observedAt": "2026-11-28T06:39:20+00:00"
+      "observedAt": "2026-12-16T02:55:52+00:00"
     },
     "南投縣-FL053762": {
       "url": "https://glrs.nantou.gov.tw/glrsout/LawContent.aspx?id=FL053762",
@@ -1127,72 +1120,72 @@
     "屏東縣-GL000114": {
       "url": "https://ptlaw.pthg.gov.tw/LawContent.aspx?id=GL000114",
       "format": "html",
-      "sha256": "2a50e4d268517c9e783458cdc8e49fc392afe838616beb95a773656ecb41fe3d",
+      "sha256": "f5c88ea6eaa997fcc7743cb4a8aba91d99ed6fa7c3b14a5e3f2387b5059d9cda",
       "hashScope": "downloaded-html-file",
-      "observedAt": "2026-11-28T06:39:20+00:00"
+      "observedAt": "2026-12-16T02:55:52+00:00"
     },
     "屏東縣-GL000545": {
       "url": "https://ptlaw.pthg.gov.tw/LawContent.aspx?id=GL000545",
       "format": "html",
-      "sha256": "d9cccdb2480878a81d38a725f6841627c83372e4a69cf00f95d04077058c1002",
+      "sha256": "a5e3e04ba4b762faf77f8596a264f49b47ae2f2ce6ade2f018240426e0352012",
       "hashScope": "downloaded-html-file",
-      "observedAt": "2026-11-28T06:39:20+00:00"
+      "observedAt": "2026-12-16T02:55:52+00:00"
     },
     "屏東縣-GL000100": {
       "url": "https://ptlaw.pthg.gov.tw/LawContent.aspx?id=GL000100",
       "format": "html",
-      "sha256": "28c449f81a9f1f379bf7f2b93153fb194b030fcabd40dbec790c0e7fabb02606",
+      "sha256": "e3e9636b4c61f58bf3bdff6247642123ab391e05cefad0f10d20df1998bd3c50",
       "hashScope": "downloaded-html-file",
-      "observedAt": "2026-11-28T06:39:20+00:00"
+      "observedAt": "2026-12-16T02:55:52+00:00"
     },
     "屏東縣-GL000596": {
       "url": "https://ptlaw.pthg.gov.tw/LawContent.aspx?id=GL000596",
       "format": "html",
-      "sha256": "dcb3545f6a500c4ac64848fc80645b1e533e7d0c160898d035335d54cc9f1744",
+      "sha256": "a1e92036b3817115d6f143a8ea480b0bab3032207a8c30dffff66fc1a10ac067",
       "hashScope": "downloaded-html-file",
-      "observedAt": "2026-11-28T06:39:20+00:00"
+      "observedAt": "2026-12-16T02:55:52+00:00"
     },
     "屏東縣-GL000688": {
       "url": "https://ptlaw.pthg.gov.tw/LawContent.aspx?id=GL000688",
       "format": "html",
-      "sha256": "233cac5d2f8613bd84ecce93ef7e4326ee65272367efd34bdefebbb57f55f842",
+      "sha256": "15e616553a2376463e1cfbcca23638059baf01213f53f4c4848b0df356b7d09b",
       "hashScope": "downloaded-html-file",
-      "observedAt": "2026-11-28T06:39:20+00:00"
+      "observedAt": "2026-12-16T02:55:52+00:00"
     },
     "屏東縣-GL000222": {
       "url": "https://ptlaw.pthg.gov.tw/LawContent.aspx?id=GL000222",
       "format": "html",
-      "sha256": "3edfe476788728ff4b30b41a6a4bf678a445f4377ba82fa29b42b825b49d3f17",
+      "sha256": "52d1a256a8f1b2d28045d82a6f19eccffc41d36b7703c24de15734d1e5571121",
       "hashScope": "downloaded-html-file",
-      "observedAt": "2026-11-28T06:39:20+00:00"
+      "observedAt": "2026-12-16T02:55:52+00:00"
     },
     "屏東縣-GL000507": {
       "url": "https://ptlaw.pthg.gov.tw/LawContent.aspx?id=GL000507",
       "format": "html",
-      "sha256": "4021d59065c21243ee64db13d020f60ab103719b3d4a21b01dc7c193bdfd4944",
+      "sha256": "46d588000ac0abad328b48e46926cfff2106904c37c4ff355635cf061634a52e",
       "hashScope": "downloaded-html-file",
-      "observedAt": "2026-11-28T06:39:20+00:00"
+      "observedAt": "2026-12-16T02:55:52+00:00"
     },
     "屏東縣-GL000288": {
       "url": "https://ptlaw.pthg.gov.tw/LawContent.aspx?id=GL000288",
       "format": "html",
-      "sha256": "bb16e35638d9c0bb550b5684a20382911b5bcf2f69b199b584868649d0621876",
+      "sha256": "518dec9f6cbcad260c317e55d1e04a855646f0f458aaa721d0669fe28a9f87ab",
       "hashScope": "downloaded-html-file",
-      "observedAt": "2026-11-28T06:39:20+00:00"
+      "observedAt": "2026-12-16T02:55:52+00:00"
     },
     "屏東縣-GL000874": {
       "url": "https://ptlaw.pthg.gov.tw/LawContent.aspx?id=GL000874",
       "format": "html",
-      "sha256": "3dffe03be2da72bae2c6c04b8e11467879c8739221a728156eea54f3d289a82a",
+      "sha256": "a9a2b0b04967bb20353787b41a0b736e429063973378ff9c61eede3c33bc183c",
       "hashScope": "downloaded-html-file",
-      "observedAt": "2026-11-28T06:39:20+00:00"
+      "observedAt": "2026-12-16T02:55:52+00:00"
     },
     "屏東縣-GL000887": {
       "url": "https://ptlaw.pthg.gov.tw/LawContent.aspx?id=GL000887",
       "format": "html",
-      "sha256": "c8c8ca8b511856191ccdc0ade8aa1e9ec929004c5ad7a64c647ac9cf050dfafa",
+      "sha256": "53b18ccf8c467a739ee26a28b9300bd06fa1337371087731c5e75168844ace93",
       "hashScope": "downloaded-html-file",
-      "observedAt": "2026-11-28T06:39:20+00:00"
+      "observedAt": "2026-12-16T02:55:52+00:00"
     },
     "彰化縣-FL087989": {
       "url": "https://lawsearch.chcg.gov.tw/GLRSNEWSOUT/LawContent.aspx?id=FL087989",
@@ -1638,121 +1631,121 @@
     "新竹縣-FL047846": {
       "url": "https://hclaw.hsinchu.gov.tw/law/LawContent.aspx?id=FL047846",
       "format": "html",
-      "sha256": "0c8296ecb1dc27c39f37df095e3cbfad77e2884a0230a688d6f245249c87d541",
+      "sha256": "63eacde37d059c73aa18c9e67e9a6ea8f51d214cf6dc04914f7f0652d7ea1708",
       "hashScope": "downloaded-html-file",
-      "observedAt": "2026-11-28T06:39:15+00:00"
+      "observedAt": "2026-12-16T02:55:52+00:00"
     },
     "新竹縣-GL000615": {
       "url": "https://hclaw.hsinchu.gov.tw/law/LawContent.aspx?id=GL000615",
       "format": "html",
-      "sha256": "257be146a0ce2e183afab7a8130d42a485bbf044d958238342af5c0d7a9289fb",
+      "sha256": "7d85bd635ff5e6a9a5728fcc3dc56f643d1ffb145c45b021b39cb1f4c58b597c",
       "hashScope": "downloaded-html-file",
-      "observedAt": "2026-11-28T06:39:15+00:00"
+      "observedAt": "2026-12-16T02:55:52+00:00"
     },
     "新竹縣-GL000619": {
       "url": "https://hclaw.hsinchu.gov.tw/law/LawContent.aspx?id=GL000619",
       "format": "html",
-      "sha256": "6d52afb5ccf23a055cfdc4701068e138ce3a71496fcdac5af4be509a9577f640",
+      "sha256": "bbec625ab7a66e5307e90797c285bb91e08f0a9afc53da9f2c3611469af9cff0",
       "hashScope": "downloaded-html-file",
-      "observedAt": "2026-11-28T06:39:15+00:00"
+      "observedAt": "2026-12-16T02:55:52+00:00"
     },
     "新竹縣-GL000487": {
       "url": "https://hclaw.hsinchu.gov.tw/law/LawContent.aspx?id=GL000487",
       "format": "html",
-      "sha256": "3989f98fadf3045cbcb6e9fedec27a929b471e0bb19abe32451acdbd82c3cc39",
+      "sha256": "3a1aa44ebfc6ef7ae264861f86497a62b7eb58100e948a714016dfaf202163bd",
       "hashScope": "downloaded-html-file",
-      "observedAt": "2026-11-28T06:39:15+00:00"
+      "observedAt": "2026-12-16T02:55:52+00:00"
     },
     "新竹縣-GL000246": {
       "url": "https://hclaw.hsinchu.gov.tw/law/LawContent.aspx?id=GL000246",
       "format": "html",
-      "sha256": "42e4753857140245db19a5c3c5fbe7fa02e02aa11cb2e5bb2c90e92dfad0cbca",
+      "sha256": "1d58665d1870128473d57ee257ae801ba24d2b2af2ba10de77f111475fb8f5cf",
       "hashScope": "downloaded-html-file",
-      "observedAt": "2026-11-28T06:39:15+00:00"
+      "observedAt": "2026-12-16T02:55:52+00:00"
     },
     "新竹縣-GL000459": {
       "url": "https://hclaw.hsinchu.gov.tw/law/LawContent.aspx?id=GL000459",
       "format": "html",
-      "sha256": "ff4606a101ead98ac99b2e64b242185e7621991ec7a7dd693b3e535f0b67d496",
+      "sha256": "a7c427f833a0ffdb2d2bd4518ddfbc8242f849d7a6c91ebadff444f28f5b1153",
       "hashScope": "downloaded-html-file",
-      "observedAt": "2026-11-28T06:39:15+00:00"
+      "observedAt": "2026-12-16T02:55:52+00:00"
     },
     "新竹縣-FL046114": {
       "url": "https://hclaw.hsinchu.gov.tw/law/LawContent.aspx?id=FL046114",
       "format": "html",
-      "sha256": "5ba324b968eafb2f42e4f66ae0481a98316bda679fe1b0fb105ba15e25b8e11b",
+      "sha256": "589e4843dd75d10ebda0bec8e619aa0e4e9d5ba756682e229442712ce4359a38",
       "hashScope": "downloaded-html-file",
-      "observedAt": "2026-11-28T06:39:15+00:00"
+      "observedAt": "2026-12-16T02:55:52+00:00"
     },
     "新竹縣-FL045410": {
       "url": "https://hclaw.hsinchu.gov.tw/law/LawContent.aspx?id=FL045410",
       "format": "html",
-      "sha256": "c7fac61b8293e6c9cdbe0c08c594e068f379ca8b088e6457a5b00760b9c28b9d",
+      "sha256": "61be83b044dd61c600d9a80105bab5c9872dff504e3491ba1d9e43e969146d23",
       "hashScope": "downloaded-html-file",
-      "observedAt": "2026-11-28T06:39:15+00:00"
+      "observedAt": "2026-12-16T02:55:52+00:00"
     },
     "新竹縣-GL000025": {
       "url": "https://hclaw.hsinchu.gov.tw/law/LawContent.aspx?id=GL000025",
       "format": "html",
-      "sha256": "e29422a5b999e1c74e68e608b27dae0ed432259d38692a9d2bb00f9bb594f75b",
+      "sha256": "8fe63947428d852821f3cc9127e0c96c59d64a7c6237794df6bd75ddc52389f9",
       "hashScope": "downloaded-html-file",
-      "observedAt": "2026-11-28T06:39:15+00:00"
+      "observedAt": "2026-12-16T02:55:52+00:00"
     },
     "新竹縣-FL043087": {
       "url": "https://hclaw.hsinchu.gov.tw/law/LawContent.aspx?id=FL043087",
       "format": "html",
-      "sha256": "bb7923b1e7f10daa06b7d7905e1289da36a2936556a96c84056c33dd2f11f0bf",
+      "sha256": "92136c7c4db3b56338a7618ed20ed7ba6f951aac941823a76cde755cd28427ec",
       "hashScope": "downloaded-html-file",
-      "observedAt": "2026-11-28T06:39:15+00:00"
+      "observedAt": "2026-12-16T02:55:52+00:00"
     },
     "新竹縣-FL023011": {
       "url": "https://hclaw.hsinchu.gov.tw/law/LawContent.aspx?id=FL023011",
       "format": "html",
-      "sha256": "ca11bfb4a7934461d6b33c12e9b8cb5053a6389311c0e699c033a668b8365bc1",
+      "sha256": "55a8f94656186c8f57e36a207d291e9f1471e391debd9f64fe27286ced3dfbbb",
       "hashScope": "downloaded-html-file",
-      "observedAt": "2026-11-28T06:39:15+00:00"
+      "observedAt": "2026-12-16T02:55:52+00:00"
     },
     "新竹縣-FL022959": {
       "url": "https://hclaw.hsinchu.gov.tw/law/LawContent.aspx?id=FL022959",
       "format": "html",
-      "sha256": "c3b652e8db5143e690f69df61c198b04e7920cb45b1f9e50d760ded96a0e2a5b",
+      "sha256": "700ecef705eb8713df19cb491d4a4dd7dd343acdf98f033c3ed621ee43492bbb",
       "hashScope": "downloaded-html-file",
-      "observedAt": "2026-11-28T06:39:15+00:00"
+      "observedAt": "2026-12-16T02:55:52+00:00"
     },
     "新竹縣-GL000005": {
       "url": "https://hclaw.hsinchu.gov.tw/law/LawContent.aspx?id=GL000005",
       "format": "html",
-      "sha256": "b38b0d4db4bebcef42040f7089941c279c4957d66f89564abf25f657814f9050",
+      "sha256": "aa3792467e0c52031cbdaa2834a725d5bcad4a2b28fd9e73f72c0fc863206d65",
       "hashScope": "downloaded-html-file",
-      "observedAt": "2026-11-28T06:39:15+00:00"
+      "observedAt": "2026-12-16T02:55:52+00:00"
     },
     "新竹縣-FL023013": {
       "url": "https://hclaw.hsinchu.gov.tw/law/LawContent.aspx?id=FL023013",
       "format": "html",
-      "sha256": "f0cf7692567f8e931b2e2fbdb6a73f15048a9e1c00803939b3b2cedd4940c7ae",
+      "sha256": "ff79c4de0f0f432df681e1ada9ad7947d9bb603016fd79e722eecff52a7034eb",
       "hashScope": "downloaded-html-file",
-      "observedAt": "2026-11-28T06:39:15+00:00"
+      "observedAt": "2026-12-16T02:55:52+00:00"
     },
     "新竹縣-GL000620": {
       "url": "https://hclaw.hsinchu.gov.tw/law/LawContent.aspx?id=GL000620",
       "format": "html",
-      "sha256": "26aa6f7f38d1eb4cd86c47b71a13be1e26cb36fa6bba86bd478a9001be90d7ed",
+      "sha256": "ebddbbe917031283b343319e6b1700b04ee2245e1f4742a25a7b2e0e3224788e",
       "hashScope": "downloaded-html-file",
-      "observedAt": "2026-11-28T06:39:15+00:00"
+      "observedAt": "2026-12-16T02:55:52+00:00"
     },
     "新竹縣-FL026972": {
       "url": "https://hclaw.hsinchu.gov.tw/law/LawContent.aspx?id=FL026972",
       "format": "html",
-      "sha256": "2cbfce34bedf5352c705a289ab70d2fce99868f4cfa150d7bacc502c6faee52e",
+      "sha256": "9cbc8f380c0ae7ea75b60afb83529dcb5280ef8e3af01a819dac8b524e281b8e",
       "hashScope": "downloaded-html-file",
-      "observedAt": "2026-11-28T06:39:15+00:00"
+      "observedAt": "2026-12-16T02:55:52+00:00"
     },
     "新竹縣-GL000256": {
       "url": "https://hclaw.hsinchu.gov.tw/law/LawContent.aspx?id=GL000256",
       "format": "html",
-      "sha256": "01c1caa995c215db23c2a6ba0615dc200fee09f2f5e5a1b95deac4423743e8b6",
+      "sha256": "c2f01f0a7feefad47d5277b69a74493e98727a18596ba9efcbcef4dfcec8c160",
       "hashScope": "downloaded-html-file",
-      "observedAt": "2026-11-28T06:39:15+00:00"
+      "observedAt": "2026-12-16T02:55:52+00:00"
     },
     "新竹縣-FL023014": {
       "url": "https://hclaw.hsinchu.gov.tw/law/LawContent.aspx?id=FL023014",
@@ -1778,9 +1771,9 @@
     "新竹縣-FL048046": {
       "url": "https://hclaw.hsinchu.gov.tw/law/LawContent.aspx?id=FL048046",
       "format": "html",
-      "sha256": "8427df3da800f8dd3b3fbdb59de71f18d9583cf204b6b368e06738d717a6cf8d",
+      "sha256": "eb66809c6ab550d4dc5f90df5969ffe418160e46475d08d1c01bbbaf4f68b339",
       "hashScope": "downloaded-html-file",
-      "observedAt": "2026-11-28T06:39:15+00:00"
+      "observedAt": "2026-12-16T02:55:52+00:00"
     },
     "新竹縣-FL047202": {
       "url": "https://hclaw.hsinchu.gov.tw/law/LawContent.aspx?id=FL047202",
@@ -1904,107 +1897,107 @@
     "澎湖縣-FL022498": {
       "url": "https://law.penghu.gov.tw/glrsnewsout/LawContent.aspx?id=FL022498",
       "format": "html",
-      "sha256": "2919cea2597286bf8540a13bb7a906af97df24d50ff6c2a861299ec4b8350558",
+      "sha256": "ba3a71afc96ab4cb7d2d12728ab37c80b7ba90731dbd34a40f84b6e2f0448502",
       "hashScope": "downloaded-html-file",
-      "observedAt": "2026-11-28T06:39:18+00:00"
+      "observedAt": "2026-12-16T02:55:52+00:00"
     },
     "澎湖縣-FL050475": {
       "url": "https://law.penghu.gov.tw/glrsnewsout/LawContent.aspx?id=FL050475",
       "format": "html",
-      "sha256": "9add76c00ebfa524a8dbda2c704a87e9a8340b4ebf4a563a16364ca8a5276324",
+      "sha256": "2f28d78cbac4f6ad3d18d210074e80116c3347cfa03001bbb884d6310ffe4a25",
       "hashScope": "downloaded-html-file",
-      "observedAt": "2026-11-28T06:39:18+00:00"
+      "observedAt": "2026-12-16T02:55:52+00:00"
     },
     "澎湖縣-GL000749": {
       "url": "https://law.penghu.gov.tw/glrsnewsout/LawContent.aspx?id=GL000749",
       "format": "html",
-      "sha256": "0ba1818d210fba1c3da283743df98a43cf61667134fe3a624782103d3a176056",
+      "sha256": "7ef42378c2e944eec9aa424afba3248c0e30b24c33ceb43a2986460cd766bf4a",
       "hashScope": "downloaded-html-file",
-      "observedAt": "2026-11-28T06:39:18+00:00"
+      "observedAt": "2026-12-16T02:55:52+00:00"
     },
     "澎湖縣-FL050474": {
       "url": "https://law.penghu.gov.tw/glrsnewsout/LawContent.aspx?id=FL050474",
       "format": "html",
-      "sha256": "85c6173804de032bed1f0908a89a74630ace6115d0f7d47c29313e5be81096bd",
+      "sha256": "d5e63d80c83338f3c17e4e1ce40b8c0e9c74cf7355087ba6e9d3bb48177e5c6c",
       "hashScope": "downloaded-html-file",
-      "observedAt": "2026-11-28T06:39:18+00:00"
+      "observedAt": "2026-12-16T02:55:52+00:00"
     },
     "澎湖縣-GL000555": {
       "url": "https://law.penghu.gov.tw/glrsnewsout/LawContent.aspx?id=GL000555",
       "format": "html",
-      "sha256": "0992293fa95dc0fd92f3b53b5d3584f14d9a6a9730ddf1c27991ac0bf3edce4f",
+      "sha256": "3a9df353cc106f604c6ae22ed5663ab0c5dde1523e12692de5339a0c91003290",
       "hashScope": "downloaded-html-file",
-      "observedAt": "2026-11-28T06:39:18+00:00"
+      "observedAt": "2026-12-16T02:55:52+00:00"
     },
     "澎湖縣-GL000657": {
       "url": "https://law.penghu.gov.tw/glrsnewsout/LawContent.aspx?id=GL000657",
       "format": "html",
-      "sha256": "762799cf14378fcb7e871d20845413a145f184836d890dfb3012fa4a720473ae",
+      "sha256": "55f4b440bab9546c368e0b2ce704749c7f7a161381fe107759a04324095116ec",
       "hashScope": "downloaded-html-file",
-      "observedAt": "2026-11-28T06:39:18+00:00"
+      "observedAt": "2026-12-16T02:55:52+00:00"
     },
     "澎湖縣-FL022474": {
       "url": "https://law.penghu.gov.tw/glrsnewsout/LawContent.aspx?id=FL022474",
       "format": "html",
-      "sha256": "eed75f40c6d2d6ddb7494f8c50fe7fe30cd44172b20ca4be4e8b38afe5adc76f",
+      "sha256": "c66d6a5a5cc784f69538b558a0bca696911ae791830e65317cd19f018863e05e",
       "hashScope": "downloaded-html-file",
-      "observedAt": "2026-11-28T06:39:18+00:00"
+      "observedAt": "2026-12-16T02:55:52+00:00"
     },
     "澎湖縣-GL000829": {
       "url": "https://law.penghu.gov.tw/glrsnewsout/LawContent.aspx?id=GL000829",
       "format": "html",
-      "sha256": "b30265cc8ae2305a6f91b05cb3ec7589fdfcd11e8195d472ba0f9006bf8e4c76",
+      "sha256": "e3f6afe9421be3900d1d29f421b4279642c19946b78d299e5ea7c00dedbae9df",
       "hashScope": "downloaded-html-file",
-      "observedAt": "2026-11-28T06:39:18+00:00"
+      "observedAt": "2026-12-16T02:55:52+00:00"
     },
     "澎湖縣-GL000751": {
       "url": "https://law.penghu.gov.tw/glrsnewsout/LawContent.aspx?id=GL000751",
       "format": "html",
-      "sha256": "17ee3fbd9e9a198d405eceb4f9a523544c10365c06cd0c2cda699d4a3eb00510",
+      "sha256": "8035ebfbd7207d32146583cda26516de0ac9b054c4e4a694618ad2170d86c653",
       "hashScope": "downloaded-html-file",
-      "observedAt": "2026-11-28T06:39:18+00:00"
+      "observedAt": "2026-12-16T02:55:52+00:00"
     },
     "澎湖縣-GL000531": {
       "url": "https://law.penghu.gov.tw/glrsnewsout/LawContent.aspx?id=GL000531",
       "format": "html",
-      "sha256": "bc7581846138cbd6ec682b5876b71412a42390a2e358292eecc86ed27ed6778d",
+      "sha256": "28b741d60a14a75eebf44876806d370598b3eba515335cc51c3ebc6237c2eebd",
       "hashScope": "downloaded-html-file",
-      "observedAt": "2026-11-28T06:39:18+00:00"
+      "observedAt": "2026-12-16T02:55:52+00:00"
     },
     "澎湖縣-GL000357": {
       "url": "https://law.penghu.gov.tw/glrsnewsout/LawContent.aspx?id=GL000357",
       "format": "html",
-      "sha256": "c73fe9464cea91610c53e119cb6a62a2e47a1e016d28697ebbcd177da358a0a4",
+      "sha256": "644ac46a8e86c6ffb68fd81ee479dfab7238b1b5ea20711acf15e27f646c8306",
       "hashScope": "downloaded-html-file",
-      "observedAt": "2026-11-28T06:39:18+00:00"
+      "observedAt": "2026-12-16T02:55:52+00:00"
     },
     "澎湖縣-GL000349": {
       "url": "https://law.penghu.gov.tw/glrsnewsout/LawContent.aspx?id=GL000349",
       "format": "html",
-      "sha256": "e2e3f7de21732688bb4ee28129d12558d96e35f46763ec80d43f29c6ff5bfca9",
+      "sha256": "18fa1c04ce9749e18d6bcc6671cb6ced09421bafdac76c0b3773222695f7063f",
       "hashScope": "downloaded-html-file",
-      "observedAt": "2026-11-28T06:39:18+00:00"
+      "observedAt": "2026-12-16T02:55:52+00:00"
     },
     "澎湖縣-GL000351": {
       "url": "https://law.penghu.gov.tw/glrsnewsout/LawContent.aspx?id=GL000351",
       "format": "html",
-      "sha256": "60b3e54fc547fec4ca6517e243196f03dab5cf5001a337b044a8be833c63fcec",
+      "sha256": "39e40bfee191a985f0a725be012e825e4a9c670b125a8068da8123fc10db71d7",
       "hashScope": "downloaded-html-file",
-      "observedAt": "2026-11-28T06:39:18+00:00"
+      "observedAt": "2026-12-16T02:55:52+00:00"
     },
     "澎湖縣-GL000354": {
       "url": "https://law.penghu.gov.tw/glrsnewsout/LawContent.aspx?id=GL000354",
       "format": "html",
-      "sha256": "2bddfe2f534668cc7a11acf0aa792511501ef5cc6887baf2c206b1fe510f01c5",
+      "sha256": "ddbe241ff4bfd4f5d57bcc397114c3211740da2d04f4400ceff260e303f4858e",
       "hashScope": "downloaded-html-file",
-      "observedAt": "2026-11-28T06:39:18+00:00"
+      "observedAt": "2026-12-16T02:55:52+00:00"
     },
     "澎湖縣-GL000478": {
       "url": "https://law.penghu.gov.tw/glrsnewsout/LawContent.aspx?id=GL000478",
       "format": "html",
-      "sha256": "701d17eedb853d9a33ad0e10e6de0dbb3ef54f92511080d120baf8410a2e3760",
+      "sha256": "93268ee1b36d28205827b887fc9411305437d65a4468d1d87696216eb387a2b9",
       "hashScope": "downloaded-html-file",
-      "observedAt": "2026-11-28T06:39:18+00:00"
+      "observedAt": "2026-12-16T02:55:52+00:00"
     },
     "臺北市-FL004118": {
       "url": "https://laws.gov.taipei/Law/LawSearch/LawArticleContent/FL004118",
@@ -2338,212 +2331,212 @@
     "臺東縣-GL000313": {
       "url": "https://law.taitung.gov.tw/LawContent.aspx?id=GL000313",
       "format": "html",
-      "sha256": "a99b5598d345209b62710f511693686209668c55aebc16eaeb5b910b0891bd91",
+      "sha256": "e7966510609202685f62e7c562eb84fa9ca9352977ec6061bc1bb94375ecba8b",
       "hashScope": "downloaded-html-file",
-      "observedAt": "2026-11-28T06:39:19+00:00"
+      "observedAt": "2026-12-16T02:55:52+00:00"
     },
     "臺東縣-GL000295": {
       "url": "https://law.taitung.gov.tw/LawContent.aspx?id=GL000295",
       "format": "html",
-      "sha256": "04acee7b3079270847ff3b97a628067103701b187d505a6cbbda5a685818b27a",
+      "sha256": "21c7aa0b8068c1857f7e3c029b56af90d47d2248de88f862abd25cf615e6f2b9",
       "hashScope": "downloaded-html-file",
-      "observedAt": "2026-11-28T06:39:19+00:00"
+      "observedAt": "2026-12-16T02:55:52+00:00"
     },
     "臺東縣-FL030011": {
       "url": "https://law.taitung.gov.tw/LawContent.aspx?id=FL030011",
       "format": "html",
-      "sha256": "b097d2f76c7a08ab32d277bf5942e49933dd6d642355f4f15385021fb1f64280",
+      "sha256": "3e150bb4f448de1edb8a347e1b4573f32ab63bce962e227ab3e72f445e26de5b",
       "hashScope": "downloaded-html-file",
-      "observedAt": "2026-11-28T06:39:19+00:00"
+      "observedAt": "2026-12-16T02:55:52+00:00"
     },
     "臺東縣-FL052958": {
       "url": "https://law.taitung.gov.tw/LawContent.aspx?id=FL052958",
       "format": "html",
-      "sha256": "1b40e2a3a401840597475b433d2fe478a18a996e0282e3284483c198526d4386",
+      "sha256": "d74bf445848dd80edd376fca5840de2ec9a9a3a8f44ac170db5a0f9ff7b23a19",
       "hashScope": "downloaded-html-file",
-      "observedAt": "2026-11-28T06:39:19+00:00"
+      "observedAt": "2026-12-16T02:55:52+00:00"
     },
     "臺東縣-GL000649": {
       "url": "https://law.taitung.gov.tw/LawContent.aspx?id=GL000649",
       "format": "html",
-      "sha256": "21b8be7cfcfd8074274cc406a29fd11640ede54fc04fc2ae7f2889e140f9310b",
+      "sha256": "c4dfbdf415512cd56a2827e4b7ad9b1312555a5e9d6dcb0ea578751d92de630f",
       "hashScope": "downloaded-html-file",
-      "observedAt": "2026-11-28T06:39:19+00:00"
+      "observedAt": "2026-12-16T02:55:52+00:00"
     },
     "臺東縣-GL000446": {
       "url": "https://law.taitung.gov.tw/LawContent.aspx?id=GL000446",
       "format": "html",
-      "sha256": "cfd39bd2e7ade580bf2a6954b958f2454fd74f410709f4584b37e9396e4cbd92",
+      "sha256": "35ea0ed27f0b06581cafa4ad54fe750cb47c7f5a9f80a3733ff8a3796c301010",
       "hashScope": "downloaded-html-file",
-      "observedAt": "2026-11-28T06:39:19+00:00"
+      "observedAt": "2026-12-16T02:55:52+00:00"
     },
     "臺東縣-FL043374": {
       "url": "https://law.taitung.gov.tw/LawContent.aspx?id=FL043374",
       "format": "html",
-      "sha256": "a1cf1e33bea74592b1878f28d27ac91b367b231d9ea2a698cf1bab0df37c523f",
+      "sha256": "f8421f44d98eaa86069907857caea7b2d68b57a4859565d55946a3c9efaea522",
       "hashScope": "downloaded-html-file",
-      "observedAt": "2026-11-28T06:39:19+00:00"
+      "observedAt": "2026-12-16T02:55:52+00:00"
     },
     "臺東縣-FL037242": {
       "url": "https://law.taitung.gov.tw/LawContent.aspx?id=FL037242",
       "format": "html",
-      "sha256": "5f1c58bd3fbf040590d4fd5fd5a266890f27086954a6744aa07cdb45d7ad6561",
+      "sha256": "be9611484bc3f420925f91657c79f6487ce3b38d4f4bfc6a7782b9fb2baac5d5",
       "hashScope": "downloaded-html-file",
-      "observedAt": "2026-11-28T06:39:19+00:00"
+      "observedAt": "2026-12-16T02:55:52+00:00"
     },
     "臺東縣-GL000131": {
       "url": "https://law.taitung.gov.tw/LawContent.aspx?id=GL000131",
       "format": "html",
-      "sha256": "57af553e3a52e947d01f6e89e730d9d3b7e5b550fe2eadd28fae82843fd19ba5",
+      "sha256": "d98a38681193a71ecef2ced041f74ff0ffda5a932ebb3348e975938405efdcaf",
       "hashScope": "downloaded-html-file",
-      "observedAt": "2026-11-28T06:39:19+00:00"
+      "observedAt": "2026-12-16T02:55:52+00:00"
     },
     "臺東縣-GL000344": {
       "url": "https://law.taitung.gov.tw/LawContent.aspx?id=GL000344",
       "format": "html",
-      "sha256": "2812eca66da0f20bbecf8ac1d765bc233731e1495f71856800ce77a50634aade",
+      "sha256": "3c0360dc8507726e753f650c123e765d438521eff1a01c1bdcae0d90884e3389",
       "hashScope": "downloaded-html-file",
-      "observedAt": "2026-11-28T06:39:19+00:00"
+      "observedAt": "2026-12-16T02:55:52+00:00"
     },
     "臺東縣-GL000491": {
       "url": "https://law.taitung.gov.tw/LawContent.aspx?id=GL000491",
       "format": "html",
-      "sha256": "71148fa78c9fec03626e8def2efd46fe64a891a34acfd55c8bb706286fb9b2de",
+      "sha256": "bd47a3cb7ba0bffada896e9f26b9838ae6626ea76ef9d1cf1e93eda5304891a1",
       "hashScope": "downloaded-html-file",
-      "observedAt": "2026-11-28T06:39:19+00:00"
+      "observedAt": "2026-12-16T02:55:52+00:00"
     },
     "臺東縣-GL000420": {
       "url": "https://law.taitung.gov.tw/LawContent.aspx?id=GL000420",
       "format": "html",
-      "sha256": "8782b3468ad40b75d3c2bfaf74be62f6d05362702f7b8969b89a338c7962293c",
+      "sha256": "47e4ff6a3d4833d12a57bce270eb88e0f626a6a742796528358952b11ae8b4cc",
       "hashScope": "downloaded-html-file",
-      "observedAt": "2026-11-28T06:39:19+00:00"
+      "observedAt": "2026-12-16T02:55:52+00:00"
     },
     "臺東縣-GL000189": {
       "url": "https://law.taitung.gov.tw/LawContent.aspx?id=GL000189",
       "format": "html",
-      "sha256": "8c6fdab261a77ee3a89051e5e0e243cfbf513e1e8edb9158001570ecd20d1db3",
+      "sha256": "db6daac1844cb582052738839b92252a6bf209a1de83eeb6b7d1c3b6e8b10457",
       "hashScope": "downloaded-html-file",
-      "observedAt": "2026-11-28T06:39:19+00:00"
+      "observedAt": "2026-12-16T02:55:52+00:00"
     },
     "臺東縣-FL052957": {
       "url": "https://law.taitung.gov.tw/LawContent.aspx?id=FL052957",
       "format": "html",
-      "sha256": "8e2d2a5b0b248c427d063de7f44f3f8364ddd7b05284b547d4858704d901f321",
+      "sha256": "6a03657ec629cce96a049c04b3820e1c347442396ed00fd7f76f8607a8ad935d",
       "hashScope": "downloaded-html-file",
-      "observedAt": "2026-11-28T06:39:19+00:00"
+      "observedAt": "2026-12-16T02:55:52+00:00"
     },
     "臺東縣-FL052998": {
       "url": "https://law.taitung.gov.tw/LawContent.aspx?id=FL052998",
       "format": "html",
-      "sha256": "4dd840d9cfb17413b52ae0012e2439b4b5e54796b414ab2e5cc1a707e8c1c5d7",
+      "sha256": "1effe6e58781938f796241812ee47211825419ec9ca2bbec7e22b3dd0d3e0453",
       "hashScope": "downloaded-html-file",
-      "observedAt": "2026-11-28T06:39:19+00:00"
+      "observedAt": "2026-12-16T02:55:52+00:00"
     },
     "臺東縣-FL023279": {
       "url": "https://law.taitung.gov.tw/LawContent.aspx?id=FL023279",
       "format": "html",
-      "sha256": "7c5705b667b3ebb22924ab480c1359c50a19c30648f9be832d5b5d238292f686",
+      "sha256": "6f664f058e893e686acd97348fdb5f3e49924005553ca436052c37869318cb56",
       "hashScope": "downloaded-html-file",
-      "observedAt": "2026-11-28T06:39:19+00:00"
+      "observedAt": "2026-12-16T02:55:52+00:00"
     },
     "臺東縣-GL000617": {
       "url": "https://law.taitung.gov.tw/LawContent.aspx?id=GL000617",
       "format": "html",
-      "sha256": "3ba23464beac3626db3baf16c2f9507d177ff65082a67d22cb9b25b55642a144",
+      "sha256": "e7eff87c313dd7ad068b03957e2090334b956cd759721cdd52c199b27fb05330",
       "hashScope": "downloaded-html-file",
-      "observedAt": "2026-11-28T06:39:19+00:00"
+      "observedAt": "2026-12-16T02:55:52+00:00"
     },
     "臺東縣-FL023882": {
       "url": "https://law.taitung.gov.tw/LawContent.aspx?id=FL023882",
       "format": "html",
-      "sha256": "bc639e58f256274923d0b2599c647adbdb05464ca12d01b8cd658adfe3479341",
+      "sha256": "88cea65f5c49522d34479e82b1c1abc70f6df2e2c0e240eec9f33feda5e1afda",
       "hashScope": "downloaded-html-file",
-      "observedAt": "2026-11-28T06:39:19+00:00"
+      "observedAt": "2026-12-16T02:55:52+00:00"
     },
     "苗栗縣-GL000173": {
       "url": "https://law.miaoli.gov.tw/glrsnewsout/LawContent.aspx?id=GL000173",
       "format": "html",
-      "sha256": "3d17d26f4c3b6daa55a7c4126036e7a9e6412f06f2adc6d924113559213d42d3",
+      "sha256": "1d3485363d6241286ca8ed15045eb29d3d4ca96c2aed49a4e75baaf701a9adf4",
       "hashScope": "downloaded-html-file",
-      "observedAt": "2026-12-07T02:07:43+00:00"
+      "observedAt": "2026-12-16T02:55:52+00:00"
     },
     "苗栗縣-FL033441": {
       "url": "https://law.miaoli.gov.tw/glrsnewsout/LawContent.aspx?id=FL033441",
       "format": "html",
-      "sha256": "0061ac9df63f9d3181f5d2d84630b4406404f3488266188ccd79ece8bb59d9b3",
+      "sha256": "cf0a9825b75bd7d7edb5ba65730fbf20526dfbbdf30f70a411d0d72b8a27610d",
       "hashScope": "downloaded-html-file",
-      "observedAt": "2026-12-07T02:07:43+00:00"
+      "observedAt": "2026-12-16T02:55:52+00:00"
     },
     "苗栗縣-FL037737": {
       "url": "https://law.miaoli.gov.tw/glrsnewsout/LawContent.aspx?id=FL037737",
       "format": "html",
-      "sha256": "ddb16d8fa09388a329b8847dd042710a71351df42cfcd20aeaaeee43b01959c7",
+      "sha256": "0677c82f36bc2c7222029271008d1806d71b2e2091fe405280cb810aa0f30119",
       "hashScope": "downloaded-html-file",
-      "observedAt": "2026-12-07T02:07:43+00:00"
+      "observedAt": "2026-12-16T02:55:52+00:00"
     },
     "苗栗縣-FL026451": {
       "url": "https://law.miaoli.gov.tw/glrsnewsout/LawContent.aspx?id=FL026451",
       "format": "html",
-      "sha256": "8a36cb0e8ea9328fb3164bb6345acd472cc390520d42d3443d92b0ce388d5592",
+      "sha256": "67d5c5ec64dadb23907f77df7ddf48f164fae984f0841d2dba8a78d5a5828562",
       "hashScope": "downloaded-html-file",
-      "observedAt": "2026-12-07T02:07:43+00:00"
+      "observedAt": "2026-12-16T02:55:52+00:00"
     },
     "苗栗縣-GL000203": {
       "url": "https://law.miaoli.gov.tw/glrsnewsout/LawContent.aspx?id=GL000203",
       "format": "html",
-      "sha256": "e42951fd97a6f3bb0464a4146214c454a533fc693f1c7da027a3fa22ca6b1631",
+      "sha256": "1d04840e4e1c1f7497a804ad9968d4ac120445c1f7ec68c749f304e3a7c4af48",
       "hashScope": "downloaded-html-file",
-      "observedAt": "2026-12-07T02:07:44+00:00"
+      "observedAt": "2026-12-16T02:55:52+00:00"
     },
     "苗栗縣-FL033508": {
       "url": "https://law.miaoli.gov.tw/glrsnewsout/LawContent.aspx?id=FL033508",
       "format": "html",
-      "sha256": "2adb9f8171261e8303bd625e2630349537f95c24e8e02756a46e573994e0e0c0",
+      "sha256": "e35ead9a160ecfd6ca2e88d5bcfbc5caa85b257fc5cc760766a3852ddb5d5cee",
       "hashScope": "downloaded-html-file",
-      "observedAt": "2026-12-07T02:07:43+00:00"
+      "observedAt": "2026-12-16T02:55:52+00:00"
     },
     "苗栗縣-FL034575": {
       "url": "https://law.miaoli.gov.tw/glrsnewsout/LawContent.aspx?id=FL034575",
       "format": "html",
-      "sha256": "4b074c9181d13fb3ed4eb899438c7750668b7dab022917ee49ff50b816c586fd",
+      "sha256": "651278e63788860882392f2a42bacae2d544d12b4d1f13ee9594626f1ac73b86",
       "hashScope": "downloaded-html-file",
-      "observedAt": "2026-12-07T02:07:44+00:00"
+      "observedAt": "2026-12-16T02:55:52+00:00"
     },
     "苗栗縣-FL037941": {
       "url": "https://law.miaoli.gov.tw/glrsnewsout/LawContent.aspx?id=FL037941",
       "format": "html",
-      "sha256": "13caff1d59639dc457dca9fe844bbc9f32eb711ffb589337bb79e13fc152aa26",
+      "sha256": "6546a17cb99ebc734c13212451b250dd56e0d231ad5f98cb6517ce3aae535f7f",
       "hashScope": "downloaded-html-file",
-      "observedAt": "2026-12-07T02:07:45+00:00"
+      "observedAt": "2026-12-16T02:55:52+00:00"
     },
     "苗栗縣-GL000198": {
       "url": "https://law.miaoli.gov.tw/glrsnewsout/LawContent.aspx?id=GL000198",
       "format": "html",
-      "sha256": "c1d28e9d3b7ec51e46c7576286e0b88bdc7a6650c63f786505450f11c1af4579",
+      "sha256": "f72f8e0b5518e14aed4f149c0afdffac25e143165ca19a0c57425fa7254b9b26",
       "hashScope": "downloaded-html-file",
-      "observedAt": "2026-12-07T02:07:44+00:00"
+      "observedAt": "2026-12-16T02:55:52+00:00"
     },
     "苗栗縣-FL033799": {
       "url": "https://law.miaoli.gov.tw/glrsnewsout/LawContent.aspx?id=FL033799",
       "format": "html",
-      "sha256": "12a5bea5104b17a7588074f3eaf4b94a400897860c45973b407699d0035bcc37",
+      "sha256": "c0385f77fd0b8888a20a2885b9f690104536b4d269d4a4adbbcbc7e39f9f9ded",
       "hashScope": "downloaded-html-file",
-      "observedAt": "2026-12-07T02:07:45+00:00"
+      "observedAt": "2026-12-16T02:55:52+00:00"
     },
     "苗栗縣-FL040415": {
       "url": "https://law.miaoli.gov.tw/glrsnewsout/LawContent.aspx?id=FL040415",
       "format": "html",
-      "sha256": "6c4ba8d9fb54f43a71156661aa935cbcead092964a0f568411d2b436682f784d",
+      "sha256": "567c84fd4bb73424af001c352b298638633842db1bd7c4c66b9218af4d72fcb9",
       "hashScope": "downloaded-html-file",
-      "observedAt": "2026-12-07T02:07:46+00:00"
+      "observedAt": "2026-12-16T02:55:52+00:00"
     },
     "苗栗縣-GL000190": {
       "url": "https://law.miaoli.gov.tw/glrsnewsout/LawContent.aspx?id=GL000190",
       "format": "html",
-      "sha256": "c5423e4b80b851e16fa290d60de45c08ec54336b6059810837b2ca9efdebb4ef",
+      "sha256": "969abde6fc131c2e62f0b7b8e92bdd1559e32f5814a853dcbe76999e9994f1c0",
       "hashScope": "downloaded-html-file",
-      "observedAt": "2026-12-07T02:07:45+00:00"
+      "observedAt": "2026-12-16T02:55:52+00:00"
     },
     "金門縣-GL000870": {
       "url": "https://law.kinmen.gov.tw/LawContent.aspx?id=GL000870",
@@ -2555,16 +2548,16 @@
     "苗栗縣-GL000081": {
       "url": "https://law.miaoli.gov.tw/glrsnewsout/LawContent.aspx?id=GL000081",
       "format": "html",
-      "sha256": "8369bf4f9d0239b455a95419327549004defa76cf8ce97f0b90dd1bcf29a8a3b",
+      "sha256": "f171e9a935fd71f5ba74ec21956f4b583a538b69315df39bb8875057e85605ee",
       "hashScope": "downloaded-html-file",
-      "observedAt": "2026-12-07T02:07:46+00:00"
+      "observedAt": "2026-12-16T02:55:52+00:00"
     },
     "苗栗縣-GL000121": {
       "url": "https://law.miaoli.gov.tw/glrsnewsout/LawContent.aspx?id=GL000121",
       "format": "html",
-      "sha256": "5dd6399dcecc0cab4119292da008bbe736baac32b5360a25d10bb842cad679e1",
+      "sha256": "b7abe65f5e050caf32af706bfe862524dd57744f7e296e309cce09e20bee6e80",
       "hashScope": "downloaded-html-file",
-      "observedAt": "2026-12-07T02:07:46+00:00"
+      "observedAt": "2026-12-16T02:55:52+00:00"
     },
     "金門縣-GL000901": {
       "url": "https://law.kinmen.gov.tw/LawContent.aspx?id=GL000901",
@@ -2730,51 +2723,51 @@
     "屏東縣-FL041013": {
       "url": "https://ptlaw.pthg.gov.tw/LawContent.aspx?id=FL041013",
       "format": "html",
-      "sha256": "0428de78a1337fe636fda01539501e2e17c8dbf13648ba53114dc6dc56b0e2b6",
+      "sha256": "18cff7b25724a21aab4c34bf510a4251bd5335b161497324158604ae74b27029",
       "hashScope": "downloaded-html-file",
-      "observedAt": "2026-11-28T06:39:20+00:00"
+      "observedAt": "2026-12-16T02:55:52+00:00"
     },
     "屏東縣-GL000391": {
       "url": "https://ptlaw.pthg.gov.tw/LawContent.aspx?id=GL000391",
       "format": "html",
-      "sha256": "7e870bdb9acbed20582fbac78887f0a5cf42b5fa02293ec32f1f802e292a415d",
+      "sha256": "8c75fd964f6d255d96aeb1ff22a1a7ab19d36916a6c3b49ab601400ca9945d00",
       "hashScope": "downloaded-html-file",
-      "observedAt": "2026-11-28T06:39:20+00:00"
+      "observedAt": "2026-12-16T02:55:52+00:00"
     },
     "屏東縣-GL000921": {
       "url": "https://ptlaw.pthg.gov.tw/LawContent.aspx?id=GL000921",
       "format": "html",
-      "sha256": "39eb3a2d115e09da2e8a6720db06894702614e63ed055bda16135a5fca5b8344",
+      "sha256": "6fa46091369e2f42cc2b0d19ad8827094c049e475f91803118f20884d0d41e6c",
       "hashScope": "downloaded-html-file",
-      "observedAt": "2026-11-28T06:39:20+00:00"
+      "observedAt": "2026-12-16T02:55:52+00:00"
     },
     "屏東縣-GL000562": {
       "url": "https://ptlaw.pthg.gov.tw/LawContent.aspx?id=GL000562",
       "format": "html",
-      "sha256": "7f77d4ecb2e79b1acde718020fc4b2c383254eac1b539b5e3e3b1b21ab8df865",
+      "sha256": "f5059405259cd95aa2f0ef1e24629dbacc9837e6c0969d8b0020a94c715c2b3c",
       "hashScope": "downloaded-html-file",
-      "observedAt": "2026-11-28T06:39:20+00:00"
+      "observedAt": "2026-12-16T02:55:52+00:00"
     },
     "屏東縣-GL000776": {
       "url": "https://ptlaw.pthg.gov.tw/LawContent.aspx?id=GL000776",
       "format": "html",
-      "sha256": "3be513939848bf5b65f296a0e501d2a2ee44d796a90df99ca8bda17795e7c5d2",
+      "sha256": "ff0d30b009d53841b126a9e0f27cace03285b2320e6167f589846ed219ad4ecd",
       "hashScope": "downloaded-html-file",
-      "observedAt": "2026-11-28T06:39:20+00:00"
+      "observedAt": "2026-12-16T02:55:52+00:00"
     },
     "臺東縣-FL039383": {
       "url": "https://law.taitung.gov.tw/LawContent.aspx?id=FL039383",
       "format": "html",
-      "sha256": "5892771943036a64281ba9cc89c46d4fa17b91404382f3f0ba487181df5d1d41",
+      "sha256": "6c623690e1524916bf61c569a876f63c942b984b14a284c2f94b854ad4700146",
       "hashScope": "downloaded-html-file",
-      "observedAt": "2026-11-28T06:39:19+00:00"
+      "observedAt": "2026-12-16T02:55:52+00:00"
     },
     "新竹縣-GL000523": {
       "url": "https://hclaw.hsinchu.gov.tw/law/LawContent.aspx?id=GL000523",
       "format": "html",
-      "sha256": "d04881b1204cbffe7c5a307f19e706e7c747a7de937b01f033713bfecf8c0a3b",
+      "sha256": "8653e86ed08cd69e39583be5ae5a13257ffc0753bc124fba1deec728a4389ed4",
       "hashScope": "downloaded-html-file",
-      "observedAt": "2026-11-28T06:39:15+00:00"
+      "observedAt": "2026-12-16T02:55:52+00:00"
     },
     "南投縣-GL000497": {
       "url": "https://glrs.nantou.gov.tw/glrsout/LawContent.aspx?id=GL000497",
@@ -2954,23 +2947,23 @@
     "屏東縣-FL041014": {
       "url": "https://ptlaw.pthg.gov.tw/LawContent.aspx?id=FL041014",
       "format": "html",
-      "sha256": "83130673621bed180cabb8557d0b2d4940cd58e3a0560aef05a3c49cc2cc38ca",
+      "sha256": "cdaf34a361a5869ce63445a6771b4fd8905605b38d911cb6cf0937dd6936a885",
       "hashScope": "downloaded-html-file",
-      "observedAt": "2026-11-28T06:39:20+00:00"
+      "observedAt": "2026-12-16T02:55:52+00:00"
     },
     "花蓮縣-FL026603": {
       "url": "https://glrs.hl.gov.tw/glrsout/LawContent.aspx?id=FL026603",
       "format": "html",
-      "sha256": "b639fc58e8d6438c824d3fae1b1edc844b62b8e8867412813e2969c726227ccd",
+      "sha256": "20e1fba03023ec6048f6f5b6eee97f53876826e747416aabd29c0e192788d201",
       "hashScope": "downloaded-html-file",
-      "observedAt": "2026-11-28T06:37:04+00:00"
+      "observedAt": "2026-12-16T02:55:52+00:00"
     },
     "嘉義縣-FL026925": {
       "url": "https://law.cyhg.gov.tw/LawContent.aspx?id=FL026925",
       "format": "html",
-      "sha256": "66dfa36402c0ed534797d5a518a60d6162313954630f8ad71e3e10b9d716b64a",
+      "sha256": "e58cb003a90fb99d04eaf05f06ae8e51b9ba9fd506618bfb295acf87eef0dd37",
       "hashScope": "downloaded-html-file",
-      "observedAt": "2026-11-28T06:37:04+00:00"
+      "observedAt": "2026-12-16T02:55:52+00:00"
     },
     "嘉義市-FL022491": {
       "url": "https://law.chiayi.gov.tw/LawContent.aspx?id=FL022491",
@@ -2982,23 +2975,23 @@
     "宜蘭縣-FL023420": {
       "url": "https://glrslaw.e-land.gov.tw/LawContent.aspx?id=FL023420",
       "format": "html",
-      "sha256": "ad503b17d2cfa64d2e3b2085a3ea719a992ab367c88851679bd5cc2f41d5e140",
+      "sha256": "f2fdef755aed846b6e72c726d5d1611e8108db28f3d79c71c857124f7d892336",
       "hashScope": "downloaded-html-file",
-      "observedAt": "2026-11-28T06:40:01+00:00"
+      "observedAt": "2026-12-16T02:55:52+00:00"
     },
     "基隆市-GL000079": {
       "url": "https://exlaw.klcg.gov.tw/LawContent.aspx?id=GL000079",
       "format": "html",
-      "sha256": "098294e277291ec87a24a50b67f8c5e9a71b0d333a24ed9890faecb44c932f6b",
+      "sha256": "bcd155f87431036bff501b47d15a094b92b7702846b6b006970e024297efd39c",
       "hashScope": "downloaded-html-file",
-      "observedAt": "2026-12-07T02:03:04+00:00"
+      "observedAt": "2026-12-16T02:55:52+00:00"
     },
     "基隆市-GL000615": {
       "url": "https://exlaw.klcg.gov.tw/LawContent.aspx?id=GL000615",
       "format": "html",
-      "sha256": "c843392833ebcf04e2de4c446e1695b791d2987e293e64e2da5e6baba56b7b6f",
+      "sha256": "17342d4fdc4fd773380bf84b9768725c15da225abdf32a7c3ab6bc74d248d501",
       "hashScope": "downloaded-html-file",
-      "observedAt": "2026-12-07T02:03:03+00:00"
+      "observedAt": "2026-12-16T02:55:52+00:00"
     },
     "雲林縣-FL028330": {
       "url": "https://law.yunlin.gov.tw/LawContent.aspx?id=FL028330",
@@ -3017,387 +3010,387 @@
     "基隆市-GL000795": {
       "url": "https://exlaw.klcg.gov.tw/LawContent.aspx?id=GL000795",
       "format": "html",
-      "sha256": "add471790792649b1f5fed15485c6b3c70fa69e639d655842e6477c8610cc910",
+      "sha256": "cfae161435e9946ebdbc2cb7047876b1e0c041c686a1e5d4f9ed78776412b32c",
       "hashScope": "downloaded-html-file",
-      "observedAt": "2026-12-07T02:08:04+00:00"
+      "observedAt": "2026-12-16T02:55:52+00:00"
     },
     "基隆市-GL000788": {
       "url": "https://exlaw.klcg.gov.tw/LawContent.aspx?id=GL000788",
       "format": "html",
-      "sha256": "b59bd569a6e4f9c6ab77a402edee6d55f30d151ffc1c7b319d05fafbdcf95918",
+      "sha256": "f6c12cb4e042fcd5a8d3b842d4b17f72540a064a91e51fe293d4c6a8b085576f",
       "hashScope": "downloaded-html-file",
-      "observedAt": "2026-12-07T02:08:04+00:00"
+      "observedAt": "2026-12-16T02:55:52+00:00"
     },
     "基隆市-GL000778": {
       "url": "https://exlaw.klcg.gov.tw/LawContent.aspx?id=GL000778",
       "format": "html",
-      "sha256": "7bb67ca91d5334f370c65c411ab5042dbd19f5a4a550cd15ac103926d9abd76c",
+      "sha256": "e7da74ad5b615ccb62979ba0e431fc06f2518fee2d869181c88613bc57037327",
       "hashScope": "downloaded-html-file",
-      "observedAt": "2026-12-07T02:08:04+00:00"
+      "observedAt": "2026-12-16T02:55:52+00:00"
     },
     "基隆市-GL000774": {
       "url": "https://exlaw.klcg.gov.tw/LawContent.aspx?id=GL000774",
       "format": "html",
-      "sha256": "513ec21c4eb77ec95d05b3533f293f1772edfae12c9cfb5811643486da6a1819",
+      "sha256": "90aaa6bec30c2b23036b5288f8a95223a7b4e4b928be53dd121e33e66ffc4d18",
       "hashScope": "downloaded-html-file",
-      "observedAt": "2026-12-07T02:08:05+00:00"
+      "observedAt": "2026-12-16T02:55:52+00:00"
     },
     "基隆市-FL055276": {
       "url": "https://exlaw.klcg.gov.tw/LawContent.aspx?id=FL055276",
       "format": "html",
-      "sha256": "4032da8d5c5f05b577ad487ec44be71e41829e1e2cfceb2ec5a6bea96552e6f8",
+      "sha256": "a5710739f0c36b7e7540ff3fee8b96eeb2b45b46a66ccebe2e68ff528bc687f7",
       "hashScope": "downloaded-html-file",
-      "observedAt": "2026-12-07T02:08:05+00:00"
+      "observedAt": "2026-12-16T02:55:52+00:00"
     },
     "基隆市-FL051483": {
       "url": "https://exlaw.klcg.gov.tw/LawContent.aspx?id=FL051483",
       "format": "html",
-      "sha256": "8c2c95ee19ac55ecfaa6e896d7d8109ddc8335168279e6b7482c66616f2349d4",
+      "sha256": "88b46ebed1153e19655cb786e9cf5c41931773f6df1a57e90f1335ff964c2670",
       "hashScope": "downloaded-html-file",
-      "observedAt": "2026-12-07T02:08:05+00:00"
+      "observedAt": "2026-12-16T02:55:52+00:00"
     },
     "基隆市-FL004315": {
       "url": "https://exlaw.klcg.gov.tw/LawContent.aspx?id=FL004315",
       "format": "html",
-      "sha256": "489398bf75af479246e66d6123c0115428431f346a36bc25492c6590665b21b7",
+      "sha256": "43ae8eeb95aaebcf20fd16e025e0e3de909569e257126ff0d394f137e3d3ba22",
       "hashScope": "downloaded-html-file",
-      "observedAt": "2026-12-07T02:08:06+00:00"
+      "observedAt": "2026-12-16T02:55:52+00:00"
     },
     "基隆市-GL000721": {
       "url": "https://exlaw.klcg.gov.tw/LawContent.aspx?id=GL000721",
       "format": "html",
-      "sha256": "e5a11cf4ad3049fd2a317911cf2bdde335d1523ebe4e3f83832394cada96dbde",
+      "sha256": "fe68e71a444fcdaa205b51eb431d30b42b0beb163b3791c57142dd02946a93b7",
       "hashScope": "downloaded-html-file",
-      "observedAt": "2026-12-07T02:08:06+00:00"
+      "observedAt": "2026-12-16T02:55:52+00:00"
     },
     "基隆市-GL000720": {
       "url": "https://exlaw.klcg.gov.tw/LawContent.aspx?id=GL000720",
       "format": "html",
-      "sha256": "f753133520aa674bad3d9623836dc791036713df452b11811c6046584a4e216f",
+      "sha256": "85630b8b8a183cdf098d5622424bbb1878e5760713ddffa1d57751f8567518e9",
       "hashScope": "downloaded-html-file",
-      "observedAt": "2026-12-07T02:08:06+00:00"
+      "observedAt": "2026-12-16T02:55:52+00:00"
     },
     "基隆市-FL054949": {
       "url": "https://exlaw.klcg.gov.tw/LawContent.aspx?id=FL054949",
       "format": "html",
-      "sha256": "b0eb97d70990e7e689199f017783f9411f8326fae090806a6ab1a0162cbeef10",
+      "sha256": "03c883aad904ab691fc0df2f958c69ca9e3200f80b95730a4e2188edf7c521d0",
       "hashScope": "downloaded-html-file",
-      "observedAt": "2026-12-07T02:08:07+00:00"
+      "observedAt": "2026-12-16T02:55:52+00:00"
     },
     "基隆市-GL000435": {
       "url": "https://exlaw.klcg.gov.tw/LawContent.aspx?id=GL000435",
       "format": "html",
-      "sha256": "4c14b1ad33293f553f87b8683ec656f2c555c03c67b1ad9f26358d999a11310d",
+      "sha256": "e2b8f230b05ce0bddd2254ff60517861a8a513fdce5157794a8a41fa79dad01c",
       "hashScope": "downloaded-html-file",
-      "observedAt": "2026-12-07T02:08:07+00:00"
+      "observedAt": "2026-12-16T02:55:52+00:00"
     },
     "基隆市-FL054828": {
       "url": "https://exlaw.klcg.gov.tw/LawContent.aspx?id=FL054828",
       "format": "html",
-      "sha256": "27083b4dad72dba009fd60b1602a7353eab8a17f680a6b4672c3fa414b2b8591",
+      "sha256": "17591678104180d7f7cbd04c1590138d84ed16c46919042863a51339930226f3",
       "hashScope": "downloaded-html-file",
-      "observedAt": "2026-12-07T02:08:07+00:00"
+      "observedAt": "2026-12-16T02:55:52+00:00"
     },
     "基隆市-GL000699": {
       "url": "https://exlaw.klcg.gov.tw/LawContent.aspx?id=GL000699",
       "format": "html",
-      "sha256": "0119a35b7a306a236e45894de29565011b3fa7a90bf756ec44709604660a01bf",
+      "sha256": "8e7a90a4489e7d39ff8b5d21640a5625df3c2b38d7bde6c277c17aff6371242e",
       "hashScope": "downloaded-html-file",
-      "observedAt": "2026-12-07T02:08:08+00:00"
+      "observedAt": "2026-12-16T02:55:52+00:00"
     },
     "基隆市-FL004323": {
       "url": "https://exlaw.klcg.gov.tw/LawContent.aspx?id=FL004323",
       "format": "html",
-      "sha256": "a827a30eed376e9a6397f34d913df42a841c0adacf6b7bc959ae8ab1d2273121",
+      "sha256": "79d719cb8a265cabddc842fc6f1cb15d479aa6b642a0d2b5c52eefe86f48b391",
       "hashScope": "downloaded-html-file",
-      "observedAt": "2026-09-29T00:34:02+00:00"
+      "observedAt": "2026-12-16T02:55:52+00:00"
     },
     "基隆市-GL000698": {
       "url": "https://exlaw.klcg.gov.tw/LawContent.aspx?id=GL000698",
       "format": "html",
-      "sha256": "7c9a219690eeb8dabef1312b883959372f194b76a0e2a4cd5f82f595e57c531c",
+      "sha256": "b4c9f8b3e03a5660d107f9773d0f060dba0e635bd4463b1a000dd2e1cb623f67",
       "hashScope": "downloaded-html-file",
-      "observedAt": "2026-12-07T02:08:08+00:00"
+      "observedAt": "2026-12-16T02:55:52+00:00"
     },
     "基隆市-FL054775": {
       "url": "https://exlaw.klcg.gov.tw/LawContent.aspx?id=FL054775",
       "format": "html",
-      "sha256": "cbcd69c4e7ab7fd1b39399947d5aba74f1632989d36ea6749ee7b4fefc30c604",
+      "sha256": "b80d8140b4ade6015594958d1984537987ccd9ea4e59edcae5cfcd96ff489ebf",
       "hashScope": "downloaded-html-file",
-      "observedAt": "2026-12-07T02:08:09+00:00"
+      "observedAt": "2026-12-16T02:55:52+00:00"
     },
     "基隆市-GL000239": {
       "url": "https://exlaw.klcg.gov.tw/LawContent.aspx?id=GL000239",
       "format": "html",
-      "sha256": "5963588e90f7b5f4599d23cab4bb99db877703b0811dfa71356927e1364fbe77",
+      "sha256": "abe21274767f8cb35283854f7f35576a514b5717e19ef0119ee14b07dd1325bb",
       "hashScope": "downloaded-html-file",
-      "observedAt": "2026-09-29T00:34:02+00:00"
+      "observedAt": "2026-12-16T02:55:52+00:00"
     },
     "基隆市-FL004318": {
       "url": "https://exlaw.klcg.gov.tw/LawContent.aspx?id=FL004318",
       "format": "html",
-      "sha256": "c838d1746f60d3532ff6370073e18b718959be748d67a20fa895a04f1cd90113",
+      "sha256": "71241af27b9ecae3574a24473be576f0de0d8ddcc41c44c929d3148c51f9e1b6",
       "hashScope": "downloaded-html-file",
-      "observedAt": "2026-12-07T02:08:09+00:00"
+      "observedAt": "2026-12-16T02:55:52+00:00"
     },
     "基隆市-GL000638": {
       "url": "https://exlaw.klcg.gov.tw/LawContent.aspx?id=GL000638",
       "format": "html",
-      "sha256": "c3963c0bb81464c90c9ace378eb27424682edd09d347338bf0a3a44e7dd7066e",
+      "sha256": "4f4ad25a4bcf0dbcf40af440cb0a66a7e16bfdfb10d13256d0d9c5b8f108e7cd",
       "hashScope": "downloaded-html-file",
-      "observedAt": "2026-12-07T02:08:10+00:00"
+      "observedAt": "2026-12-16T02:55:52+00:00"
     },
     "基隆市-GL000604": {
       "url": "https://exlaw.klcg.gov.tw/LawContent.aspx?id=GL000604",
       "format": "html",
-      "sha256": "18c2650d2d125e0346e2e4491d34ad0cb6b0cd5867a47375ea4bef4ec00a6c6a",
+      "sha256": "ab0a42b1fb4bd36cfe27a352e91e5c9d377c7cfbb6bc8817e87df17eac4b6ad5",
       "hashScope": "downloaded-html-file",
-      "observedAt": "2026-12-07T02:08:10+00:00"
+      "observedAt": "2026-12-16T02:55:52+00:00"
     },
     "基隆市-GL000566": {
       "url": "https://exlaw.klcg.gov.tw/LawContent.aspx?id=GL000566",
       "format": "html",
-      "sha256": "5dd90df5d4d2e3605a289ee3f61929034ac5ac99bfde66b53966ef52fdb646b2",
+      "sha256": "3b314210e0ed6e7c0b95964164ce2a3cbdbec2469f13aa375111f894b402a8d2",
       "hashScope": "downloaded-html-file",
-      "observedAt": "2026-12-07T02:08:10+00:00"
+      "observedAt": "2026-12-16T02:55:52+00:00"
     },
     "基隆市-GL000425": {
       "url": "https://exlaw.klcg.gov.tw/LawContent.aspx?id=GL000425",
       "format": "html",
-      "sha256": "87ed9ef0018204e0d7ff6af2fbe3fd61a31826a1ea4a867a6251ddb02e30f17c",
+      "sha256": "57ad4c5cc3297132ed6a8243d834788c06dd70ede7684293f079a13b9cbbf172",
       "hashScope": "downloaded-html-file",
-      "observedAt": "2026-12-07T02:08:10+00:00"
+      "observedAt": "2026-12-16T02:55:52+00:00"
     },
     "基隆市-GL000402": {
       "url": "https://exlaw.klcg.gov.tw/LawContent.aspx?id=GL000402",
       "format": "html",
-      "sha256": "dd4300fbd6455072c8b383adb9d87392c9dafefbd254f302df86d953b3d54090",
+      "sha256": "fb94b2efc83b8a334a68de623f40c1cba5f5c85aaecefe68bdd1eb08a9dd4833",
       "hashScope": "downloaded-html-file",
-      "observedAt": "2026-12-07T02:08:10+00:00"
+      "observedAt": "2026-12-16T02:55:52+00:00"
     },
     "基隆市-GL000396": {
       "url": "https://exlaw.klcg.gov.tw/LawContent.aspx?id=GL000396",
       "format": "html",
-      "sha256": "accae4530a7e11595f9337e2142aa35955cb44aa4dbcb86ec49cc0a7360b2dda",
+      "sha256": "70f6e1eaf7af2c61b676a465b5aa59295a8fa29079428185dc2d14cdc719d280",
       "hashScope": "downloaded-html-file",
-      "observedAt": "2026-12-07T02:08:10+00:00"
+      "observedAt": "2026-12-16T02:55:52+00:00"
     },
     "基隆市-GL000249": {
       "url": "https://exlaw.klcg.gov.tw/LawContent.aspx?id=GL000249",
       "format": "html",
-      "sha256": "79d69e362e0a52f58732fcf961b753743754cdb2111b2f64f6fe19280bcdd637",
+      "sha256": "e3fbda26d67102844ef7db2b3dcbf1e41feacbe7f50c7986be666014bdae38f0",
       "hashScope": "downloaded-html-file",
-      "observedAt": "2026-12-07T02:08:11+00:00"
+      "observedAt": "2026-12-16T02:55:52+00:00"
     },
     "基隆市-FL004306": {
       "url": "https://exlaw.klcg.gov.tw/LawContent.aspx?id=FL004306",
       "format": "html",
-      "sha256": "a95141d4bc781e059eb06546e8f36bee889d3fbab436153e45fc742e9b7bae64",
+      "sha256": "724f3f92cb1f81fd32e870198541d474000526a63602640fc9b06d04ff27e2ae",
       "hashScope": "downloaded-html-file",
-      "observedAt": "2026-12-07T02:08:11+00:00"
+      "observedAt": "2026-12-16T02:55:52+00:00"
     },
     "基隆市-GL000236": {
       "url": "https://exlaw.klcg.gov.tw/LawContent.aspx?id=GL000236",
       "format": "html",
-      "sha256": "8499290ad0137718a313e01aeade01d49b97db8b63004568f5ed815befd31a50",
+      "sha256": "96c10b218a8dda198c2a91f3dd78cd2c728cd0ea07efae8a039345a50f1c16e1",
       "hashScope": "downloaded-html-file",
-      "observedAt": "2026-12-07T02:08:11+00:00"
+      "observedAt": "2026-12-16T02:55:52+00:00"
     },
     "基隆市-GL000229": {
       "url": "https://exlaw.klcg.gov.tw/LawContent.aspx?id=GL000229",
       "format": "html",
-      "sha256": "0317949471276740365b95e1576e80c8ab4c0cd8d9bf2578e64e15a1b2657f85",
+      "sha256": "4383c585e526f2059205d9f30e0d40e6ef6581e75a26749e236554039b23eac4",
       "hashScope": "downloaded-html-file",
-      "observedAt": "2026-12-07T02:08:12+00:00"
+      "observedAt": "2026-12-16T02:55:52+00:00"
     },
     "基隆市-FL003536": {
       "url": "https://exlaw.klcg.gov.tw/LawContent.aspx?id=FL003536",
       "format": "html",
-      "sha256": "33dd2cf67578017183deb14f5a1228227e3d94561f2a932fdfe808d061751d37",
+      "sha256": "15987c55989656f34ad486f7280f61230ba584a561df39ed207aac98e1a17771",
       "hashScope": "downloaded-html-file",
-      "observedAt": "2026-12-07T02:08:12+00:00"
+      "observedAt": "2026-12-16T02:55:52+00:00"
     },
     "基隆市-FL003538": {
       "url": "https://exlaw.klcg.gov.tw/LawContent.aspx?id=FL003538",
       "format": "html",
-      "sha256": "5113ce6373513360e170dec764071c2d2d464c61f7e6cb3c4e7e6fa0849ef229",
+      "sha256": "1bfb3aa4203e6916de59d2fc35302bcaaa5d704321c68e2acca189b3e4fa9493",
       "hashScope": "downloaded-html-file",
-      "observedAt": "2026-12-07T02:08:12+00:00"
+      "observedAt": "2026-12-16T02:55:52+00:00"
     },
     "基隆市-GL000139": {
       "url": "https://exlaw.klcg.gov.tw/LawContent.aspx?id=GL000139",
       "format": "html",
-      "sha256": "12436cb60f595db2ab3cdb8f773b6f7c129e49fd6f97b4d4b03e5a84778d97a1",
+      "sha256": "b5bb2eafdd47461161019a00577717de1d00735d354dfe38b59161c86b570317",
       "hashScope": "downloaded-html-file",
-      "observedAt": "2026-12-07T02:08:13+00:00"
+      "observedAt": "2026-12-16T02:55:52+00:00"
     },
     "基隆市-GL000078": {
       "url": "https://exlaw.klcg.gov.tw/LawContent.aspx?id=GL000078",
       "format": "html",
-      "sha256": "281d2989981c0c318e0b4ac8ddf4271fea34ed8d2908e1204a847e308c5c9b45",
+      "sha256": "d546a0edd08967a9f1901c9e0b089edf2dce858045a909469a3b3000f298f578",
       "hashScope": "downloaded-html-file",
-      "observedAt": "2026-12-07T02:08:13+00:00"
+      "observedAt": "2026-12-16T02:55:52+00:00"
     },
     "基隆市-FL004316": {
       "url": "https://exlaw.klcg.gov.tw/LawContent.aspx?id=FL004316",
       "format": "html",
-      "sha256": "81a61bae229df2a36def188f4ac957f0f95b117be47b29f0a39cabd573bb4c13",
+      "sha256": "8ddd21312924dee2e24343742e740de6b93d648d8fd8f61c3f39ba68855c9294",
       "hashScope": "downloaded-html-file",
-      "observedAt": "2026-12-07T02:08:13+00:00"
+      "observedAt": "2026-12-16T02:55:52+00:00"
     },
     "基隆市-GL000076": {
       "url": "https://exlaw.klcg.gov.tw/LawContent.aspx?id=GL000076",
       "format": "html",
-      "sha256": "dbc2afc8ab1bd7398d99001757ac680d4996e4a0caf90c054a4d7c64908d0929",
+      "sha256": "3c8d2b8ae9c9c2a040c4d0e38aa104200e381444a420174db7f9105a6b1b09e8",
       "hashScope": "downloaded-html-file",
-      "observedAt": "2026-12-07T02:08:14+00:00"
+      "observedAt": "2026-12-16T02:55:52+00:00"
     },
     "基隆市-FL054915": {
       "url": "https://exlaw.klcg.gov.tw/LawContent.aspx?id=FL054915",
       "format": "html",
-      "sha256": "402125644a9cfabf14bf8332e77189674d4f31b245216840222f1a2137a7a012",
+      "sha256": "6996775506ae2aeca4c2d7b9246870e3915d8c76b35f33b0a603cdca01531828",
       "hashScope": "downloaded-html-file",
-      "observedAt": "2026-12-07T02:08:14+00:00"
+      "observedAt": "2026-12-16T02:55:52+00:00"
     },
     "基隆市-FL054909": {
       "url": "https://exlaw.klcg.gov.tw/LawContent.aspx?id=FL054909",
       "format": "html",
-      "sha256": "1721908685bb5fccabc1d9a9f82a11fe483894f914a94317a4767e85fc0860dc",
+      "sha256": "4a168d27a42b6627240456e7c2481ad22a78fc92b6e796bc74cc2e664417fe8a",
       "hashScope": "downloaded-html-file",
-      "observedAt": "2026-12-07T02:08:14+00:00"
+      "observedAt": "2026-12-16T02:55:52+00:00"
     },
     "基隆市-GL000107": {
       "url": "https://exlaw.klcg.gov.tw/LawContent.aspx?id=GL000107",
       "format": "html",
-      "sha256": "38ef6c4ce20e2797fe0512866fb3b29ef91dc8fc751f334869e3cf695eccba58",
+      "sha256": "f1731b58d3e78533640079503b2a26c578473919f28bce46a4bc67eccb7b9166",
       "hashScope": "downloaded-html-file",
-      "observedAt": "2026-12-07T02:08:15+00:00"
+      "observedAt": "2026-12-16T02:55:52+00:00"
     },
     "基隆市-FL004309": {
       "url": "https://exlaw.klcg.gov.tw/LawContent.aspx?id=FL004309",
       "format": "html",
-      "sha256": "777ea77cff3f7e9ed75e1a2f4c76f349be1c12b9aba849592729d3ff6ba55bb4",
+      "sha256": "9cd99eec6866aacf8008cf2b2ceef1e01e733b36e2c2efe90c1d2382949b9a79",
       "hashScope": "downloaded-html-file",
-      "observedAt": "2026-12-07T02:08:15+00:00"
+      "observedAt": "2026-12-16T02:55:52+00:00"
     },
     "基隆市-FL046311": {
       "url": "https://exlaw.klcg.gov.tw/LawContent.aspx?id=FL046311",
       "format": "html",
-      "sha256": "503edf6e7975a4968dc0889d96cc977eea385e61c261f04772e89b8bf46b4799",
+      "sha256": "226b2224b49561d309dc236502b3606838a1273794f536a7cad567cb1a86d0a6",
       "hashScope": "downloaded-html-file",
-      "observedAt": "2026-12-07T02:08:15+00:00"
+      "observedAt": "2026-12-16T02:55:52+00:00"
     },
     "基隆市-FL054912": {
       "url": "https://exlaw.klcg.gov.tw/LawContent.aspx?id=FL054912",
       "format": "html",
-      "sha256": "727abac656da6bf03394c58c3f5b90a21af238daf0954d09df2eea2d82299d89",
+      "sha256": "3dd8e680181dca7d8542b831e126623ad0d7178d1b6cdb91a0db2ebbff4c0374",
       "hashScope": "downloaded-html-file",
-      "observedAt": "2026-12-07T02:08:16+00:00"
+      "observedAt": "2026-12-16T02:55:52+00:00"
     },
     "基隆市-FL046423": {
       "url": "https://exlaw.klcg.gov.tw/LawContent.aspx?id=FL046423",
       "format": "html",
-      "sha256": "a4adfb1115f256e17e128dd97a057fef6f998113f0e0195f36c57e27c3babc0d",
+      "sha256": "635689f9158da8d95f34daf04d66033ae06fb12c2a30d01b2fc5c7c54469f594",
       "hashScope": "downloaded-html-file",
-      "observedAt": "2026-12-07T02:08:16+00:00"
+      "observedAt": "2026-12-16T02:55:52+00:00"
     },
     "基隆市-GL000082": {
       "url": "https://exlaw.klcg.gov.tw/LawContent.aspx?id=GL000082",
       "format": "html",
-      "sha256": "dcaf58b2c30e0d467830fec7375b8697a6fcae2adffb3fa4940ea84e2de9170e",
+      "sha256": "eee9148ef066701618c01b81a43fbf440a4336944501651e7a77be555584cf5e",
       "hashScope": "downloaded-html-file",
-      "observedAt": "2026-12-07T02:08:16+00:00"
+      "observedAt": "2026-12-16T02:55:52+00:00"
     },
     "基隆市-FL055113": {
       "url": "https://exlaw.klcg.gov.tw/LawContent.aspx?id=FL055113",
       "format": "html",
-      "sha256": "77c06ed8038aa2270d89e16742a554b9cd630c9e9eb6b30170668c902514558f",
+      "sha256": "63e5d32583cda8590ad5e9def6f701f23f822fb3d4e72b4dce6f09f00c389c74",
       "hashScope": "downloaded-html-file",
-      "observedAt": "2026-12-07T02:08:16+00:00"
+      "observedAt": "2026-12-16T02:55:52+00:00"
     },
     "基隆市-FL026265": {
       "url": "https://exlaw.klcg.gov.tw/LawContent.aspx?id=FL026265",
       "format": "html",
-      "sha256": "849f6bfde81a7dae8f46d344dda04defa04246c1c077da7809bfa2db684a897d",
+      "sha256": "1c7bb9828b844841094362fd7a9f70891f5c5bee188d308716232761057d7ca7",
       "hashScope": "downloaded-html-file",
-      "observedAt": "2026-12-07T02:08:16+00:00"
+      "observedAt": "2026-12-16T02:55:52+00:00"
     },
     "基隆市-GL000077": {
       "url": "https://exlaw.klcg.gov.tw/LawContent.aspx?id=GL000077",
       "format": "html",
-      "sha256": "32aa9f200f37afbca00fe3751f9c966e033e22f52917ce40ee12fad6078a6166",
+      "sha256": "38f2a53e6648a60ba4ccfe07fe37c01b4fdb44106294a12dc1cd2c2e4754ec56",
       "hashScope": "downloaded-html-file",
-      "observedAt": "2026-12-07T02:08:16+00:00"
+      "observedAt": "2026-12-16T02:55:52+00:00"
     },
     "基隆市-FL046312": {
       "url": "https://exlaw.klcg.gov.tw/LawContent.aspx?id=FL046312",
       "format": "html",
-      "sha256": "5fd855d55fd5cd18b2831fd7de8d071b59b166870c9b8fe51bd49ea2e05c4ee1",
+      "sha256": "0ed51b8905748c66f519a11bc30704694884473b26792eba46d61e54170a65a4",
       "hashScope": "downloaded-html-file",
-      "observedAt": "2026-12-07T02:08:17+00:00"
+      "observedAt": "2026-12-16T02:55:52+00:00"
     },
     "基隆市-FL039784": {
       "url": "https://exlaw.klcg.gov.tw/LawContent.aspx?id=FL039784",
       "format": "html",
-      "sha256": "d126a718ca51bab1781b98829efd6f6ed037e607942cc973c697c0cb050dfd8b",
+      "sha256": "eea74b3f5ecd8c1d3d20d047fd985ad37567b927c0ca723d76e9b52dc09a390e",
       "hashScope": "downloaded-html-file",
-      "observedAt": "2026-12-07T02:08:17+00:00"
+      "observedAt": "2026-12-16T02:55:52+00:00"
     },
     "基隆市-FL054908": {
       "url": "https://exlaw.klcg.gov.tw/LawContent.aspx?id=FL054908",
       "format": "html",
-      "sha256": "72e8f310bd3ec5d501f8461999552e496db58428434ac39db3fccf6afd5e742a",
+      "sha256": "fad4c3a0432ab061c429b6a613f32e71225f986a327bcf03eefa3a4a6663f70e",
       "hashScope": "downloaded-html-file",
-      "observedAt": "2026-12-07T02:08:17+00:00"
+      "observedAt": "2026-12-16T02:55:52+00:00"
     },
     "基隆市-FL054907": {
       "url": "https://exlaw.klcg.gov.tw/LawContent.aspx?id=FL054907",
       "format": "html",
-      "sha256": "b8d8082d0e30a64d1a53177e832b7c7f62fe8cd0b97a89a49eff8e83dcf4952e",
+      "sha256": "7672164f46a344da2cf832d2ac9f1433957f2246637bcbb2871f79f9dc1c301a",
       "hashScope": "downloaded-html-file",
-      "observedAt": "2026-12-07T02:08:18+00:00"
+      "observedAt": "2026-12-16T02:55:52+00:00"
     },
     "基隆市-FL054906": {
       "url": "https://exlaw.klcg.gov.tw/LawContent.aspx?id=FL054906",
       "format": "html",
-      "sha256": "0eeb47a193915f279c9796c9b285a670becad7de1005a54e6e9c5f01ab44daaf",
+      "sha256": "e77650839240b326bea8a23eaf94663c2f1edb8a4ccb622bc4c02e11b8d8dcc0",
       "hashScope": "downloaded-html-file",
-      "observedAt": "2026-12-07T02:08:18+00:00"
+      "observedAt": "2026-12-16T02:55:52+00:00"
     },
     "基隆市-FL055275": {
       "url": "https://exlaw.klcg.gov.tw/LawContent.aspx?id=FL055275",
       "format": "html",
-      "sha256": "043ee05b7534f5fafc360cdbb7c2a7ccfb00745ec19966a2c62fd41a83efa26d",
+      "sha256": "96bd7b6bf7d86737b03550baf520db94c58e29659c40b22dd933d518c389cf93",
       "hashScope": "downloaded-html-file",
-      "observedAt": "2026-12-07T02:08:18+00:00"
+      "observedAt": "2026-12-16T02:55:52+00:00"
     },
     "基隆市-GL000036": {
       "url": "https://exlaw.klcg.gov.tw/LawContent.aspx?id=GL000036",
       "format": "html",
-      "sha256": "b197bdece7625601f134bd2fe75fc35f08a3c184126aeadff57957f838ccf4d3",
+      "sha256": "a619e4710ec7faf74558f9ccb35bdd74458967f1ce8646a3e38917e0d42359eb",
       "hashScope": "downloaded-html-file",
-      "observedAt": "2026-12-07T02:08:19+00:00"
+      "observedAt": "2026-12-16T02:55:52+00:00"
     },
     "基隆市-GL000137": {
       "url": "https://exlaw.klcg.gov.tw/LawContent.aspx?id=GL000137",
       "format": "html",
-      "sha256": "7aef7a2cb0800cd4b00ebd9a89a1ac1eabef3847f179e539e722bd1189e42998",
+      "sha256": "7851f76f0218c879930782730e2554135c4d4a35f7233c19b408b14f0228f07e",
       "hashScope": "downloaded-html-file",
-      "observedAt": "2026-12-07T02:08:19+00:00"
+      "observedAt": "2026-12-16T02:55:52+00:00"
     },
     "基隆市-FL004325": {
       "url": "https://exlaw.klcg.gov.tw/LawContent.aspx?id=FL004325",
       "format": "html",
-      "sha256": "86569f95f92e01b6115b01ba333e93ab090c52aca783ed2cd58d35cd2bd1258f",
+      "sha256": "ac7a12bcbf86a702c752f886854c120c4a20c27fc71a724d8aa0289d4db69177",
       "hashScope": "downloaded-html-file",
-      "observedAt": "2026-12-07T02:08:19+00:00"
+      "observedAt": "2026-12-16T02:55:52+00:00"
     },
     "基隆市-FL004310": {
       "url": "https://exlaw.klcg.gov.tw/LawContent.aspx?id=FL004310",
       "format": "html",
-      "sha256": "ed7fb59f9def6179b607d429ceb7802f1eca131a9306d808b0e580bb518102f4",
+      "sha256": "b01064377dade56051928570a41e2ab113a7bf8322d6315a792cea446b2edbbc",
       "hashScope": "downloaded-html-file",
-      "observedAt": "2026-12-07T02:08:20+00:00"
+      "observedAt": "2026-12-16T02:55:52+00:00"
     },
     "基隆市-FL054776": {
       "url": "https://exlaw.klcg.gov.tw/LawContent.aspx?id=FL054776",
@@ -3444,23 +3437,23 @@
     "基隆市-GL000614": {
       "url": "https://exlaw.klcg.gov.tw/LawContent.aspx?id=GL000614",
       "format": "html",
-      "sha256": "9aafac1ba963d7d12e7dc1a1663bf4bdb3e985f0b8001215236aa7cd4ec1e4dd",
+      "sha256": "712dc16c6d1053e0b17acdaf3d099c103f84031154a47256477ccc88443b39c2",
       "hashScope": "downloaded-html-file",
-      "observedAt": "2026-12-07T02:08:22+00:00"
+      "observedAt": "2026-12-16T02:55:52+00:00"
     },
     "基隆市-GL000499": {
       "url": "https://exlaw.klcg.gov.tw/LawContent.aspx?id=GL000499",
       "format": "html",
-      "sha256": "8043f9fa8d580611f7eab82385a104b5a36e74b977c68847163be163818e9764",
+      "sha256": "538b71f3cf2a0b4f7272a73290c2ac9a036b2849ff5ac7fad2c83d69cb072efa",
       "hashScope": "downloaded-html-file",
-      "observedAt": "2026-12-07T02:08:22+00:00"
+      "observedAt": "2026-12-16T02:55:52+00:00"
     },
     "基隆市-FL054814": {
       "url": "https://exlaw.klcg.gov.tw/LawContent.aspx?id=FL054814",
       "format": "html",
-      "sha256": "504ab9d814cc4d0963416967e392cbda93330f3cd94d1b59add7818308e224cc",
+      "sha256": "6fae1eeafbe8a9bc04aa39fafbc590fd330d4ce9a0669049708e090ca27eeb21",
       "hashScope": "downloaded-html-file",
-      "observedAt": "2026-12-07T02:08:23+00:00"
+      "observedAt": "2026-12-16T02:55:52+00:00"
     },
     "嘉義市-GL000681": {
       "url": "https://law.chiayi.gov.tw/LawContent.aspx?id=GL000681",
@@ -3706,9 +3699,9 @@
     "嘉義市-GL000635": {
       "url": "https://law.chiayi.gov.tw/LawContent.aspx?id=GL000635",
       "format": "html",
-      "sha256": "992a2750f0c3522996ad1fb4f8c0a587bc278ffb90a260c2ff108e64858570c8",
+      "sha256": "87de9ee92c8b567fe7c8fb34464d8187d455d95f29e73b7f2da450f25fd04bd0",
       "hashScope": "downloaded-html-file",
-      "observedAt": "2026-12-07T02:08:35+00:00"
+      "observedAt": "2026-12-16T02:55:52+00:00"
     },
     "嘉義市-GL000509": {
       "url": "https://law.chiayi.gov.tw/LawContent.aspx?id=GL000509",
@@ -3842,10 +3835,9 @@
     "嘉義市-FL031633": {
       "url": "https://law.chiayi.gov.tw/LawContent.aspx?id=FL031633",
       "format": "html",
-      "sha256": "9ca9759b20eafffebd1e9955cf8207e0176725c3add822f14191a911b3c024a4",
+      "sha256": "b480a1493d215163855d4ca17d2c6d9f34f26c37ee41d1a26d0a56063cee83d6",
       "hashScope": "downloaded-html-file",
-      "observedAt": "2026-12-07T02:08:42+00:00",
-      "parser": "local-reviewed-v1"
+      "observedAt": "2026-12-16T02:55:52+00:00"
     },
     "嘉義市-GL000522": {
       "url": "https://law.chiayi.gov.tw/LawContent.aspx?id=GL000522",
@@ -3916,324 +3908,324 @@
     "嘉義縣-FL034164": {
       "url": "https://law.cyhg.gov.tw/LawContent.aspx?id=FL034164",
       "format": "html",
-      "sha256": "32c6f94f90cc9096f232fd6075c5d5aa18593e2f06a0230a745b19bd5541cb01",
+      "sha256": "c2bb1b293884d1ff0011b535e54554e033393a33945e00d8be0532024188c816",
       "hashScope": "downloaded-html-file",
-      "observedAt": "2026-11-28T06:37:04+00:00"
+      "observedAt": "2026-12-16T02:55:52+00:00"
     },
     "嘉義縣-GL000133": {
       "url": "https://law.cyhg.gov.tw/LawContent.aspx?id=GL000133",
       "format": "html",
-      "sha256": "c051ccd748a392a4dcb6b7a86d27daf28e93a0160856aaddc636740dbc20e0ef",
+      "sha256": "aac0827b39835d3c90723b663967d23290e526241d9933569a7b0dfe6bd8b445",
       "hashScope": "downloaded-html-file",
-      "observedAt": "2026-11-28T06:37:04+00:00"
+      "observedAt": "2026-12-16T02:55:52+00:00"
     },
     "嘉義縣-GL000164": {
       "url": "https://law.cyhg.gov.tw/LawContent.aspx?id=GL000164",
       "format": "html",
-      "sha256": "1af466a31d21cf47a17be7411b8a931c1b85da0f0c0fbf604e3d90f1487f8cba",
+      "sha256": "976b1abc123f4e3a32b7a3b6df129936221e720bc0b7e5a967448779ac091b5a",
       "hashScope": "downloaded-html-file",
-      "observedAt": "2026-11-28T06:37:04+00:00"
+      "observedAt": "2026-12-16T02:55:52+00:00"
     },
     "嘉義縣-GL000711": {
       "url": "https://law.cyhg.gov.tw/LawContent.aspx?id=GL000711",
       "format": "html",
-      "sha256": "b2109037d6af37ae84649cef79806c052f32e3c5210dd456ed756096d108fdf7",
+      "sha256": "dc53a87d5f1c5aabdf236ba252768ddf7666a838519208029bb555d24a1bd5e8",
       "hashScope": "downloaded-html-file",
-      "observedAt": "2026-11-28T06:37:04+00:00"
+      "observedAt": "2026-12-16T02:55:52+00:00"
     },
     "嘉義縣-FL035595": {
       "url": "https://law.cyhg.gov.tw/LawContent.aspx?id=FL035595",
       "format": "html",
-      "sha256": "527b6b1b5661f3f479feaea713d8733b8fefc3e9d61375ff7c226481cfb50ad2",
+      "sha256": "929efbfed0ec9277c444f8ee4ff9ed7521dc82d58c76387530d17b1939a6f475",
       "hashScope": "downloaded-html-file",
-      "observedAt": "2026-11-28T06:37:04+00:00"
+      "observedAt": "2026-12-16T02:55:52+00:00"
     },
     "嘉義縣-GL000617": {
       "url": "https://law.cyhg.gov.tw/LawContent.aspx?id=GL000617",
       "format": "html",
-      "sha256": "30324c4065cfe317a266c0712e8d83e2f8f62d6e148954fdab0412b21cf66da2",
+      "sha256": "64234986fc81f2e8ca440c55e9f2090f8c2347d46673294ebb9e40f87122c8eb",
       "hashScope": "downloaded-html-file",
-      "observedAt": "2026-11-28T06:37:04+00:00"
+      "observedAt": "2026-12-16T02:55:52+00:00"
     },
     "嘉義縣-FL027048": {
       "url": "https://law.cyhg.gov.tw/LawContent.aspx?id=FL027048",
       "format": "html",
-      "sha256": "b3fb08092d917a665b77beab4de2e94192a82ba9c7615082a052ce57aa76087e",
+      "sha256": "c98db5be3e1bf4155c6593dbda04e33efb3843dd2cce7101de04ea054b94220c",
       "hashScope": "downloaded-html-file",
-      "observedAt": "2026-11-28T06:37:04+00:00"
+      "observedAt": "2026-12-16T02:55:52+00:00"
     },
     "嘉義縣-GL000418": {
       "url": "https://law.cyhg.gov.tw/LawContent.aspx?id=GL000418",
       "format": "html",
-      "sha256": "0cef3ca7bf658262046c2a8e7876cd95df0ab211c0fca49012d70ea43718d500",
+      "sha256": "44dbd0c9be79542430e4fcba533d397a6b3484861f6a408c998f6832d3cf4d40",
       "hashScope": "downloaded-html-file",
-      "observedAt": "2026-11-28T06:37:04+00:00"
+      "observedAt": "2026-12-16T02:55:52+00:00"
     },
     "嘉義縣-FL031963": {
       "url": "https://law.cyhg.gov.tw/LawContent.aspx?id=FL031963",
       "format": "html",
-      "sha256": "16265ae0e6089d08bce664739ed7a693a005187c77b6c039f6cd3cac1a1c3323",
+      "sha256": "0501442985ebb6831ecc80349ff693f335712befcd0652f684991313f7c9b1a3",
       "hashScope": "downloaded-html-file",
-      "observedAt": "2026-11-28T06:37:04+00:00"
+      "observedAt": "2026-12-16T02:55:52+00:00"
     },
     "嘉義縣-FL052674": {
       "url": "https://law.cyhg.gov.tw/LawContent.aspx?id=FL052674",
       "format": "html",
-      "sha256": "e733907d3ab479c8bb4e4ea3a8f972329a2aa7b06a4fa086115756ea9dd6bee4",
+      "sha256": "645d54246274392c4bfb50c64942b12479a6172050c9c4eac7558dc3b004861f",
       "hashScope": "downloaded-html-file",
-      "observedAt": "2026-11-28T06:37:04+00:00"
+      "observedAt": "2026-12-16T02:55:52+00:00"
     },
     "嘉義縣-FL026756": {
       "url": "https://law.cyhg.gov.tw/LawContent.aspx?id=FL026756",
       "format": "html",
-      "sha256": "00f30bab90a0edf5c7d7ca6c1ebe69adfd762e6a35ae6cf20a6295a21b50c25c",
+      "sha256": "4083d8b732b8efa565344f619ff41966ae26817e2bfc501e9438925e7e36095c",
       "hashScope": "downloaded-html-file",
-      "observedAt": "2026-11-28T06:37:04+00:00"
+      "observedAt": "2026-12-16T02:55:52+00:00"
     },
     "嘉義縣-FL052721": {
       "url": "https://law.cyhg.gov.tw/LawContent.aspx?id=FL052721",
       "format": "html",
-      "sha256": "3a50c5e613aa671fab4429a3f3022c5b7b88a9c28092b0dc3e6aa3cb7a057637",
+      "sha256": "509e47ff37cbe136424d0724eaa3331d8b780f54cd3e4d57f7da4a2514866e63",
       "hashScope": "downloaded-html-file",
-      "observedAt": "2026-11-28T06:37:04+00:00"
+      "observedAt": "2026-12-16T02:55:52+00:00"
     },
     "嘉義縣-FL043585": {
       "url": "https://law.cyhg.gov.tw/LawContent.aspx?id=FL043585",
       "format": "html",
-      "sha256": "e0e29d737b238ad4f8c997f51dce0123adf0331ffc7fdf6fad1638e92ff12793",
+      "sha256": "3cebcfc9c3b92d237417005592d103c172357879845af28efdfd6ce3f6253b04",
       "hashScope": "downloaded-html-file",
-      "observedAt": "2026-11-28T06:37:04+00:00"
+      "observedAt": "2026-12-16T02:55:52+00:00"
     },
     "嘉義縣-FL052678": {
       "url": "https://law.cyhg.gov.tw/LawContent.aspx?id=FL052678",
       "format": "html",
-      "sha256": "75c5373b225dac0d653626f28ec7dc513eea68eaffba01a7747e9fd57cd0b1b7",
+      "sha256": "b2d7ff02b082edf3c4b0cf68016e730b8508b125845591f091d77512fc79afb8",
       "hashScope": "downloaded-html-file",
-      "observedAt": "2026-11-28T06:37:04+00:00"
+      "observedAt": "2026-12-16T02:55:52+00:00"
     },
     "嘉義縣-FL052677": {
       "url": "https://law.cyhg.gov.tw/LawContent.aspx?id=FL052677",
       "format": "html",
-      "sha256": "9ad858609469a1cf0034b1c015a971f6db4aa49b31a6854de3334159ef60bd4f",
+      "sha256": "563659d815c4943922c3d9b864a7ba41b52bdf70c9091bec6f5d8f1519c0d687",
       "hashScope": "downloaded-html-file",
-      "observedAt": "2026-11-28T06:37:04+00:00"
+      "observedAt": "2026-12-16T02:55:52+00:00"
     },
     "嘉義縣-GL000321": {
       "url": "https://law.cyhg.gov.tw/LawContent.aspx?id=GL000321",
       "format": "html",
-      "sha256": "f4033d1ede949ee42a4c114a38baf92fc36dab290dd5a95c3385ad5918e035db",
+      "sha256": "96e62cf5903943cef6e71b1a7431ea299d9ff33d803a48c57384f7ea09a66cd2",
       "hashScope": "downloaded-html-file",
-      "observedAt": "2026-11-28T06:37:04+00:00"
+      "observedAt": "2026-12-16T02:55:52+00:00"
     },
     "嘉義縣-GL000733": {
       "url": "https://law.cyhg.gov.tw/LawContent.aspx?id=GL000733",
       "format": "html",
-      "sha256": "28b73221838d9c084851e20c9bf923718fe778f91dc8d4c57bb84401551bdd0d",
+      "sha256": "9f7ebbbb8004609b1fb77196151d4b27a8a236abfc680a1dff964ab6f366639f",
       "hashScope": "downloaded-html-file",
-      "observedAt": "2026-11-28T06:37:04+00:00"
+      "observedAt": "2026-12-16T02:55:52+00:00"
     },
     "嘉義縣-GL000311": {
       "url": "https://law.cyhg.gov.tw/LawContent.aspx?id=GL000311",
       "format": "html",
-      "sha256": "a38fdbab808229fa3d385d29c050623c420d5fab8b00eccbff6b2e64fba983b1",
+      "sha256": "b5a74ee32762cbe9e169d2be6d41a04ea27c1067a98450113b6b794ff2da36ef",
       "hashScope": "downloaded-html-file",
-      "observedAt": "2026-09-29T00:34:26+00:00"
+      "observedAt": "2026-12-16T02:55:52+00:00"
     },
     "嘉義縣-GL000706": {
       "url": "https://law.cyhg.gov.tw/LawContent.aspx?id=GL000706",
       "format": "html",
-      "sha256": "da680316a15eb2cdcb324ce3967a2094bc78bcecd9fc670b2c14ed23322c606b",
+      "sha256": "6c669f0acdd63eea35a2d13a5242026b24f48adf0f4819795f05af60d76dc9d4",
       "hashScope": "downloaded-html-file",
-      "observedAt": "2026-11-28T06:37:04+00:00"
+      "observedAt": "2026-12-16T02:55:52+00:00"
     },
     "嘉義縣-GL000140": {
       "url": "https://law.cyhg.gov.tw/LawContent.aspx?id=GL000140",
       "format": "html",
-      "sha256": "789b41c765895995de6ec414456f8f79fbe736a50bde9e1f1ae62b16c45693aa",
+      "sha256": "d94adda81296ff5c75e835a321fec944ef55aa15c3dbe7039738624c14cb931a",
       "hashScope": "downloaded-html-file",
-      "observedAt": "2026-11-28T06:37:04+00:00"
+      "observedAt": "2026-12-16T02:55:52+00:00"
     },
     "嘉義縣-GL000697": {
       "url": "https://law.cyhg.gov.tw/LawContent.aspx?id=GL000697",
       "format": "html",
-      "sha256": "ab478e97a62eac0f6935e6b22f2a54d01e0e26ddac51edc7f71870456ec6f1ce",
+      "sha256": "7b6c977150237b5d2a2b56be497ded2d5730d0824627819281b080b92a7c21eb",
       "hashScope": "downloaded-html-file",
-      "observedAt": "2026-11-28T06:37:04+00:00"
+      "observedAt": "2026-12-16T02:55:52+00:00"
     },
     "嘉義縣-GL000291": {
       "url": "https://law.cyhg.gov.tw/LawContent.aspx?id=GL000291",
       "format": "html",
-      "sha256": "ab8e7634f9b21c34ab30019a1376ee34f9cf85575ba32819ba09085b774ded0c",
+      "sha256": "8ed2704a0c87694b9dd6ab2574a3c5444fdff778ca56107701e72ac370dec9a6",
       "hashScope": "downloaded-html-file",
-      "observedAt": "2026-11-28T06:37:04+00:00"
+      "observedAt": "2026-12-16T02:55:52+00:00"
     },
     "嘉義縣-GL000693": {
       "url": "https://law.cyhg.gov.tw/LawContent.aspx?id=GL000693",
       "format": "html",
-      "sha256": "f7ba97d48a5c7fb03fb47777427ea2a1e9b97020e0f4eafe66c0e8b65bdb20fe",
+      "sha256": "0db2d75e04fa8cfbbb27b8b8bb01bfeb7ce6896a39713ca19ebbcd51afcc5bdb",
       "hashScope": "downloaded-html-file",
-      "observedAt": "2026-11-28T06:37:04+00:00"
+      "observedAt": "2026-12-16T02:55:52+00:00"
     },
     "嘉義縣-GL000501": {
       "url": "https://law.cyhg.gov.tw/LawContent.aspx?id=GL000501",
       "format": "html",
-      "sha256": "08204ccf871b8003cc71a2f7202f615a3cc322409cf938e18e344705cd427c64",
+      "sha256": "db7b7670525f6141b0ea5ec748173df3d61986b74d330c624e669a721b4276d0",
       "hashScope": "downloaded-html-file",
-      "observedAt": "2026-11-28T06:37:04+00:00"
+      "observedAt": "2026-12-16T02:55:52+00:00"
     },
     "嘉義縣-GL000648": {
       "url": "https://law.cyhg.gov.tw/LawContent.aspx?id=GL000648",
       "format": "html",
-      "sha256": "3481fddc56d0bb03568842e67ac74ced0519cd53d42eec73060a1219c91e6fc3",
+      "sha256": "b40547cccf934f337cad71c13cfa5e9b3212ca0d32046def05057b5c88f3bbba",
       "hashScope": "downloaded-html-file",
-      "observedAt": "2026-11-28T06:37:04+00:00"
+      "observedAt": "2026-12-16T02:55:52+00:00"
     },
     "嘉義縣-FL048833": {
       "url": "https://law.cyhg.gov.tw/LawContent.aspx?id=FL048833",
       "format": "html",
-      "sha256": "e32d785b30155f267aa137d22be4f02b399f33f4fe5c2fa7596b14556598778e",
+      "sha256": "92cc50d94a3b254ee6033ed066789f0f7cbecdd2a66be41409e873dcb1d2cd23",
       "hashScope": "downloaded-html-file",
-      "observedAt": "2026-11-28T06:37:04+00:00"
+      "observedAt": "2026-12-16T02:55:52+00:00"
     },
     "嘉義縣-GL000613": {
       "url": "https://law.cyhg.gov.tw/LawContent.aspx?id=GL000613",
       "format": "html",
-      "sha256": "b96b7221fb81654f76b966e9a4a9cb973c981da08a51eadcf6ba2f97b189f95a",
+      "sha256": "120b3952a46c89736fa43ad91ebf348338590d08db157ec01c819260b41d0b41",
       "hashScope": "downloaded-html-file",
-      "observedAt": "2026-11-28T06:37:04+00:00"
+      "observedAt": "2026-12-16T02:55:52+00:00"
     },
     "嘉義縣-GL000486": {
       "url": "https://law.cyhg.gov.tw/LawContent.aspx?id=GL000486",
       "format": "html",
-      "sha256": "6ed7b37b5fffb55a581a5196148cd2389f3903c31ebcc3bf3f374c28db5fa8f9",
+      "sha256": "25e9eeb2cebe8fd598f75b46bb452155f4037b0df8f54fe096cd752a27bf6efc",
       "hashScope": "downloaded-html-file",
-      "observedAt": "2026-11-28T06:37:04+00:00"
+      "observedAt": "2026-12-16T02:55:52+00:00"
     },
     "嘉義縣-GL000602": {
       "url": "https://law.cyhg.gov.tw/LawContent.aspx?id=GL000602",
       "format": "html",
-      "sha256": "3b657bbe609ceb636a4af87c1e5a453708f29ca38af1c1f757da6c1e8a25e5e9",
+      "sha256": "2b7b5302f7b235c94292ab24e99e62e7ebb034a1983bf20782afa17fee3a20b0",
       "hashScope": "downloaded-html-file",
-      "observedAt": "2026-11-28T06:37:04+00:00"
+      "observedAt": "2026-12-16T02:55:52+00:00"
     },
     "嘉義縣-FL052681": {
       "url": "https://law.cyhg.gov.tw/LawContent.aspx?id=FL052681",
       "format": "html",
-      "sha256": "9678a45ba8ce9cc66b6d36295ee385c420457c89121996a9953e99d4e8e696f7",
+      "sha256": "11e445ce7f9ae1ab5a7c47c0538d39e152cc045ceb15bee9d19aff69a0a480e7",
       "hashScope": "downloaded-html-file",
-      "observedAt": "2026-11-28T06:37:04+00:00"
+      "observedAt": "2026-12-16T02:55:52+00:00"
     },
     "嘉義縣-GL000185": {
       "url": "https://law.cyhg.gov.tw/LawContent.aspx?id=GL000185",
       "format": "html",
-      "sha256": "0b30471c8102bc4ab981a54b07ef3941787034d6982ef822348c8a4f3baf6bc5",
+      "sha256": "9f9ee4dff0033928d96fe546359e26c73d279ad8093fc20e363320f50471f673",
       "hashScope": "downloaded-html-file",
-      "observedAt": "2026-11-28T06:37:04+00:00"
+      "observedAt": "2026-12-16T02:55:52+00:00"
     },
     "嘉義縣-FL032754": {
       "url": "https://law.cyhg.gov.tw/LawContent.aspx?id=FL032754",
       "format": "html",
-      "sha256": "372248012318c72e392762f117747f5a9d39f4823f58c9bab38f57a64d289272",
+      "sha256": "1ebb043c6dd8c56070e3550198480de4a9a9930071e05172c56773264986b29c",
       "hashScope": "downloaded-html-file",
-      "observedAt": "2026-11-28T06:37:04+00:00"
+      "observedAt": "2026-12-16T02:55:52+00:00"
     },
     "嘉義縣-GL000481": {
       "url": "https://law.cyhg.gov.tw/LawContent.aspx?id=GL000481",
       "format": "html",
-      "sha256": "7a5cb4b98f52dca7111962002616f30eb23b9fc40bac6226e89c5458670eec38",
+      "sha256": "5a077862875546137ae52cad65f05802b6c68960ac6066242c6754f28fa783f7",
       "hashScope": "downloaded-html-file",
-      "observedAt": "2026-11-28T06:37:04+00:00"
+      "observedAt": "2026-12-16T02:55:52+00:00"
     },
     "嘉義縣-GL000372": {
       "url": "https://law.cyhg.gov.tw/LawContent.aspx?id=GL000372",
       "format": "html",
-      "sha256": "4577c05b3cb844e2ab2268871bb735a56518cce6c5c43ccd627f3a42a4837b3f",
+      "sha256": "dadeeb7bea949a0311c3b3b9da2c92f99e9eec513cfd937c727cf0ef37ce99df",
       "hashScope": "downloaded-html-file",
-      "observedAt": "2026-11-28T06:37:04+00:00"
+      "observedAt": "2026-12-16T02:55:52+00:00"
     },
     "嘉義縣-GL000162": {
       "url": "https://law.cyhg.gov.tw/LawContent.aspx?id=GL000162",
       "format": "html",
-      "sha256": "748f1e2075fc3dfa44f0aa83f2eca9190272df0696d42bf7d63ec99f6b9d7e92",
+      "sha256": "aa8c3ed8ffa9b35708674acdb77e2c27885c1fe7b6c1816f70ead23770ac6b6e",
       "hashScope": "downloaded-html-file",
-      "observedAt": "2026-11-28T06:37:04+00:00"
+      "observedAt": "2026-12-16T02:55:52+00:00"
     },
     "嘉義縣-GL000309": {
       "url": "https://law.cyhg.gov.tw/LawContent.aspx?id=GL000309",
       "format": "html",
-      "sha256": "6eaf9154e0404d271b8afa9008b1e44d1979592c7650a724cd020fd307c94c51",
+      "sha256": "ae364b146d8f43890c0bdd1105d188df768aab727249826ca1e5d96e7bb438b2",
       "hashScope": "downloaded-html-file",
-      "observedAt": "2026-11-28T06:37:04+00:00"
+      "observedAt": "2026-12-16T02:55:52+00:00"
     },
     "嘉義縣-GL000296": {
       "url": "https://law.cyhg.gov.tw/LawContent.aspx?id=GL000296",
       "format": "html",
-      "sha256": "5e881aca15bba000f2542cf6b1c14757f134d7bd678d2e9f83e62171413246dd",
+      "sha256": "e62fe52a91adcd037ddcf7ea286103dab14261721e1d48ae869213f8ff60ec99",
       "hashScope": "downloaded-html-file",
-      "observedAt": "2026-11-28T06:37:04+00:00"
+      "observedAt": "2026-12-16T02:55:52+00:00"
     },
     "嘉義縣-GL000258": {
       "url": "https://law.cyhg.gov.tw/LawContent.aspx?id=GL000258",
       "format": "html",
-      "sha256": "3d4e8ceb3477f755dd906eba829673726a976b8d870f7a06f4b491b861153a11",
+      "sha256": "52e6700310a12246da28244715a7e4b678d2b4dd98220b6a5efcce4b57a3bd70",
       "hashScope": "downloaded-html-file",
-      "observedAt": "2026-11-28T06:37:04+00:00"
+      "observedAt": "2026-12-16T02:55:52+00:00"
     },
     "嘉義縣-GL000253": {
       "url": "https://law.cyhg.gov.tw/LawContent.aspx?id=GL000253",
       "format": "html",
-      "sha256": "3c89fb881833c49e1e3ef68b9c1467398856111f697960b10d0e2cd2b5151757",
+      "sha256": "d197a9cfae501a02bb2975fd93996fee602bb4fa2fdd5ca7cb40d0f30eea1829",
       "hashScope": "downloaded-html-file",
-      "observedAt": "2026-11-28T06:37:04+00:00"
+      "observedAt": "2026-12-16T02:55:52+00:00"
     },
     "嘉義縣-GL000259": {
       "url": "https://law.cyhg.gov.tw/LawContent.aspx?id=GL000259",
       "format": "html",
-      "sha256": "46fec8466efd9ead9e533eb9cb9712ff37936e08815498af14ff717fbfed3539",
+      "sha256": "ce9da6ad9dddec261554c131fad7bbd99eb479b2beb077f28f8f1f7c50512f23",
       "hashScope": "downloaded-html-file",
-      "observedAt": "2026-11-28T06:37:04+00:00"
+      "observedAt": "2026-12-16T02:55:52+00:00"
     },
     "嘉義縣-GL000202": {
       "url": "https://law.cyhg.gov.tw/LawContent.aspx?id=GL000202",
       "format": "html",
-      "sha256": "5df1439e02be6980ab452996904b94e5d7c90bb4431e4d9f89744961ad3999a4",
+      "sha256": "e74b3db8916aeed8c825cb44b11f4e7c7484acb5ccf19b2ca6b7695b3d0f19fd",
       "hashScope": "downloaded-html-file",
-      "observedAt": "2026-11-28T06:37:04+00:00"
+      "observedAt": "2026-12-16T02:55:52+00:00"
     },
     "嘉義縣-FL052676": {
       "url": "https://law.cyhg.gov.tw/LawContent.aspx?id=FL052676",
       "format": "html",
-      "sha256": "60bd846618e964f3c200496994bd3ff1366c658e9e1bff5458d8e85c5c7a8bef",
+      "sha256": "8b73e90c067c3ef966c2a66e2b39bafb21857111f856600441de83e9effdfccc",
       "hashScope": "downloaded-html-file",
-      "observedAt": "2026-11-28T06:37:04+00:00"
+      "observedAt": "2026-12-16T02:55:52+00:00"
     },
     "嘉義縣-FL053530": {
       "url": "https://law.cyhg.gov.tw/LawContent.aspx?id=FL053530",
       "format": "html",
-      "sha256": "563ba37265217c43d509c1bb3d30c98ef4f4074fda8cc6aef7a77eb0eb2383f2",
+      "sha256": "27660482d15fbc7614edb1217aa8cd1205529a2b7ce09c909ee0bba523b50969",
       "hashScope": "downloaded-html-file",
-      "observedAt": "2026-11-28T06:37:04+00:00"
+      "observedAt": "2026-12-16T02:55:52+00:00"
     },
     "嘉義縣-FL040556": {
       "url": "https://law.cyhg.gov.tw/LawContent.aspx?id=FL040556",
       "format": "html",
-      "sha256": "b204467eed89056b8d9ee5612c81de9aed588cf4f5e4260e36cf36b640d5974b",
+      "sha256": "b84b88c65fa5bda47e2252a13ead203651c2b67496a4e0caf5dca3bcc78b5a0b",
       "hashScope": "downloaded-html-file",
-      "observedAt": "2026-11-28T06:37:04+00:00"
+      "observedAt": "2026-12-16T02:55:52+00:00"
     },
     "嘉義縣-FL023521": {
       "url": "https://law.cyhg.gov.tw/LawContent.aspx?id=FL023521",
       "format": "html",
-      "sha256": "2a4a05a97b14dc01343792645e60582d901def11ebb9d3762857ce5a64e9aa7a",
+      "sha256": "f044bcbf2b2b0b9721efe2b5c86bd3ec8f080ea431c4a7ce1fb01569eed62031",
       "hashScope": "downloaded-html-file",
-      "observedAt": "2026-09-29T00:34:31+00:00"
+      "observedAt": "2026-12-16T02:55:52+00:00"
     },
     "嘉義縣-GL000022": {
       "url": "https://law.cyhg.gov.tw/LawContent.aspx?id=GL000022",
       "format": "html",
-      "sha256": "63a1385f8ec0f029ea53fe04f2b3c05a6dd9f7bab005667d507b52c5305362af",
+      "sha256": "a8c1ec61842f53ba1099ab7621570018917f83fafe8f0b959e3d129157067369",
       "hashScope": "downloaded-html-file",
-      "observedAt": "2026-09-29T00:34:32+00:00"
+      "observedAt": "2026-12-16T02:55:52+00:00"
     },
     "嘉義縣-FL035003": {
       "url": "https://law.cyhg.gov.tw/LawContent.aspx?id=FL035003",
@@ -4273,16 +4265,16 @@
     "嘉義縣-GL000313": {
       "url": "https://law.cyhg.gov.tw/LawContent.aspx?id=GL000313",
       "format": "html",
-      "sha256": "c72a398044149a0b937ca7906072878ff06f58b0b6538e9875d13911fd9343a3",
+      "sha256": "d367ee830e788a3be789575b7c1e1786a422185081d46050451116703d2a9811",
       "hashScope": "downloaded-html-file",
-      "observedAt": "2026-11-28T06:37:04+00:00"
+      "observedAt": "2026-12-16T02:55:52+00:00"
     },
     "嘉義縣-GL000308": {
       "url": "https://law.cyhg.gov.tw/LawContent.aspx?id=GL000308",
       "format": "html",
-      "sha256": "dfc6a37ad6bda2fc7f025faf770a935abde6e0c2dec3295c2629de797174fb80",
+      "sha256": "61fd17ee1bfcf45a57c9d0f92ab078740ea3fcbd217123fd0ba3e15f083a054b",
       "hashScope": "downloaded-html-file",
-      "observedAt": "2026-11-28T06:37:04+00:00"
+      "observedAt": "2026-12-16T02:55:52+00:00"
     },
     "嘉義縣-FL026916": {
       "url": "https://law.cyhg.gov.tw/LawContent.aspx?id=FL026916",
@@ -4294,436 +4286,436 @@
     "嘉義縣-FL021922": {
       "url": "https://law.cyhg.gov.tw/LawContent.aspx?id=FL021922",
       "format": "html",
-      "sha256": "876598c1939cef01d98180f297280fce58bf4c7f9e02a745842afc9ec3b8d8f6",
+      "sha256": "61781320a8f7d5aa7b8b2bffa8411699d639a8bfbea20815d6f2bee8af3114e9",
       "hashScope": "downloaded-html-file",
-      "observedAt": "2026-11-28T06:37:04+00:00"
+      "observedAt": "2026-12-16T02:55:52+00:00"
     },
     "嘉義縣-FL049966": {
       "url": "https://law.cyhg.gov.tw/LawContent.aspx?id=FL049966",
       "format": "html",
-      "sha256": "ff1d1f297d4c994b4a734bef19f38c6f0281acfe3f01eec0a1ad0bb5e683144e",
+      "sha256": "fb9ac53a1da5d711b071bfb9713b38186499e1e7fb9f79c4b98524b2b06ffebb",
       "hashScope": "downloaded-html-file",
-      "observedAt": "2026-11-28T06:37:04+00:00"
+      "observedAt": "2026-12-16T02:55:52+00:00"
     },
     "宜蘭縣-FL036358": {
       "url": "https://glrslaw.e-land.gov.tw/LawContent.aspx?id=FL036358",
       "format": "html",
-      "sha256": "bb2f51ec69abef2970656f7f11c3cc7d9710ffbcc01d4c9b45d236fe101b542d",
+      "sha256": "3e34da46a75cdf9f5329b53c8390e6f358067195771c0f6b998ee1e58d9997cb",
       "hashScope": "downloaded-html-file",
-      "observedAt": "2026-11-28T06:40:01+00:00"
+      "observedAt": "2026-12-16T02:55:52+00:00"
     },
     "宜蘭縣-GL000233": {
       "url": "https://glrslaw.e-land.gov.tw/LawContent.aspx?id=GL000233",
       "format": "html",
-      "sha256": "595d21647dac4c99095b7b91f5dc2d3e2aac361750184fe11b410eaf5ea2f6d2",
+      "sha256": "9b0f9eae72f9684fb9abbf16df6463293fc0107696f4db9c0736b203725753f5",
       "hashScope": "downloaded-html-file",
-      "observedAt": "2026-11-28T06:40:01+00:00"
+      "observedAt": "2026-12-16T02:55:52+00:00"
     },
     "宜蘭縣-GL000132": {
       "url": "https://glrslaw.e-land.gov.tw/LawContent.aspx?id=GL000132",
       "format": "html",
-      "sha256": "18c9767ed923ba67cdd29807cba256a5c2fc57671c87dd3741e3b79c4b21b9f0",
+      "sha256": "387d6c0c91e4e60e6bd479877bd23887955ff7efbc0677b736d7d4d2c77722df",
       "hashScope": "downloaded-html-file",
-      "observedAt": "2026-11-28T06:40:01+00:00"
+      "observedAt": "2026-12-16T02:55:52+00:00"
     },
     "宜蘭縣-GL000109": {
       "url": "https://glrslaw.e-land.gov.tw/LawContent.aspx?id=GL000109",
       "format": "html",
-      "sha256": "7cd584b435f4b15b1a5b16a25782d0b87ae2f085d89f99ab8acdcc04ca805904",
+      "sha256": "12c75c0fb9fe5be37cf9f9e4125d48cb7da4f50fbbe9fd9989c1f9efe455963e",
       "hashScope": "downloaded-html-file",
-      "observedAt": "2026-11-28T06:40:01+00:00"
+      "observedAt": "2026-12-16T02:55:52+00:00"
     },
     "宜蘭縣-FL051000": {
       "url": "https://glrslaw.e-land.gov.tw/LawContent.aspx?id=FL051000",
       "format": "html",
-      "sha256": "d42ae63572978d19de2bbabefe3f9c7572167d8110cf8fad1bf8c6e0187ab6bc",
+      "sha256": "256928f1e7aae6c80619c65ada36b61fe56976becedade0e69b07761f12038dd",
       "hashScope": "downloaded-html-file",
-      "observedAt": "2026-11-28T06:40:01+00:00"
+      "observedAt": "2026-12-16T02:55:52+00:00"
     },
     "宜蘭縣-FL023438": {
       "url": "https://glrslaw.e-land.gov.tw/LawContent.aspx?id=FL023438",
       "format": "html",
-      "sha256": "7aa8450d265ba6a6349c8996ef24d4055e9be5a87ce760e12de604ebc78df918",
+      "sha256": "e508c6878f7954988ec87981ceac947053f87290168a6ec93f63cb7d6b6ee557",
       "hashScope": "downloaded-html-file",
-      "observedAt": "2026-11-28T06:40:01+00:00"
+      "observedAt": "2026-12-16T02:55:52+00:00"
     },
     "宜蘭縣-GL000621": {
       "url": "https://glrslaw.e-land.gov.tw/LawContent.aspx?id=GL000621",
       "format": "html",
-      "sha256": "eaf665b01bf94ee0abaf9c8300d3f4c3c40b0c73b704d041dc1de7563b7c4e09",
+      "sha256": "17cbd5150a8580ea907717e8d20df9ceabed23e3e452b434098148688f6f24d6",
       "hashScope": "downloaded-html-file",
-      "observedAt": "2026-11-28T06:40:01+00:00"
+      "observedAt": "2026-12-16T02:55:52+00:00"
     },
     "宜蘭縣-GL000712": {
       "url": "https://glrslaw.e-land.gov.tw/LawContent.aspx?id=GL000712",
       "format": "html",
-      "sha256": "3f0533d588285f4973b8517a991dba3e766abf0390cb3f0076f8f82f8487f1dc",
+      "sha256": "881eb2097d2e01ba21d727bbf0bf1a691e213245cdded6cccff5b0f5ec079718",
       "hashScope": "downloaded-html-file",
-      "observedAt": "2026-11-28T06:40:01+00:00"
+      "observedAt": "2026-12-16T02:55:52+00:00"
     },
     "宜蘭縣-FL030367": {
       "url": "https://glrslaw.e-land.gov.tw/LawContent.aspx?id=FL030367",
       "format": "html",
-      "sha256": "74159fa0f222ff17cf1c613eb5dfd87672bcb95bc00763bf4cf619eb8e543d20",
+      "sha256": "2bf76bb71deaea62cf5b887baaed4abf5f1f038d98858ef1c6673ee5c0af0321",
       "hashScope": "downloaded-html-file",
-      "observedAt": "2026-11-28T06:40:01+00:00"
+      "observedAt": "2026-12-16T02:55:52+00:00"
     },
     "宜蘭縣-FL040021": {
       "url": "https://glrslaw.e-land.gov.tw/LawContent.aspx?id=FL040021",
       "format": "html",
-      "sha256": "c88463b81f3b7a578daf1282d2839fedd611b99fd69843229beecf879b2f7bfc",
+      "sha256": "27557a74e978dd35c7c9cb94545f945cecb5bcb6b7995ef1a39f2eef603389f1",
       "hashScope": "downloaded-html-file",
-      "observedAt": "2026-11-28T06:40:01+00:00"
+      "observedAt": "2026-12-16T02:55:52+00:00"
     },
     "宜蘭縣-FL023446": {
       "url": "https://glrslaw.e-land.gov.tw/LawContent.aspx?id=FL023446",
       "format": "html",
-      "sha256": "9b86c7ca0803b9e7bfd3cb0fc29f08cdfd04791cea7d3e8c01189d4d2eab7f3a",
+      "sha256": "bbfd3525813370656cb02fcad96b916c0eda4f48737598b01768a1294eecf30f",
       "hashScope": "downloaded-html-file",
-      "observedAt": "2026-11-28T06:40:01+00:00"
+      "observedAt": "2026-12-16T02:55:52+00:00"
     },
     "宜蘭縣-FL030366": {
       "url": "https://glrslaw.e-land.gov.tw/LawContent.aspx?id=FL030366",
       "format": "html",
-      "sha256": "8d4233d39515b78e55737258855f3729ebed5f5061190023f015cf7bc46d6a4b",
+      "sha256": "c7e8bc91249f50dedb0850dd45621eb1a496ef013577f23932a0e0ba4245f8c8",
       "hashScope": "downloaded-html-file",
-      "observedAt": "2026-11-28T06:40:01+00:00"
+      "observedAt": "2026-12-16T02:55:52+00:00"
     },
     "宜蘭縣-GL000492": {
       "url": "https://glrslaw.e-land.gov.tw/LawContent.aspx?id=GL000492",
       "format": "html",
-      "sha256": "b4bb01c34415fabd0b3573dd50acf5a44fe376fa32bc5b40185ef846b20d1b0b",
+      "sha256": "e0c83af288d505742bb2bbc36638dfef9374e2b21ca62c42ab4e396e21f27615",
       "hashScope": "downloaded-html-file",
-      "observedAt": "2026-11-28T06:40:01+00:00"
+      "observedAt": "2026-12-16T02:55:52+00:00"
     },
     "宜蘭縣-GL000532": {
       "url": "https://glrslaw.e-land.gov.tw/LawContent.aspx?id=GL000532",
       "format": "html",
-      "sha256": "d2dbdc1bfc3646f9f50440a014f54b8ea9bae3eaf241f510444914d2aac742d7",
+      "sha256": "6055f16b6ededc7d36b9a0123758e9b69b884e9feef67bf9206b88c0de15c768",
       "hashScope": "downloaded-html-file",
-      "observedAt": "2026-11-28T06:40:01+00:00"
+      "observedAt": "2026-12-16T02:55:52+00:00"
     },
     "宜蘭縣-FL030365": {
       "url": "https://glrslaw.e-land.gov.tw/LawContent.aspx?id=FL030365",
       "format": "html",
-      "sha256": "6cebd753cc064792f307428554972cd64c17ca547df3ea977cb29f70a5978a43",
+      "sha256": "371aa98144117fa2849239f9dc7a268a2499d749120b3c710eefab4642e3b024",
       "hashScope": "downloaded-html-file",
-      "observedAt": "2026-11-28T06:40:01+00:00"
+      "observedAt": "2026-12-16T02:55:52+00:00"
     },
     "宜蘭縣-GL000247": {
       "url": "https://glrslaw.e-land.gov.tw/LawContent.aspx?id=GL000247",
       "format": "html",
-      "sha256": "79ba418a166bd6869e852685f9c9782c3c32941ed78d2e4296b582d0b61ca920",
+      "sha256": "3de83813e9a4a0a7534c94413ba28a5e5d4025c6c539e06af6fbaba64ff6d7a6",
       "hashScope": "downloaded-html-file",
-      "observedAt": "2026-11-28T06:40:01+00:00"
+      "observedAt": "2026-12-16T02:55:52+00:00"
     },
     "宜蘭縣-GL000108": {
       "url": "https://glrslaw.e-land.gov.tw/LawContent.aspx?id=GL000108",
       "format": "html",
-      "sha256": "0081ceb0e3069a642c66004b15c899b6b7f7d6ae6c4b772893dd65499b8f5389",
+      "sha256": "2223721a4b6063dc6c241d7fc99f3647b51220b207b030e731844fdea13e0044",
       "hashScope": "downloaded-html-file",
-      "observedAt": "2026-11-28T06:40:01+00:00"
+      "observedAt": "2026-12-16T02:55:52+00:00"
     },
     "宜蘭縣-FL034154": {
       "url": "https://glrslaw.e-land.gov.tw/LawContent.aspx?id=FL034154",
       "format": "html",
-      "sha256": "6bf3341b476f4d4d9ed9482bf3f56fb5fc35188c9348a979854a0b43a7181d39",
+      "sha256": "6800938b3a68b8c2b0c057bef916b49df02eafd685adc9c7b3a5597c4c67b040",
       "hashScope": "downloaded-html-file",
-      "observedAt": "2026-11-28T06:40:01+00:00"
+      "observedAt": "2026-12-16T02:55:52+00:00"
     },
     "宜蘭縣-FL041248": {
       "url": "https://glrslaw.e-land.gov.tw/LawContent.aspx?id=FL041248",
       "format": "html",
-      "sha256": "93c47d66cd3340d67bf0ba034f48adeb84ce8adf66adc91ebf16177a1ef7af5c",
+      "sha256": "e4606c98f97fe1ec729c7ccb81e56e0761611060a7ed350f91d0c5e8e4977377",
       "hashScope": "downloaded-html-file",
-      "observedAt": "2026-11-28T06:40:01+00:00"
+      "observedAt": "2026-12-16T02:55:52+00:00"
     },
     "宜蘭縣-FL041247": {
       "url": "https://glrslaw.e-land.gov.tw/LawContent.aspx?id=FL041247",
       "format": "html",
-      "sha256": "05d5a24314c3bf23a591dcaad0db950a6548eb29708790df8e7d4bc072923669",
+      "sha256": "d4748f872d6cbb9af2a01ff38964fb2a46fb7f0b0493197a49038eb44e82b250",
       "hashScope": "downloaded-html-file",
-      "observedAt": "2026-11-28T06:40:01+00:00"
+      "observedAt": "2026-12-16T02:55:52+00:00"
     },
     "宜蘭縣-FL023541": {
       "url": "https://glrslaw.e-land.gov.tw/LawContent.aspx?id=FL023541",
       "format": "html",
-      "sha256": "1eef94638f29e82498d416b8e2bb0027e08a0955f0d03d0317e91aeb3c0f02f7",
+      "sha256": "70a18679ca9ad726c3268f86deab591fc4fb9660cd986ce18812c7fdbb3d20dd",
       "hashScope": "downloaded-html-file",
-      "observedAt": "2026-11-28T06:40:01+00:00"
+      "observedAt": "2026-12-16T02:55:52+00:00"
     },
     "宜蘭縣-FL023434": {
       "url": "https://glrslaw.e-land.gov.tw/LawContent.aspx?id=FL023434",
       "format": "html",
-      "sha256": "0330204cf383c8e8d36561b98715931835d1dbea08b65041bf12a1ff8cbbbe15",
+      "sha256": "bc8d09f9fae02fce165d2428c434720f1720bb819a30bbff8fe34c1c28395d4a",
       "hashScope": "downloaded-html-file",
-      "observedAt": "2026-11-28T06:40:01+00:00"
+      "observedAt": "2026-12-16T02:55:52+00:00"
     },
     "宜蘭縣-FL029898": {
       "url": "https://glrslaw.e-land.gov.tw/LawContent.aspx?id=FL029898",
       "format": "html",
-      "sha256": "f269754e35672403ef9c3dc17b4e2a0a8d811a392ada7b1e01c2459dcec217c3",
+      "sha256": "14a146e8026bf516e886140170f8cc1a23ae8737795d319d8ac545856a82b7ae",
       "hashScope": "downloaded-html-file",
-      "observedAt": "2026-11-28T06:40:01+00:00"
+      "observedAt": "2026-12-16T02:55:52+00:00"
     },
     "宜蘭縣-FL034156": {
       "url": "https://glrslaw.e-land.gov.tw/LawContent.aspx?id=FL034156",
       "format": "html",
-      "sha256": "7defa6e1e7b9ee2479f9829e2299b5c3dd27f99add50f20a9d085506b9a8fd67",
+      "sha256": "3a885712760e62cea153f51eaa8c016c5f763904807d15716c58bb8f5281a7a7",
       "hashScope": "downloaded-html-file",
-      "observedAt": "2026-11-28T06:40:01+00:00"
+      "observedAt": "2026-12-16T02:55:52+00:00"
     },
     "宜蘭縣-GL000782": {
       "url": "https://glrslaw.e-land.gov.tw/LawContent.aspx?id=GL000782",
       "format": "html",
-      "sha256": "00e0e561fbe8d44ce48c5ac5c28bc8f739ea00818766b8838e99c57aca8d3347",
+      "sha256": "b50b3a65e91482df51186770449cdeedfa755c57d6077e1b78dd1068cfb7aefe",
       "hashScope": "downloaded-html-file",
-      "observedAt": "2026-11-28T06:40:01+00:00"
+      "observedAt": "2026-12-16T02:55:52+00:00"
     },
     "宜蘭縣-GL000748": {
       "url": "https://glrslaw.e-land.gov.tw/LawContent.aspx?id=GL000748",
       "format": "html",
-      "sha256": "26a30454fde1934251eb1af66bfd619fbcc53fb3273171b54f554fea0229e4d3",
+      "sha256": "1ad09426a6b0b424f0ed8cd5ce3ca52d8b50943aba864a4fc88628fd15910748",
       "hashScope": "downloaded-html-file",
-      "observedAt": "2026-11-28T06:40:01+00:00"
+      "observedAt": "2026-12-16T02:55:52+00:00"
     },
     "宜蘭縣-FL046532": {
       "url": "https://glrslaw.e-land.gov.tw/LawContent.aspx?id=FL046532",
       "format": "html",
-      "sha256": "bac48c5eb5fdb43cba7bc57c3abc71617d9e391dac14cc55b414c00d3a99faaa",
+      "sha256": "fd2ea2d65f5eda07c6f5ead5de73be1f671b8ea95b08e67b2ff7eec2db9bbbdb",
       "hashScope": "downloaded-html-file",
-      "observedAt": "2026-11-28T06:40:01+00:00"
+      "observedAt": "2026-12-16T02:55:52+00:00"
     },
     "宜蘭縣-GL000744": {
       "url": "https://glrslaw.e-land.gov.tw/LawContent.aspx?id=GL000744",
       "format": "html",
-      "sha256": "538b81702f5537858da3726fcb72d47c7eb2b51ed49ee98cbb01d1e38f24dce7",
+      "sha256": "bd5bc2638d69c15d5ca423164e9f949157b99ad86b0992c1e0224fd54522fa93",
       "hashScope": "downloaded-html-file",
-      "observedAt": "2026-11-28T06:40:01+00:00"
+      "observedAt": "2026-12-16T02:55:52+00:00"
     },
     "宜蘭縣-GL000721": {
       "url": "https://glrslaw.e-land.gov.tw/LawContent.aspx?id=GL000721",
       "format": "html",
-      "sha256": "f2cfa0b0da1bb72d0025cf6ae8dcbeba5b71ec4238f608071d07bfc57fa9ec73",
+      "sha256": "d78537d607d6b3b04ffdbe13daf64e50ad41ebb213eac62ed7bfc70ae4d87f8f",
       "hashScope": "downloaded-html-file",
-      "observedAt": "2026-11-28T06:40:01+00:00"
+      "observedAt": "2026-12-16T02:55:52+00:00"
     },
     "宜蘭縣-GL000289": {
       "url": "https://glrslaw.e-land.gov.tw/LawContent.aspx?id=GL000289",
       "format": "html",
-      "sha256": "d4b12001d9d3f9bdaebc5b8f8f2eb069ed6bc093836ae57f96acb18ab278bb6a",
+      "sha256": "3ec9d6fa829f9adf193e2791d4c0b0a754418b99b53f38e36ea03c3156de530d",
       "hashScope": "downloaded-html-file",
-      "observedAt": "2026-11-28T06:40:01+00:00"
+      "observedAt": "2026-12-16T02:55:52+00:00"
     },
     "宜蘭縣-GL000341": {
       "url": "https://glrslaw.e-land.gov.tw/LawContent.aspx?id=GL000341",
       "format": "html",
-      "sha256": "145606b426714aad564c622ed782451703c3ab7958c2d6fdf5b9deec88b2b303",
+      "sha256": "b257395bd102c7b09d5b7d6c4cc8c16fd9e08977071f7a802005995a7ffd2483",
       "hashScope": "downloaded-html-file",
-      "observedAt": "2026-11-28T06:40:01+00:00"
+      "observedAt": "2026-12-16T02:55:52+00:00"
     },
     "宜蘭縣-GL000600": {
       "url": "https://glrslaw.e-land.gov.tw/LawContent.aspx?id=GL000600",
       "format": "html",
-      "sha256": "b3a5becc69f4fe5b8019b8c0ee2530f01a95d128a05e46505b6ff696b25a6236",
+      "sha256": "20051b676a73f732abc64d57b25906e881c08626cfcaab46660884d42bb03e66",
       "hashScope": "downloaded-html-file",
-      "observedAt": "2026-11-28T06:40:01+00:00"
+      "observedAt": "2026-12-16T02:55:52+00:00"
     },
     "宜蘭縣-GL000507": {
       "url": "https://glrslaw.e-land.gov.tw/LawContent.aspx?id=GL000507",
       "format": "html",
-      "sha256": "a8af1b3f0bca5a60c73eef4b1677db2a3ef1d71cb1bda7c290504bd4d1d72131",
+      "sha256": "9065e105634a92d66658d65ddc4ce70d6f52bb8920cddc41d57285a615dd3c99",
       "hashScope": "downloaded-html-file",
-      "observedAt": "2026-11-28T06:40:01+00:00"
+      "observedAt": "2026-12-16T02:55:52+00:00"
     },
     "宜蘭縣-GL000459": {
       "url": "https://glrslaw.e-land.gov.tw/LawContent.aspx?id=GL000459",
       "format": "html",
-      "sha256": "7d9c3666344309de79a7b2a2759a65995b6efbefddac2988556558237f027af7",
+      "sha256": "d93b2d87b040f943fcfed647c51743615d813c7ae72772a38cba5e4039d2759e",
       "hashScope": "downloaded-html-file",
-      "observedAt": "2026-11-28T06:40:01+00:00"
+      "observedAt": "2026-12-16T02:55:52+00:00"
     },
     "宜蘭縣-GL000346": {
       "url": "https://glrslaw.e-land.gov.tw/LawContent.aspx?id=GL000346",
       "format": "html",
-      "sha256": "a25dd93b36e2c00a5a665f9786a3a13ff55f0d8cea8cd445c51bfab8b319a3d0",
+      "sha256": "d40a17cde9ec5edd4ab3241a2131163aa0841fdbab0b0a19315b02f22e94303d",
       "hashScope": "downloaded-html-file",
-      "observedAt": "2026-11-28T06:40:01+00:00"
+      "observedAt": "2026-12-16T02:55:52+00:00"
     },
     "宜蘭縣-GL000319": {
       "url": "https://glrslaw.e-land.gov.tw/LawContent.aspx?id=GL000319",
       "format": "html",
-      "sha256": "9c6c558c4e0e4a92267405c80d177b5e34cea9cd2848e435201f661f0c83f919",
+      "sha256": "887492423f781490e6486b53df6f12edd35be3c94df32d06caa9bfd008a27746",
       "hashScope": "downloaded-html-file",
-      "observedAt": "2026-11-28T06:40:01+00:00"
+      "observedAt": "2026-12-16T02:55:52+00:00"
     },
     "宜蘭縣-GL000257": {
       "url": "https://glrslaw.e-land.gov.tw/LawContent.aspx?id=GL000257",
       "format": "html",
-      "sha256": "7c3941ad09184911bf871dbe69ffe1d961a0f6f5d3b8b839c7ea4621cd132a84",
+      "sha256": "039e21d034bf91153cf5d9cee20d83b5bf32c032f4c413a88b9db7dd1af0fc83",
       "hashScope": "downloaded-html-file",
-      "observedAt": "2026-11-28T06:40:01+00:00"
+      "observedAt": "2026-12-16T02:55:52+00:00"
     },
     "宜蘭縣-FL034344": {
       "url": "https://glrslaw.e-land.gov.tw/LawContent.aspx?id=FL034344",
       "format": "html",
-      "sha256": "bd29fc22a0973093f272f89c45518a6988152a118ea86b90db76d6603d78634c",
+      "sha256": "4f6c49d324632e4e3398a24da82fd525f6d4b79f943e5fdae2f7a45bebc211c2",
       "hashScope": "downloaded-html-file",
-      "observedAt": "2026-11-28T06:40:01+00:00"
+      "observedAt": "2026-12-16T02:55:52+00:00"
     },
     "宜蘭縣-FL034347": {
       "url": "https://glrslaw.e-land.gov.tw/LawContent.aspx?id=FL034347",
       "format": "html",
-      "sha256": "ba78780edb98d9a5a58cb3cacf035b77a7b1597ee20c7ab4e9ee13f8f887b30c",
+      "sha256": "82217ad685129e36f085ee9b6a0e52d4f7938367beb9809accaf9d8a1b8f2c0b",
       "hashScope": "downloaded-html-file",
-      "observedAt": "2026-11-28T06:40:01+00:00"
+      "observedAt": "2026-12-16T02:55:52+00:00"
     },
     "宜蘭縣-FL034340": {
       "url": "https://glrslaw.e-land.gov.tw/LawContent.aspx?id=FL034340",
       "format": "html",
-      "sha256": "30ddf93c10466737b19e1cdeb41b377c308d2845f8959727d0534a1a55bd1522",
+      "sha256": "56bd7e7b9e512f0a87a51bc03531676096a08efeba876db782b64746ada6b388",
       "hashScope": "downloaded-html-file",
-      "observedAt": "2026-11-28T06:40:01+00:00"
+      "observedAt": "2026-12-16T02:55:52+00:00"
     },
     "宜蘭縣-GL000094": {
       "url": "https://glrslaw.e-land.gov.tw/LawContent.aspx?id=GL000094",
       "format": "html",
-      "sha256": "280d6d302ccad761ec5cfba853758d33b152085ac163037a2bcf768c5f10bc68",
+      "sha256": "7882050a90a2ccf72d59920ffff67bf423c8de3cf4bad9f9b03899c2e0823761",
       "hashScope": "downloaded-html-file",
-      "observedAt": "2026-11-28T06:40:01+00:00"
+      "observedAt": "2026-12-16T02:55:52+00:00"
     },
     "宜蘭縣-FL034343": {
       "url": "https://glrslaw.e-land.gov.tw/LawContent.aspx?id=FL034343",
       "format": "html",
-      "sha256": "2cd98d4d86489bb05a0c60c03dbe253461d8a16b17116fb48634a408afef15c0",
+      "sha256": "d023c2110d208b84d6fb586ea5b12565c6f963b08264ed1e89358c33e1b3464c",
       "hashScope": "downloaded-html-file",
-      "observedAt": "2026-11-28T06:40:01+00:00"
+      "observedAt": "2026-12-16T02:55:52+00:00"
     },
     "宜蘭縣-FL034336": {
       "url": "https://glrslaw.e-land.gov.tw/LawContent.aspx?id=FL034336",
       "format": "html",
-      "sha256": "210e3aaf6b35fc107ad707585f44886ea158f6d8b628cb100f3657b302c8f3ee",
+      "sha256": "a1fe5f16d6f7205c8834c92ed76b1de0d091bc1cc2e9855f72e344e02839bbb4",
       "hashScope": "downloaded-html-file",
-      "observedAt": "2026-11-28T06:40:01+00:00"
+      "observedAt": "2026-12-16T02:55:52+00:00"
     },
     "宜蘭縣-GL000665": {
       "url": "https://glrslaw.e-land.gov.tw/LawContent.aspx?id=GL000665",
       "format": "html",
-      "sha256": "4418a5e66491b6212dfce70e0ae4ab59525a78fea17c34e13b2c24ff33b6dfa2",
+      "sha256": "b9303c42ec62f717e1f8230885ff9cb4b028ebdd912071cbd986cf2306b2af5d",
       "hashScope": "downloaded-html-file",
-      "observedAt": "2026-11-28T06:40:01+00:00"
+      "observedAt": "2026-12-16T02:55:52+00:00"
     },
     "宜蘭縣-GL000786": {
       "url": "https://glrslaw.e-land.gov.tw/LawContent.aspx?id=GL000786",
       "format": "html",
-      "sha256": "86845f803d1ecfa0ac2d69573e7f328091fbd444e6262ec91984e32221a01bbf",
+      "sha256": "b193425cb8f837f292462c937ec033101f2646fe8d9e4158557cb06414ff2d50",
       "hashScope": "downloaded-html-file",
-      "observedAt": "2026-11-28T06:40:01+00:00"
+      "observedAt": "2026-12-16T02:55:52+00:00"
     },
     "宜蘭縣-FL042321": {
       "url": "https://glrslaw.e-land.gov.tw/LawContent.aspx?id=FL042321",
       "format": "html",
-      "sha256": "dad4ec22da459ff4b05a7e0720a238dbfb73d75b855cd9ce2575036883fa478e",
+      "sha256": "85d323c963847686f0360e018990ebfbcc06fec2e23f661ace0d412f50fa11eb",
       "hashScope": "downloaded-html-file",
-      "observedAt": "2026-11-28T06:40:01+00:00"
+      "observedAt": "2026-12-16T02:55:52+00:00"
     },
     "宜蘭縣-GL000735": {
       "url": "https://glrslaw.e-land.gov.tw/LawContent.aspx?id=GL000735",
       "format": "html",
-      "sha256": "34d12b76b31d6863b6a78525ee224bd2ca6d21e03eb8d6a753c1ab826bdafca0",
+      "sha256": "7f294e33f46887b7b0355d1dfd12f4708b5f6197b0b423ae85dad20661588e37",
       "hashScope": "downloaded-html-file",
-      "observedAt": "2026-11-28T06:40:01+00:00"
+      "observedAt": "2026-12-16T02:55:52+00:00"
     },
     "宜蘭縣-GL000713": {
       "url": "https://glrslaw.e-land.gov.tw/LawContent.aspx?id=GL000713",
       "format": "html",
-      "sha256": "2b6e79e7630976c6cf7e70eb6c046e2d5715ec387b0d556d056fe186a6843c45",
+      "sha256": "a970adaecc7dd50b41e9c75f9683a774b059d357c95589388ac89436f88a580f",
       "hashScope": "downloaded-html-file",
-      "observedAt": "2026-11-28T06:40:01+00:00"
+      "observedAt": "2026-12-16T02:55:52+00:00"
     },
     "宜蘭縣-GL000571": {
       "url": "https://glrslaw.e-land.gov.tw/LawContent.aspx?id=GL000571",
       "format": "html",
-      "sha256": "697da247b590f962530bc22dae6b5944c9bc8c6b8dc875c55d3673a10ab0ef3f",
+      "sha256": "bb3df48e5fdcad6ca39d2c2be3c41da11b39679ed30521faba19af64a8f1b53c",
       "hashScope": "downloaded-html-file",
-      "observedAt": "2026-11-28T06:40:01+00:00"
+      "observedAt": "2026-12-16T02:55:52+00:00"
     },
     "宜蘭縣-GL000618": {
       "url": "https://glrslaw.e-land.gov.tw/LawContent.aspx?id=GL000618",
       "format": "html",
-      "sha256": "b90b2822aa3685bb1ae794d33cccf1cf339cfb6fd294bdd0854ae531530f2602",
+      "sha256": "48baa31c4263be0d3f44b0297dc6e46be889b355b3c33842c60d4f1849859a80",
       "hashScope": "downloaded-html-file",
-      "observedAt": "2026-11-28T06:40:01+00:00"
+      "observedAt": "2026-12-16T02:55:52+00:00"
     },
     "宜蘭縣-GL000416": {
       "url": "https://glrslaw.e-land.gov.tw/LawContent.aspx?id=GL000416",
       "format": "html",
-      "sha256": "06c3723cf4234d95498ee161cc552dcf96fef89785fcc9859b1f6855d69a9dd2",
+      "sha256": "9cd9d8a1d58c34ad3d8358e19ad7c063e9dbf9d870e311b01f31f83874323056",
       "hashScope": "downloaded-html-file",
-      "observedAt": "2026-11-28T06:40:01+00:00"
+      "observedAt": "2026-12-16T02:55:52+00:00"
     },
     "宜蘭縣-GL000594": {
       "url": "https://glrslaw.e-land.gov.tw/LawContent.aspx?id=GL000594",
       "format": "html",
-      "sha256": "310a25e17635de9fcc09a68cc0a456f2723a88bd4e72fde265ae917b97342a35",
+      "sha256": "94f341e151150c5b2c449f8abfdff89e1f9555603ff97d839cbf52ee4e656c0c",
       "hashScope": "downloaded-html-file",
-      "observedAt": "2026-11-28T06:40:01+00:00"
+      "observedAt": "2026-12-16T02:55:52+00:00"
     },
     "宜蘭縣-GL000581": {
       "url": "https://glrslaw.e-land.gov.tw/LawContent.aspx?id=GL000581",
       "format": "html",
-      "sha256": "ebe3c51c023095450223c3ed4222a2d3da12971abc76673174fc0cca025ea3bb",
+      "sha256": "99785e188cba617e26a8105158f3fb56cd711fe2629785f0d01b64bf8c6fc7ec",
       "hashScope": "downloaded-html-file",
-      "observedAt": "2026-11-28T06:40:01+00:00"
+      "observedAt": "2026-12-16T02:55:52+00:00"
     },
     "宜蘭縣-GL000157": {
       "url": "https://glrslaw.e-land.gov.tw/LawContent.aspx?id=GL000157",
       "format": "html",
-      "sha256": "2be4984ea1618df7efcfa00b89f55f862d37208b9f1ff3b29df84dcbe38767d3",
+      "sha256": "4fdd06d885e951f4e703a2fb46bb5cd03aa353514cd2b7586ead808bfddd56fc",
       "hashScope": "downloaded-html-file",
-      "observedAt": "2026-11-28T06:40:01+00:00"
+      "observedAt": "2026-12-16T02:55:52+00:00"
     },
     "宜蘭縣-GL000493": {
       "url": "https://glrslaw.e-land.gov.tw/LawContent.aspx?id=GL000493",
       "format": "html",
-      "sha256": "89b96100ad5951e4caf088dfc40f41bf0021571f70daf8c33c2214a61c046a55",
+      "sha256": "67481aa53fc75ba05df2c05e84d902181ac6f536bcd657c54994515e84bb8ff9",
       "hashScope": "downloaded-html-file",
-      "observedAt": "2026-11-28T06:40:01+00:00"
+      "observedAt": "2026-12-16T02:55:52+00:00"
     },
     "宜蘭縣-GL000230": {
       "url": "https://glrslaw.e-land.gov.tw/LawContent.aspx?id=GL000230",
       "format": "html",
-      "sha256": "be415a20aa0129c15901e95477ecda9bd93ac4286c31d349f79d15783da5226c",
+      "sha256": "733fbeaaffc0aff66a556d4c08f8645ca5f9daeb235b64be9cf6afd309a99626",
       "hashScope": "downloaded-html-file",
-      "observedAt": "2026-11-28T06:40:01+00:00"
+      "observedAt": "2026-12-16T02:55:52+00:00"
     },
     "宜蘭縣-GL000405": {
       "url": "https://glrslaw.e-land.gov.tw/LawContent.aspx?id=GL000405",
       "format": "html",
-      "sha256": "7e8d51d846fb8c3925bd601b3e62fe677f68a21a8ee91b9546b5996c0b5d9511",
+      "sha256": "f3195062288aff0cce8f7bbae8cb37ba137b82a0faa6bdddd1c911e33c2ecb55",
       "hashScope": "downloaded-html-file",
-      "observedAt": "2026-11-28T06:40:01+00:00"
+      "observedAt": "2026-12-16T02:55:52+00:00"
     },
     "宜蘭縣-FL040798": {
       "url": "https://glrslaw.e-land.gov.tw/LawContent.aspx?id=FL040798",
       "format": "html",
-      "sha256": "a8f59976b4c7add945a8395258a1830c45166ee9e7fa34a4154ec2e761dd0360",
+      "sha256": "77ef5e1cb511412a0aff562a645fc1850376632df3051d44334554ff94ade428",
       "hashScope": "downloaded-html-file",
-      "observedAt": "2026-11-28T06:40:01+00:00"
+      "observedAt": "2026-12-16T02:55:52+00:00"
     },
     "宜蘭縣-FL034349": {
       "url": "https://glrslaw.e-land.gov.tw/LawContent.aspx?id=FL034349",
       "format": "html",
-      "sha256": "6e6a70c18d3973e1b6f10122e1dc68a1b9897d430b1196a25b0c95a532976876",
+      "sha256": "332669fa2dffda462f033746ca61b48d07caaec13597c939648ef1c0ae4938a9",
       "hashScope": "downloaded-html-file",
-      "observedAt": "2026-11-28T06:40:01+00:00"
+      "observedAt": "2026-12-16T02:55:52+00:00"
     },
     "宜蘭縣-FL023838": {
       "url": "https://glrslaw.e-land.gov.tw/LawContent.aspx?id=FL023838",
       "format": "html",
-      "sha256": "c4d4ce72e59b76a10b3bbd481c5eb9114919d384eac942040f962ebb7b2a31ef",
+      "sha256": "69343da1a9fe1930fb190496b7ceb89f7146508d6bf10a7b466bca427a538ba0",
       "hashScope": "downloaded-html-file",
-      "observedAt": "2026-11-28T06:40:01+00:00"
+      "observedAt": "2026-12-16T02:55:52+00:00"
     },
     "宜蘭縣-FL034803": {
       "url": "https://glrslaw.e-land.gov.tw/LawContent.aspx?id=FL034803",
@@ -4770,30 +4762,30 @@
     "宜蘭縣-GL000540": {
       "url": "https://glrslaw.e-land.gov.tw/LawContent.aspx?id=GL000540",
       "format": "html",
-      "sha256": "8d7e691b7695dfe1ef01706e0cbb33491a79616297428065cdea0c3307b37b1d",
+      "sha256": "356bbfd8905be2c43884affe3f0ba54ceb9064c710a08c3a8ca1af50acd001d0",
       "hashScope": "downloaded-html-file",
-      "observedAt": "2026-11-28T06:40:01+00:00"
+      "observedAt": "2026-12-16T02:55:52+00:00"
     },
     "宜蘭縣-GL000441": {
       "url": "https://glrslaw.e-land.gov.tw/LawContent.aspx?id=GL000441",
       "format": "html",
-      "sha256": "71d67922aa6935fcb2d3e449a6d0926764b9d3861663e218e287239b70e68e9b",
+      "sha256": "6f1554ed2e13fb3e8f6648462f4ddf2d327cfb864afb0a8827e2291c97f72ea6",
       "hashScope": "downloaded-html-file",
-      "observedAt": "2026-11-28T06:40:01+00:00"
+      "observedAt": "2026-12-16T02:55:52+00:00"
     },
     "宜蘭縣-GL000364": {
       "url": "https://glrslaw.e-land.gov.tw/LawContent.aspx?id=GL000364",
       "format": "html",
-      "sha256": "89c553ecca2ac022312d6b48090f1ac97fbeb89d592547ec06fbae97ac0750ba",
+      "sha256": "9a80b3f047f24684d061bd7079004a75398a338f307c6d3c4b07e48de24cb559",
       "hashScope": "downloaded-html-file",
-      "observedAt": "2026-11-28T06:40:01+00:00"
+      "observedAt": "2026-12-16T02:55:52+00:00"
     },
     "宜蘭縣-FL051520": {
       "url": "https://glrslaw.e-land.gov.tw/LawContent.aspx?id=FL051520",
       "format": "html",
-      "sha256": "f5ff688448d131a22a2335932d39a8381766d32607d75074ab943d6ba8963fa3",
+      "sha256": "83b8a973173f66948c96324d9e1db874fa6eec229f32c2c97fe7c92d4f6e0701",
       "hashScope": "downloaded-html-file",
-      "observedAt": "2026-11-28T06:40:01+00:00"
+      "observedAt": "2026-12-16T02:55:52+00:00"
     },
     "宜蘭縣-GL000386": {
       "url": "https://glrslaw.e-land.gov.tw/LawContent.aspx?id=GL000386",
@@ -4812,443 +4804,443 @@
     "花蓮縣-GL000500": {
       "url": "https://glrs.hl.gov.tw/glrsout/LawContent.aspx?id=GL000500",
       "format": "html",
-      "sha256": "19e944d21542aa50fa1343fb78f2b7d300d32ae2e580d0cb7cffa5ffca74989f",
+      "sha256": "6c01f836dc48fdfc76bc8891feec80482e7b4e10a4f51b8d2c3c437d6bcb4c7d",
       "hashScope": "downloaded-html-file",
-      "observedAt": "2026-11-28T06:37:04+00:00"
+      "observedAt": "2026-12-16T02:55:52+00:00"
     },
     "花蓮縣-FL049563": {
       "url": "https://glrs.hl.gov.tw/glrsout/LawContent.aspx?id=FL049563",
       "format": "html",
-      "sha256": "69b9ac9dc8b10b4e13d7fc3531a3d6267ff1b22c9eb981be17461a256feb7a5f",
+      "sha256": "ecbe7b1cc6470c7efba0b14a2c3e706036e7bf85bdcfe326f9d2ec0dc64e296c",
       "hashScope": "downloaded-html-file",
-      "observedAt": "2026-11-28T06:37:04+00:00"
+      "observedAt": "2026-12-16T02:55:52+00:00"
     },
     "花蓮縣-FL044134": {
       "url": "https://glrs.hl.gov.tw/glrsout/LawContent.aspx?id=FL044134",
       "format": "html",
-      "sha256": "82974a4088084f0905aa8c28f03a0c33e4861660e896ca762f6c22d173540406",
+      "sha256": "b3e01598aa45c5289ba33fff81a5f6da4a9a038421f162c0804545b45c37c95b",
       "hashScope": "downloaded-html-file",
-      "observedAt": "2026-11-28T06:37:04+00:00"
+      "observedAt": "2026-12-16T02:55:52+00:00"
     },
     "花蓮縣-GL000716": {
       "url": "https://glrs.hl.gov.tw/glrsout/LawContent.aspx?id=GL000716",
       "format": "html",
-      "sha256": "f372d40f60742fdc5d48a5c25e41e9133a54e770fb9dd592041e9c3e2942cf03",
+      "sha256": "1f9e41180101bafbcda53d0799b03df1a9ff71f23162eea29d5130ef483aa84f",
       "hashScope": "downloaded-html-file",
-      "observedAt": "2026-11-28T06:37:04+00:00"
+      "observedAt": "2026-12-16T02:55:52+00:00"
     },
     "花蓮縣-GL001568": {
       "url": "https://glrs.hl.gov.tw/glrsout/LawContent.aspx?id=GL001568",
       "format": "html",
-      "sha256": "6b92723293ad47a6713f13da247c4ebfae95953477f9be95c750fc478b967e76",
+      "sha256": "da025fdd974b21612fddbe8347603d55a137fdb889ef9a6b97b20a95de94b85e",
       "hashScope": "downloaded-html-file",
-      "observedAt": "2026-11-28T06:37:04+00:00"
+      "observedAt": "2026-12-16T02:55:52+00:00"
     },
     "花蓮縣-GL001429": {
       "url": "https://glrs.hl.gov.tw/glrsout/LawContent.aspx?id=GL001429",
       "format": "html",
-      "sha256": "636c09ba3bb81b3ee8ebd647ca8f1eaf3f77c5478408eeff1ee7d90461d49aec",
+      "sha256": "4dc3d318f51d23863603fa5b07dd486d0e84f5480ca4eeb1d1cf470907fb2cb0",
       "hashScope": "downloaded-html-file",
-      "observedAt": "2026-11-28T06:37:04+00:00"
+      "observedAt": "2026-12-16T02:55:52+00:00"
     },
     "花蓮縣-GL001397": {
       "url": "https://glrs.hl.gov.tw/glrsout/LawContent.aspx?id=GL001397",
       "format": "html",
-      "sha256": "f85fc106e787b6d9fd3b92dd5a4052c206ad6048af0840bfd3709fbab4da26aa",
+      "sha256": "e5c909bd66fc3c20382effbb33b04cd418f1218d6aaa019aa6d57fdcb2b188d3",
       "hashScope": "downloaded-html-file",
-      "observedAt": "2026-11-28T06:37:04+00:00"
+      "observedAt": "2026-12-16T02:55:52+00:00"
     },
     "花蓮縣-GL001396": {
       "url": "https://glrs.hl.gov.tw/glrsout/LawContent.aspx?id=GL001396",
       "format": "html",
-      "sha256": "7c48e7c8410437fb06ceca94b49d174854e43a642d68feb041a563dd60057dba",
+      "sha256": "e049c3749a55318a90ef80860ab665ec61c847351fda9f06233ee021881eabe4",
       "hashScope": "downloaded-html-file",
-      "observedAt": "2026-11-28T06:37:04+00:00"
+      "observedAt": "2026-12-16T02:55:52+00:00"
     },
     "花蓮縣-FL024182": {
       "url": "https://glrs.hl.gov.tw/glrsout/LawContent.aspx?id=FL024182",
       "format": "html",
-      "sha256": "1351e6459b6f1117dd6575341e6c93f3491a9c09fbc46b36a62831b075560b98",
+      "sha256": "4177eb7f4b9f4cf7fa63052a8cdf4c83e4c6a70b3a67a7f5de4e59f626449604",
       "hashScope": "downloaded-html-file",
-      "observedAt": "2026-11-28T06:37:04+00:00"
+      "observedAt": "2026-12-16T02:55:52+00:00"
     },
     "花蓮縣-GL000930": {
       "url": "https://glrs.hl.gov.tw/glrsout/LawContent.aspx?id=GL000930",
       "format": "html",
-      "sha256": "3ac8d0b0f54561babb535566ea52e5c68cfcc39f6d6d069ab41225a5bee48155",
+      "sha256": "f3c947de548d24defeac8e16da980b8b0494417aa78dba01ec291edba9cf486a",
       "hashScope": "downloaded-html-file",
-      "observedAt": "2026-09-29T00:34:45+00:00"
+      "observedAt": "2026-12-16T02:55:52+00:00"
     },
     "花蓮縣-GL000821": {
       "url": "https://glrs.hl.gov.tw/glrsout/LawContent.aspx?id=GL000821",
       "format": "html",
-      "sha256": "e95aee74727fe7f723af645a8c5436c664d2ddb06d30a3bbca71f2526c9a767b",
+      "sha256": "d18fa5d8d900b3aa534e5b810150702a64dc36dc862291ef105bdee28fdee2ad",
       "hashScope": "downloaded-html-file",
-      "observedAt": "2026-11-28T06:37:04+00:00"
+      "observedAt": "2026-12-16T02:55:52+00:00"
     },
     "花蓮縣-FL026634": {
       "url": "https://glrs.hl.gov.tw/glrsout/LawContent.aspx?id=FL026634",
       "format": "html",
-      "sha256": "d2be2fba7fdddb19b62ddd2627a555e99c9d01486edf590fcb3bfaab0bfab89c",
+      "sha256": "f6a3fee892f92cd1530a0af1ab9a79fa7cdfa7244cffd820aa4750f6f693ad03",
       "hashScope": "downloaded-html-file",
-      "observedAt": "2026-11-28T06:37:04+00:00"
+      "observedAt": "2026-12-16T02:55:52+00:00"
     },
     "花蓮縣-GL000512": {
       "url": "https://glrs.hl.gov.tw/glrsout/LawContent.aspx?id=GL000512",
       "format": "html",
-      "sha256": "118e757d2629d85619306105bd185d7308a0231da4d6d81f3656c340bedd85c4",
+      "sha256": "8790a19529aa51f8964401a410dd0476dbe9c73d0bf780e5fcf4d491376ea5f8",
       "hashScope": "downloaded-html-file",
-      "observedAt": "2026-11-28T06:37:04+00:00"
+      "observedAt": "2026-12-16T02:55:52+00:00"
     },
     "花蓮縣-GL000198": {
       "url": "https://glrs.hl.gov.tw/glrsout/LawContent.aspx?id=GL000198",
       "format": "html",
-      "sha256": "de8c3341eaa88a08b28791b3e90ce478690f68c0483de46cd19cb2b967c97978",
+      "sha256": "cc25692f7019a5e9bce6793e40c0840207b463ef68b7c90cb352ed0e24a60fd9",
       "hashScope": "downloaded-html-file",
-      "observedAt": "2026-11-28T06:37:04+00:00"
+      "observedAt": "2026-12-16T02:55:52+00:00"
     },
     "花蓮縣-FL053692": {
       "url": "https://glrs.hl.gov.tw/glrsout/LawContent.aspx?id=FL053692",
       "format": "html",
-      "sha256": "e0bdc31ca4eb75e9b8efadf0ce8f9724610431fe0d9c9c9a6bdcc1796c095e8c",
+      "sha256": "334fc61a35d8bce094c0e55e07775f80ba4eda5ddb69a16c2b3587037ca4e262",
       "hashScope": "downloaded-html-file",
-      "observedAt": "2026-11-28T06:37:04+00:00"
+      "observedAt": "2026-12-16T02:55:52+00:00"
     },
     "花蓮縣-FL035113": {
       "url": "https://glrs.hl.gov.tw/glrsout/LawContent.aspx?id=FL035113",
       "format": "html",
-      "sha256": "f2c0fd0bbdd784643d470fb715ad0ad29f1faa2f346c184a1ad21fc63cef9736",
+      "sha256": "49694e9180ef12fd701f4fa3398af8bd704fd8c2b885b75b745af6a64f189460",
       "hashScope": "downloaded-html-file",
-      "observedAt": "2026-11-28T06:37:04+00:00"
+      "observedAt": "2026-12-16T02:55:52+00:00"
     },
     "花蓮縣-FL043070": {
       "url": "https://glrs.hl.gov.tw/glrsout/LawContent.aspx?id=FL043070",
       "format": "html",
-      "sha256": "49e1575f0bd83f0ff46cfa272b61963b25451149583bf718469e6f5edca8e8a6",
+      "sha256": "3121655c8d84205570291a79e659b92d335bbb5ac71b20f0ed4564a6820df6e4",
       "hashScope": "downloaded-html-file",
-      "observedAt": "2026-11-28T06:37:04+00:00"
+      "observedAt": "2026-12-16T02:55:52+00:00"
     },
     "花蓮縣-GL000021": {
       "url": "https://glrs.hl.gov.tw/glrsout/LawContent.aspx?id=GL000021",
       "format": "html",
-      "sha256": "f373574902be754764ccb002e9d8682f4f56b9b2e4fa0f8dee193679997ec2a2",
+      "sha256": "1a95b2afbd00ffaf9fcc34e8da888b9ef18b22243a0720fe5a92d2246fb054cf",
       "hashScope": "downloaded-html-file",
-      "observedAt": "2026-11-28T06:37:04+00:00"
+      "observedAt": "2026-12-16T02:55:52+00:00"
     },
     "花蓮縣-FL026606": {
       "url": "https://glrs.hl.gov.tw/glrsout/LawContent.aspx?id=FL026606",
       "format": "html",
-      "sha256": "f8e9f9bb44a47ea17654d676fcd9f7fb0b6c1af6d45bf0abe92c5f32258d4112",
+      "sha256": "b6637ddcc9c60c8be568deddc90700a932c4283f8bec63271e9b20a512cdd815",
       "hashScope": "downloaded-html-file",
-      "observedAt": "2026-11-28T06:37:04+00:00"
+      "observedAt": "2026-12-16T02:55:52+00:00"
     },
     "花蓮縣-FL035114": {
       "url": "https://glrs.hl.gov.tw/glrsout/LawContent.aspx?id=FL035114",
       "format": "html",
-      "sha256": "0654601f6d9b114f2b1d5204ffdd5d7aeddc9a6e0c225203df2bc68c0e5539f0",
+      "sha256": "50b09e21a52e9d35921b680a41e0fa104baf5074df991575019d4a8a116af08c",
       "hashScope": "downloaded-html-file",
-      "observedAt": "2026-11-28T06:37:04+00:00"
+      "observedAt": "2026-12-16T02:55:52+00:00"
     },
     "花蓮縣-GL000904": {
       "url": "https://glrs.hl.gov.tw/glrsout/LawContent.aspx?id=GL000904",
       "format": "html",
-      "sha256": "2331a2c07dbd9ad00e592b00f18ecbbd6d02ecb6a9979a231a0e439409faad0f",
+      "sha256": "3c4ac517ab42d061837185f767322dafb80503bac2c719d39eb1264a89c351a0",
       "hashScope": "downloaded-html-file",
-      "observedAt": "2026-11-28T06:37:04+00:00"
+      "observedAt": "2026-12-16T02:55:52+00:00"
     },
     "花蓮縣-GL000026": {
       "url": "https://glrs.hl.gov.tw/glrsout/LawContent.aspx?id=GL000026",
       "format": "html",
-      "sha256": "1463e83ae8e1485333f8405eb96c4631627715117d8e1b79ff80242ce4ea1576",
+      "sha256": "d7f67f8de4c9baa1bfe254e6f9a1edd813aaf3447e957c0aee3de7b1fe49c2cd",
       "hashScope": "downloaded-html-file",
-      "observedAt": "2026-11-28T06:37:04+00:00"
+      "observedAt": "2026-12-16T02:55:52+00:00"
     },
     "花蓮縣-GL001238": {
       "url": "https://glrs.hl.gov.tw/glrsout/LawContent.aspx?id=GL001238",
       "format": "html",
-      "sha256": "499471f0cda42db8d180c499df63dee96e13627e2336ea389bdc8a9054a1486d",
+      "sha256": "c74c54c834899704971aea9fa87b4de5c3a86ef6ea3a6abfc4329912de380ef9",
       "hashScope": "downloaded-html-file",
-      "observedAt": "2026-11-28T06:37:04+00:00"
+      "observedAt": "2026-12-16T02:55:52+00:00"
     },
     "花蓮縣-GL001206": {
       "url": "https://glrs.hl.gov.tw/glrsout/LawContent.aspx?id=GL001206",
       "format": "html",
-      "sha256": "ae586689480770e41af9d55cb09a97ab9068f05db4717f4e733adb745be5e420",
+      "sha256": "ba1562eec816e9e0cbc5917bbab8abc8e7d4e3155717cdc96e91a4285720503c",
       "hashScope": "downloaded-html-file",
-      "observedAt": "2026-11-28T06:37:04+00:00"
+      "observedAt": "2026-12-16T02:55:52+00:00"
     },
     "花蓮縣-GL000404": {
       "url": "https://glrs.hl.gov.tw/glrsout/LawContent.aspx?id=GL000404",
       "format": "html",
-      "sha256": "bc85f8269a2d9fe4d71e5b8d809ace134e71fc5c14a95fca56372d4599f09d83",
+      "sha256": "b74a39168b836579374c4e48b85f7ac56f321a0f2b8e457e6d75d89b544cf19c",
       "hashScope": "downloaded-html-file",
-      "observedAt": "2026-11-28T06:37:04+00:00"
+      "observedAt": "2026-12-16T02:55:52+00:00"
     },
     "花蓮縣-GL000185": {
       "url": "https://glrs.hl.gov.tw/glrsout/LawContent.aspx?id=GL000185",
       "format": "html",
-      "sha256": "c77163961834b56fc3aeb3e35e4fd92273b312f817721a7ccdea3d086bd2b442",
+      "sha256": "9447e15bd8932da79b5b0b8091ad9d5dc9160ceadc9338dfdb424f482747e19c",
       "hashScope": "downloaded-html-file",
-      "observedAt": "2026-11-28T06:37:04+00:00"
+      "observedAt": "2026-12-16T02:55:52+00:00"
     },
     "花蓮縣-GL000876": {
       "url": "https://glrs.hl.gov.tw/glrsout/LawContent.aspx?id=GL000876",
       "format": "html",
-      "sha256": "36daf73470fb689d6c45d455b6e9bafb18d45bc21f3a83fae7e51c555d99a076",
+      "sha256": "ef4426d1fd0821445e19ec32343e21a508022031095d90b09f6bb7f907091f65",
       "hashScope": "downloaded-html-file",
-      "observedAt": "2026-11-28T06:37:04+00:00"
+      "observedAt": "2026-12-16T02:55:52+00:00"
     },
     "花蓮縣-GL000737": {
       "url": "https://glrs.hl.gov.tw/glrsout/LawContent.aspx?id=GL000737",
       "format": "html",
-      "sha256": "1da909e87a4d9620cdcf72e059b82eef0f6ea89347d7b3eae8c8914ec2da242d",
+      "sha256": "b2b4445d82f06737a9604e4e5af5b53f4d4d7ac3239dac69fd847c3907ddfa64",
       "hashScope": "downloaded-html-file",
-      "observedAt": "2026-11-28T06:37:04+00:00"
+      "observedAt": "2026-12-16T02:55:52+00:00"
     },
     "花蓮縣-GL000637": {
       "url": "https://glrs.hl.gov.tw/glrsout/LawContent.aspx?id=GL000637",
       "format": "html",
-      "sha256": "638564eeebb598a7635b5516234ca1103c556986f56b943fbb32fb8188ca17d5",
+      "sha256": "46eed4e62446525c6f8090d7c932c9cb79725ff41b52e9a36595c5fd5f30a368",
       "hashScope": "downloaded-html-file",
-      "observedAt": "2026-11-28T06:37:04+00:00"
+      "observedAt": "2026-12-16T02:55:52+00:00"
     },
     "花蓮縣-GL000501": {
       "url": "https://glrs.hl.gov.tw/glrsout/LawContent.aspx?id=GL000501",
       "format": "html",
-      "sha256": "d742a7dcf5c428dec6197426e5d9b6b4bdd3d60b53d86d85dcffc71881f3895b",
+      "sha256": "b4326e112f5810984b84b3a2f028e470ef713f58d9b5b1477505d4278cd0c320",
       "hashScope": "downloaded-html-file",
-      "observedAt": "2026-11-28T06:37:04+00:00"
+      "observedAt": "2026-12-16T02:55:52+00:00"
     },
     "花蓮縣-GL000872": {
       "url": "https://glrs.hl.gov.tw/glrsout/LawContent.aspx?id=GL000872",
       "format": "html",
-      "sha256": "5a4d21d285521d7be031651f6c813f56b27ea4494d927a1a93d3d63f2144ba76",
+      "sha256": "87cd0b7f961d1917726a1439f2639620ffea1d145b7353b613c524a63eaaebd0",
       "hashScope": "downloaded-html-file",
-      "observedAt": "2026-11-28T06:37:04+00:00"
+      "observedAt": "2026-12-16T02:55:52+00:00"
     },
     "花蓮縣-GL000507": {
       "url": "https://glrs.hl.gov.tw/glrsout/LawContent.aspx?id=GL000507",
       "format": "html",
-      "sha256": "388cbf7010188a11f798d9d4069d6d532f8e310780a8ac00c6551ab272079f36",
+      "sha256": "2b1364dc4ebcbd9948b5214fa0e4cb4e42bbeb64c6c417a2633cd433093d8be6",
       "hashScope": "downloaded-html-file",
-      "observedAt": "2026-11-28T06:37:04+00:00"
+      "observedAt": "2026-12-16T02:55:52+00:00"
     },
     "花蓮縣-GL000621": {
       "url": "https://glrs.hl.gov.tw/glrsout/LawContent.aspx?id=GL000621",
       "format": "html",
-      "sha256": "1bab989644e15b421439d15723e9f9cb59196081d4d6931466a92dbdb8164ffc",
+      "sha256": "d142c3389f29b38d6a18061f91e83fb8f1228c88c714af2a3d02d661daacc9fc",
       "hashScope": "downloaded-html-file",
-      "observedAt": "2026-09-29T00:34:49+00:00"
+      "observedAt": "2026-12-16T02:55:52+00:00"
     },
     "花蓮縣-GL000494": {
       "url": "https://glrs.hl.gov.tw/glrsout/LawContent.aspx?id=GL000494",
       "format": "html",
-      "sha256": "263037c9989324fc6163da5393d060beaa9bea5db7607e288d36d0aaf45c1453",
+      "sha256": "313abd53f2474313fb401b3cf07aa1dda9f726ab199c89a3ef3cadd2ac4e9ebe",
       "hashScope": "downloaded-html-file",
-      "observedAt": "2026-11-28T06:37:04+00:00"
+      "observedAt": "2026-12-16T02:55:52+00:00"
     },
     "花蓮縣-GL000362": {
       "url": "https://glrs.hl.gov.tw/glrsout/LawContent.aspx?id=GL000362",
       "format": "html",
-      "sha256": "01cd6aa563929e13cade65010189114bbee48b12aaacc069bcfd89c601fcc8bf",
+      "sha256": "5c7560fd6bc7e9aeb085089e2358ad112cd72a6b66ae47f487b18f1a9fa2aeec",
       "hashScope": "downloaded-html-file",
-      "observedAt": "2026-11-28T06:37:04+00:00"
+      "observedAt": "2026-12-16T02:55:52+00:00"
     },
     "花蓮縣-GL000243": {
       "url": "https://glrs.hl.gov.tw/glrsout/LawContent.aspx?id=GL000243",
       "format": "html",
-      "sha256": "1734a296e00d5c3a87a2393b46509ffaed3cf7f2a2d481ee8ed8d99f1f0a0da5",
+      "sha256": "4900a978dbc77314ebe5f4285ba062e4e3c3040dea8bb8b9d082b11702a5a880",
       "hashScope": "downloaded-html-file",
-      "observedAt": "2026-11-28T06:37:04+00:00"
+      "observedAt": "2026-12-16T02:55:52+00:00"
     },
     "花蓮縣-GL000027": {
       "url": "https://glrs.hl.gov.tw/glrsout/LawContent.aspx?id=GL000027",
       "format": "html",
-      "sha256": "0a175b73f2c6658680ec808af9948f2486ca2aba3dc79292590ffda2a4f24316",
+      "sha256": "fc53e4a37c594b8a6972038b26de0056e05f27addb98c26e84c79991d0a0e08e",
       "hashScope": "downloaded-html-file",
-      "observedAt": "2026-11-28T06:37:04+00:00"
+      "observedAt": "2026-12-16T02:55:52+00:00"
     },
     "花蓮縣-FL034926": {
       "url": "https://glrs.hl.gov.tw/glrsout/LawContent.aspx?id=FL034926",
       "format": "html",
-      "sha256": "e655a6c83ad091acec63bcb11021fb39fbe9b9ed2ec95e394130dae429e80e0f",
+      "sha256": "1cb95d928b8b436ebd3a5240e97e182a4db5ee8eb9f91933b5b6d0249c2f284f",
       "hashScope": "downloaded-html-file",
-      "observedAt": "2026-11-28T06:37:04+00:00"
+      "observedAt": "2026-12-16T02:55:52+00:00"
     },
     "花蓮縣-GL000025": {
       "url": "https://glrs.hl.gov.tw/glrsout/LawContent.aspx?id=GL000025",
       "format": "html",
-      "sha256": "68810bcfaa104e532195cb02cf1b11bce099d62e3f57f62f6e2421a7cf6f2f0c",
+      "sha256": "2a7e576c15526c9d5a7c93377f961a58c0261e1d6d9d813a7fd7f9789d588997",
       "hashScope": "downloaded-html-file",
-      "observedAt": "2026-11-28T06:37:04+00:00"
+      "observedAt": "2026-12-16T02:55:52+00:00"
     },
     "花蓮縣-FL047549": {
       "url": "https://glrs.hl.gov.tw/glrsout/LawContent.aspx?id=FL047549",
       "format": "html",
-      "sha256": "72d7bbed6aa67d37403371bc88a4d9e0045228297b1b2324ceb5d03423e3e1b7",
+      "sha256": "88758dc48a28586af6848b5445513364bb3fb6aa6ed089d0975ff8fca6748de2",
       "hashScope": "downloaded-html-file",
-      "observedAt": "2026-11-28T06:37:04+00:00"
+      "observedAt": "2026-12-16T02:55:52+00:00"
     },
     "花蓮縣-GL001531": {
       "url": "https://glrs.hl.gov.tw/glrsout/LawContent.aspx?id=GL001531",
       "format": "html",
-      "sha256": "21100b65e4d5c842a3275d9444f2ea9cf47bcb7b0d1f97dae1245b6fd8d49f45",
+      "sha256": "41479c02f8a8a57d41d60d3959def0dfa8fa913b2d4e1695d0ff5a166584b7cf",
       "hashScope": "downloaded-html-file",
-      "observedAt": "2026-11-28T06:37:04+00:00"
+      "observedAt": "2026-12-16T02:55:52+00:00"
     },
     "花蓮縣-FL040880": {
       "url": "https://glrs.hl.gov.tw/glrsout/LawContent.aspx?id=FL040880",
       "format": "html",
-      "sha256": "7180caa50aa41b10784913e383ba6d4bf6f33224ef8c4f415a3cb1966405440d",
+      "sha256": "63c7793f66f938626c83f906e3692af3bc4de6673f9e1799438be05f7c488c2f",
       "hashScope": "downloaded-html-file",
-      "observedAt": "2026-11-28T06:37:04+00:00"
+      "observedAt": "2026-12-16T02:55:52+00:00"
     },
     "花蓮縣-GL001499": {
       "url": "https://glrs.hl.gov.tw/glrsout/LawContent.aspx?id=GL001499",
       "format": "html",
-      "sha256": "77d21ba3579d6808c30c9fc394cbc6c22d461ffa20eefdae86d300720553b774",
+      "sha256": "71e106c69fe334d082f1be05655cc6f9c0e79f55433ddd41dc5116c4fa3ff801",
       "hashScope": "downloaded-html-file",
-      "observedAt": "2026-11-28T06:37:04+00:00"
+      "observedAt": "2026-12-16T02:55:52+00:00"
     },
     "花蓮縣-GL000969": {
       "url": "https://glrs.hl.gov.tw/glrsout/LawContent.aspx?id=GL000969",
       "format": "html",
-      "sha256": "da2dde6d67bdba968183e0988dbcb49e5657835439d49c291bb186865c03c3d3",
+      "sha256": "2177d6a2d5c24f998ffe6338544d8928e7282e851210e6f460fdc1b8b36ef3bc",
       "hashScope": "downloaded-html-file",
-      "observedAt": "2026-11-28T06:37:04+00:00"
+      "observedAt": "2026-12-16T02:55:52+00:00"
     },
     "花蓮縣-GL001341": {
       "url": "https://glrs.hl.gov.tw/glrsout/LawContent.aspx?id=GL001341",
       "format": "html",
-      "sha256": "403af7ca8f576e43a226ebcbc304b986027fae8c7c614ce1923b76f4edfac32b",
+      "sha256": "95623ae39492c80f7127472294bca7c927e9f399958daa5738c161060f631e91",
       "hashScope": "downloaded-html-file",
-      "observedAt": "2026-11-28T06:37:04+00:00"
+      "observedAt": "2026-12-16T02:55:52+00:00"
     },
     "花蓮縣-GL001342": {
       "url": "https://glrs.hl.gov.tw/glrsout/LawContent.aspx?id=GL001342",
       "format": "html",
-      "sha256": "a52f931df769079c91f4849c4c412bab301ccc247e6f93df46b71192c14b771e",
+      "sha256": "71e626eebd873b2a287bb092d5e6ffde9d7ee5408da9312b255ee781c9276a86",
       "hashScope": "downloaded-html-file",
-      "observedAt": "2026-11-28T06:37:04+00:00"
+      "observedAt": "2026-12-16T02:55:52+00:00"
     },
     "花蓮縣-GL001248": {
       "url": "https://glrs.hl.gov.tw/glrsout/LawContent.aspx?id=GL001248",
       "format": "html",
-      "sha256": "3ebc229e93e93c01ec2594d2b227c2ebabd3db66cde4f774149e3bcd033888b5",
+      "sha256": "a043a28a1ff26f3f4c9861d4b54c9063a375bd7456adbe37c30a866756aea3c2",
       "hashScope": "downloaded-html-file",
-      "observedAt": "2026-11-28T06:37:04+00:00"
+      "observedAt": "2026-12-16T02:55:52+00:00"
     },
     "花蓮縣-FL045744": {
       "url": "https://glrs.hl.gov.tw/glrsout/LawContent.aspx?id=FL045744",
       "format": "html",
-      "sha256": "17daf362848f17a38da3dee928735af10768e4d0e91c989f638fed01a2fcf11b",
+      "sha256": "6363f2d10109be39f1d1252fb32b4f21ca809ff2b13d1b9fc7a232c4bbf3cf03",
       "hashScope": "downloaded-html-file",
-      "observedAt": "2026-11-28T06:37:04+00:00"
+      "observedAt": "2026-12-16T02:55:52+00:00"
     },
     "花蓮縣-GL000576": {
       "url": "https://glrs.hl.gov.tw/glrsout/LawContent.aspx?id=GL000576",
       "format": "html",
-      "sha256": "61219c54395f42c153e61133f3e0851ab8a59c7a36e5b45f5a5d3879efb2fb17",
+      "sha256": "0af8b307cad72c5ea97851322bc0385d6b06754f48ec65f54fee47b31c008038",
       "hashScope": "downloaded-html-file",
-      "observedAt": "2026-11-28T06:37:04+00:00"
+      "observedAt": "2026-12-16T02:55:52+00:00"
     },
     "花蓮縣-GL000952": {
       "url": "https://glrs.hl.gov.tw/glrsout/LawContent.aspx?id=GL000952",
       "format": "html",
-      "sha256": "ded673a50f7d7e88bc53440232b3a19fa9ea0cf4636c620dcb89e68de4d9973f",
+      "sha256": "a7efe1ef7d52d53d573247b3b3a72a3c4eb223d1b9e69d100cfd13d10acbe897",
       "hashScope": "downloaded-html-file",
-      "observedAt": "2026-11-28T06:37:04+00:00"
+      "observedAt": "2026-12-16T02:55:52+00:00"
     },
     "花蓮縣-FL048392": {
       "url": "https://glrs.hl.gov.tw/glrsout/LawContent.aspx?id=FL048392",
       "format": "html",
-      "sha256": "7750373aa592055a891b25cd42a54dea409520bc82d2adbc0fcdd223f1804ecc",
+      "sha256": "bcdbd6ad50969d681d2902757aaeeb4bd4b6f51cc9f4e873c77e2e5f6f90167e",
       "hashScope": "downloaded-html-file",
-      "observedAt": "2026-09-29T00:34:52+00:00"
+      "observedAt": "2026-12-16T02:55:52+00:00"
     },
     "花蓮縣-FL026608": {
       "url": "https://glrs.hl.gov.tw/glrsout/LawContent.aspx?id=FL026608",
       "format": "html",
-      "sha256": "b6f56ba7302e344d2250d307d8142adb7570dab0c9648af3c7465aa9650af857",
+      "sha256": "36e31569d3307a2ee40880106c53587ecc40b090bf5875282602b9c2051b1c4c",
       "hashScope": "downloaded-html-file",
-      "observedAt": "2026-11-28T06:37:04+00:00"
+      "observedAt": "2026-12-16T02:55:52+00:00"
     },
     "花蓮縣-FL046858": {
       "url": "https://glrs.hl.gov.tw/glrsout/LawContent.aspx?id=FL046858",
       "format": "html",
-      "sha256": "16c301ae5ff273bb641d14619bb4fcb628e16c95f7a71b4e553face924571bb5",
+      "sha256": "36b23e2e70c898e087596f8eded15e80d504d3db0e1a1fac7b5274d9d33a95e5",
       "hashScope": "downloaded-html-file",
-      "observedAt": "2026-11-28T06:37:04+00:00"
+      "observedAt": "2026-12-16T02:55:52+00:00"
     },
     "花蓮縣-GL000029": {
       "url": "https://glrs.hl.gov.tw/glrsout/LawContent.aspx?id=GL000029",
       "format": "html",
-      "sha256": "e43bd1425684d86c24554ccc9225f470eec24c4d24d5d650bd670226515a97af",
+      "sha256": "b69f4a675957cc905140c34008c6332a95f92da810dc913b2f631da6596e950b",
       "hashScope": "downloaded-html-file",
-      "observedAt": "2026-11-28T06:37:04+00:00"
+      "observedAt": "2026-12-16T02:55:52+00:00"
     },
     "花蓮縣-FL030308": {
       "url": "https://glrs.hl.gov.tw/glrsout/LawContent.aspx?id=FL030308",
       "format": "html",
-      "sha256": "3d145f3dff8ad732523308d07b781e375315597cfff9e4ae5c1f93d0fed65afd",
+      "sha256": "73c7bea4cfbf8224310aea30a78fe0976d0367b7a7ad5fe41e999a8dbb5e6bf2",
       "hashScope": "downloaded-html-file",
-      "observedAt": "2026-11-28T06:37:04+00:00"
+      "observedAt": "2026-12-16T02:55:52+00:00"
     },
     "花蓮縣-FL026597": {
       "url": "https://glrs.hl.gov.tw/glrsout/LawContent.aspx?id=FL026597",
       "format": "html",
-      "sha256": "6b57fbf588a17f6a63b7e54da4afff78f2f41981990ed9b8bdbd256e77a186e5",
+      "sha256": "89cbec435fb928270278372030fd4f0e38097757301b6907b9a63736d44fe521",
       "hashScope": "downloaded-html-file",
-      "observedAt": "2026-11-28T06:37:04+00:00"
+      "observedAt": "2026-12-16T02:55:52+00:00"
     },
     "花蓮縣-FL046054": {
       "url": "https://glrs.hl.gov.tw/glrsout/LawContent.aspx?id=FL046054",
       "format": "html",
-      "sha256": "f86afcb58d4d7d317e398cf20d88bc60e3175de48c8d5aea8184179296306816",
+      "sha256": "5a6666d702dfe53deb2743de6def2758317fb635a61d2da02094145cef5bc4c7",
       "hashScope": "downloaded-html-file",
-      "observedAt": "2026-09-29T00:34:53+00:00"
+      "observedAt": "2026-12-16T02:55:52+00:00"
     },
     "花蓮縣-FL042272": {
       "url": "https://glrs.hl.gov.tw/glrsout/LawContent.aspx?id=FL042272",
       "format": "html",
-      "sha256": "edff64dd667a85bf7e1e4db29d7b02a91f9e701b57689d882096574b202cb5cd",
+      "sha256": "6b86638189f2c60b07aa469f23e863873041714af0c95153b7b38ce7678066cf",
       "hashScope": "downloaded-html-file",
-      "observedAt": "2026-11-28T06:37:04+00:00"
+      "observedAt": "2026-12-16T02:55:52+00:00"
     },
     "花蓮縣-GL000023": {
       "url": "https://glrs.hl.gov.tw/glrsout/LawContent.aspx?id=GL000023",
       "format": "html",
-      "sha256": "cde8fcd5089549d9254bbcb02f84c0ad0b66cda1127f34d9af0c231441776c54",
+      "sha256": "af955dadd2e1074c6ddd59718f2c57278a88e1fdbdf59337021d2d8f75059b4a",
       "hashScope": "downloaded-html-file",
-      "observedAt": "2026-11-28T06:37:04+00:00"
+      "observedAt": "2026-12-16T02:55:52+00:00"
     },
     "花蓮縣-GL000022": {
       "url": "https://glrs.hl.gov.tw/glrsout/LawContent.aspx?id=GL000022",
       "format": "html",
-      "sha256": "e4ed5b121a713562b2d8fddbd23b6e29cd90d47378aa4c5701b81437395b858a",
+      "sha256": "666bbcfe1bae5ed7778c6d6a587a9fefc911c773747912c3ddc4f93260c88650",
       "hashScope": "downloaded-html-file",
-      "observedAt": "2026-11-28T06:37:04+00:00"
+      "observedAt": "2026-12-16T02:55:52+00:00"
     },
     "花蓮縣-FL046233": {
       "url": "https://glrs.hl.gov.tw/glrsout/LawContent.aspx?id=FL046233",
       "format": "html",
-      "sha256": "9091954370bae673997dea797df6086e31c018887001a8c52a0aefd54d4fde0b",
+      "sha256": "eb937b781a3daa053f55ab3b429d2ddc284485f9889c49dc3954e77c2439f644",
       "hashScope": "downloaded-html-file",
-      "observedAt": "2026-11-28T06:37:04+00:00"
+      "observedAt": "2026-12-16T02:55:52+00:00"
     },
     "花蓮縣-FL035117": {
       "url": "https://glrs.hl.gov.tw/glrsout/LawContent.aspx?id=FL035117",
       "format": "html",
-      "sha256": "2c1ec2de72913109493d4c668e88f2e672793d8670a4f864587b2759a2b0e2ca",
+      "sha256": "5b41ee9982cfaaa2ece823deef0bc1af0eb51bf5ad9f6abc0ca408881898ae7d",
       "hashScope": "downloaded-html-file",
-      "observedAt": "2026-11-28T06:37:04+00:00"
+      "observedAt": "2026-12-16T02:55:52+00:00"
     },
     "花蓮縣-FL035118": {
       "url": "https://glrs.hl.gov.tw/glrsout/LawContent.aspx?id=FL035118",
       "format": "html",
-      "sha256": "996f2a140b3b85e5947f65f36a31da14c73d1366e4981704757b05a7d3ecbc8e",
+      "sha256": "c730d617c184ec4514da1c172f387982b3085a001b3362c05e04196c406207d0",
       "hashScope": "downloaded-html-file",
-      "observedAt": "2026-11-28T06:37:04+00:00"
+      "observedAt": "2026-12-16T02:55:52+00:00"
     },
     "花蓮縣-GL000020": {
       "url": "https://glrs.hl.gov.tw/glrsout/LawContent.aspx?id=GL000020",
@@ -5267,30 +5259,30 @@
     "花蓮縣-FL039049": {
       "url": "https://glrs.hl.gov.tw/glrsout/LawContent.aspx?id=FL039049",
       "format": "html",
-      "sha256": "dacc6c6c551e2d840ce4d5aaaf46428e8625052ee8e27e82c3de79989e6f0c4f",
+      "sha256": "d1769e68e9a4b4bd73e9f2cea00c02315139a6e06809d2dd8831a4c4d71c1aca",
       "hashScope": "downloaded-html-file",
-      "observedAt": "2026-11-28T06:37:04+00:00"
+      "observedAt": "2026-12-16T02:55:52+00:00"
     },
     "花蓮縣-GL000618": {
       "url": "https://glrs.hl.gov.tw/glrsout/LawContent.aspx?id=GL000618",
       "format": "html",
-      "sha256": "d8468fb32f6f2ffdc8478238e5c479d6a779debe12b7b0f57ff8895612a8ea4c",
+      "sha256": "5de4993b53c1de51e2f9ed04536a5ed1ddc04a2006514c8ef96b13ecba6b85c3",
       "hashScope": "downloaded-html-file",
-      "observedAt": "2026-11-28T06:37:04+00:00"
+      "observedAt": "2026-12-16T02:55:52+00:00"
     },
     "花蓮縣-FL030320": {
       "url": "https://glrs.hl.gov.tw/glrsout/LawContent.aspx?id=FL030320",
       "format": "html",
-      "sha256": "ce62ba8f316ad88f9e1780d4681671fe693fddf7908e08aef4014b83420a224c",
+      "sha256": "cf7fb0417d5206f6744352152758ab2d288422a09bd88365e225ef4bf1d68da6",
       "hashScope": "downloaded-html-file",
-      "observedAt": "2026-11-28T06:37:04+00:00"
+      "observedAt": "2026-12-16T02:55:52+00:00"
     },
     "花蓮縣-GL001331": {
       "url": "https://glrs.hl.gov.tw/glrsout/LawContent.aspx?id=GL001331",
       "format": "html",
-      "sha256": "24666e094a3a15d70eafc20a78ebe291d34cc8fa337e413a6f943f509ab00254",
+      "sha256": "c8d3153302e3e4058482d9adfa20a674f0b3506761625600afbd12a3a5e3aa13",
       "hashScope": "downloaded-html-file",
-      "observedAt": "2026-11-28T06:37:04+00:00"
+      "observedAt": "2026-12-16T02:55:52+00:00"
     },
     "連江縣-GL000279": {
       "url": "https://law.matsu.gov.tw/LawContent.aspx?id=GL000279",
@@ -5330,9 +5322,9 @@
     "連江縣-GL000507": {
       "url": "https://law.matsu.gov.tw/LawContent.aspx?id=GL000507",
       "format": "html",
-      "sha256": "78b429ee89547d783fce2081260ad0d33fb3e139fd88f9f2a603b451fefe59db",
+      "sha256": "be47908fa58d2a827c35ed2b983fc036bbb96607a5c89f34ea89fa7a33a079bf",
       "hashScope": "downloaded-html-file",
-      "observedAt": "2026-12-07T02:11:19+00:00"
+      "observedAt": "2026-12-16T02:55:52+00:00"
     },
     "連江縣-GL000448": {
       "url": "https://law.matsu.gov.tw/LawContent.aspx?id=GL000448",
@@ -5365,9 +5357,9 @@
     "連江縣-GL000444": {
       "url": "https://law.matsu.gov.tw/LawContent.aspx?id=GL000444",
       "format": "html",
-      "sha256": "1f88171740aab3a36e706b416500f366071f00cd8a7163e6571bf747a3021805",
+      "sha256": "e3b1aa03f6e6cc3bf0579f13090acc8a6325388c9ad3ccc4ae0605deadd99fe2",
       "hashScope": "downloaded-html-file",
-      "observedAt": "2026-09-29T00:34:57+00:00"
+      "observedAt": "2026-12-16T02:55:52+00:00"
     },
     "連江縣-GL000501": {
       "url": "https://law.matsu.gov.tw/LawContent.aspx?id=GL000501",
@@ -6122,9 +6114,9 @@
     "農業部-FL014304": {
       "url": "https://law.moa.gov.tw/LawContent.aspx?id=FL014304",
       "format": "html",
-      "sha256": "d27c3e3d310598539fe4c159431a048590acdcc8ec22b94bb73051d26568a12d",
+      "sha256": "ad5944344cc7be9f3da6091c67db51de65d8ff029ab115533e6d543a5956e0e1",
       "hashScope": "downloaded-html-file",
-      "observedAt": "2026-12-07T02:11:33+00:00"
+      "observedAt": "2026-12-16T02:55:52+00:00"
     },
     "NCC-FL096222": {
       "url": "https://gazette2.nat.gov.tw/EG_FileManager/eguploadpub/eg027032/ch06/type1/gov53/num16/images/BB.pdf",
@@ -10105,6 +10097,13 @@
       "sha256": "7be28edd6ffb7329e981182771eb1299f148ca04274c9e8cacacbb3308a040d8",
       "hashScope": "downloaded-html-file",
       "observedAt": "2026-12-16T01:55:54+00:00"
+    },
+    "臺南市-FL057950": {
+      "url": "https://law01.tainan.gov.tw/glrsnewsout/LawContent.aspx?id=FL057950",
+      "format": "html",
+      "sha256": "e2b34fcb8fe304db46db516f13ee70fc02628ccbcf75c3a11ccfcfb8ffe20aa2",
+      "hashScope": "downloaded-html-file",
+      "observedAt": "2026-12-16T02:55:52+00:00"
     }
   }
 }

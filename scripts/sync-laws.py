@@ -15,6 +15,19 @@ from official_fetch import HostCircuitBreaker, SourceCircuitOpen, atomic_write
 from central_refresh import refresh_bulk, read_bulk
 from partial_sync import reconcile
 PARSING=json.loads((Path(__file__).resolve().parents[1]/'data/local-parsing.json').read_text(encoding='utf-8'))
+# Laws kept as a curated official document (data/documents): their page is a table or free text that does not split
+# into articles. A refresh checks that the official content still matches the document instead of parsing it.
+DOCUMENTS=json.loads((Path(__file__).resolve().parents[1]/'data/documents/catalog.json').read_text(encoding='utf-8'))
+def page_body(tree):
+ nodes=tree.xpath('//*[contains(@id,"divLawContent08")]') or tree.xpath('//table[contains(@id,"tableLawArticle")]')
+ return re.sub(r'\s+','',unicodedata.normalize('NFKC',nodes[0].text_content())) if nodes else ''
+def document_matches(sid,url,tree):
+ d=DOCUMENTS[sid]
+ if d.get('format')=='html':
+  stored=html.fromstring((ROOT/d['file']).read_bytes())
+  return bool(page_body(tree)) and page_body(tree)==page_body(stored)
+ links={urllib.parse.urljoin(url,el.get('href')) for el in tree.xpath('//a[contains(@href,"Download.ashx")]')}
+ return d['source'] in links
 
 ROOT=Path(__file__).resolve().parents[1]
 p=argparse.ArgumentParser();p.add_argument('--cache',default='.law-cache');p.add_argument('--refresh',action='store_true');p.add_argument('--add-only',action='store_true',help='Preserve existing full snapshots and retrieve missing local texts');p.add_argument('--add-central',action='store_true',help='With --add-only, add missing central records from official XML without changing existing snapshots');p.add_argument('--central-html',help='With --add-only, import central records from an explicit MOJ HTML source manifest instead of bulk XML');p.add_argument('--only-sites',default='',help='Update only these local sites');p.add_argument('--skip-sites',default='',help='Comma-separated unavailable official sites: retain previous snapshot or link');p.add_argument('--only-laws',default='',help='Comma-separated local IDs for bounded checks; use --add-only to preserve central records');a=p.parse_args()
@@ -227,6 +240,12 @@ def getlocal(job):
    known={'桃園市政府受理興辦工業人利用非都市土地使用管制規則申請變更編定為丁種建築用地審查作業要點':'桃園市政府受理非都市土地使用管制規則申請變更編定為丁種建築用地審查作業要點'}
    if actual==known.get(name):doc['keywords']=[name];doc['name']=actual
    else:raise ValueError('名稱不符：'+actual)
+  if sid in DOCUMENTS and sid not in FORMATS and DOCUMENTS[sid].get('sourcePage')==url:
+   if not document_matches(sid,url,tree):raise ValueError('官方內容與收錄的原文文件不同，需重新收錄文件')
+   attachments=[{'title':compact(el.text_content()) or '官方附件','url':urllib.parse.urljoin(url,el.get('href'))} for el in tree.xpath('//a[contains(@href,"Download.ashx")]')]
+   modified=tree.xpath('//tr[th[contains(.,"修正日期")]]/td')
+   doc.update(retrieved=provenance['sources'][sid]['observedAt'],status='已核對官方頁面（內容與收錄的原文文件相同）',modified=compact(modified[0].text_content()) if modified else '',attachments=list({x['url']:x for x in attachments}.values()))
+   return doc
   if val.get('linkOnlyReason') and sid not in PARSING:
    attachments=[{'title':compact(el.text_content()) or '官方附件','url':urllib.parse.urljoin(url,el.get('href'))} for el in tree.xpath('//a[contains(@href,"Download.ashx") or contains(@href,"LawFileList")]')]
    doc.update(retrieved=provenance['sources'][sid]['observedAt'],status='已核對官方頁面',attachments=list({x['url']:x for x in attachments}.values()),note=val['linkOnlyReason'])
@@ -291,11 +310,14 @@ def getlocal(job):
    # A citation at the beginning of a paragraph is not an article heading.
    # Official headings separate the number from the body with whitespace.
    # A chapter citation such as 第四章第九十條 is body text, not a heading.
-   heading=r'(?m)^[ \t\u3000\xa0]*(?P<article>'+article_re+r')(?=[ \t\u3000\xa0]|$)|^[ \t\u3000\xa0]*(?P<chapter>第[\s'+chars+r'\u3000\xa0]+[編章節](?:[ \t\u3000\xa0]+[^\n]*)?)$'
-   matches=list(re.finditer(heading,blob));path=title_path[:]
+   heading=r'(?m)^[ \t\u3000\xa0]*(?P<article>'+article_re+r')(?=[ \t\u3000\xa0]|$)|^[ \t\u3000\xa0]*(?P<chapter>第[\s'+chars+r'\u3000\xa0]+[編章節](?:之['+chars+r']+)?(?:[ \t\u3000\xa0]+[^\n]*)?)$'
+   matches=list(re.finditer(heading,blob));path=title_path[:];levels={}
    for i,m in enumerate(matches):
     if m.group('chapter'):
-     path=title_path+[compact(m.group('chapter'))];continue
+     # 編 > 章 > 節: a 節 heading keeps its 章 (and 編); a 章 keeps only its 編.
+     chapter=compact(m.group('chapter'));kind=re.match(r'第[^編章節]*([編章節])',chapter).group(1)
+     levels={k:v for k,v in levels.items() if '編章節'.index(k)<'編章節'.index(kind)};levels[kind]=chapter
+     path=title_path+[levels[k] for k in '編章節' if k in levels];continue
     text=blob[m.end():matches[i+1].start() if i+1<len(matches) else len(blob)].strip()
     if text:articles.append({'no':compact(m.group('article')),'text':text,'path':path[:]})
   if reviewed is None and not articles and not table:

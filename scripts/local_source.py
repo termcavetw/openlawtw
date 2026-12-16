@@ -29,8 +29,9 @@ def validate_local_text(tree, doc):
    for heading in a['path']:gap=gap.replace(squash(heading),'')
    if i==0 and doc['id'] in preambles:
     prefix=preambles[doc['id']]
-    if not gap.startswith(prefix):raise ValueError('官方前言已變更')
-    gap=gap[len(prefix):]
+    # The title may already have been taken off as the article's heading (path).
+    if gap.startswith(prefix):gap=gap[len(prefix):]
+    elif not any(squash(h)==prefix for h in a['path']):raise ValueError('官方前言已變更')
    no=squash(a['no']);point=re.sub(r'^第|點$','',no)
    if gap not in [no,point,point+'、',point+'.',point+'．']:raise ValueError('官方正文含未收錄前言或段落：'+gap[:45])
    cursor=start+len(body)

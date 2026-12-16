@@ -75,7 +75,7 @@ class LocalFormatTests(unittest.TestCase):
   # Run the real importer function using captured response bytes, not a second
   # implementation of its metadata/attachment/source-evidence integration.
   module=ast.parse((ROOT/'scripts/sync-laws.py').read_text())
-  functions=[n for n in module.body if isinstance(n,ast.FunctionDef) and n.name in ['compact','norm','localcat','gettext','getlocal']]
+  functions=[n for n in module.body if isinstance(n,ast.FunctionDef) and n.name in ['compact','norm','localcat','gettext','getlocal','page_body','document_matches']]
   seed=json.loads((ROOT/'data/extension-seed.json').read_text());expanded=json.loads((ROOT/'data/expanded-local.json').read_text())
   jobs={v['site']+'-'+v['id']:(n,v) for n,v in seed['local'].items()}
   jobs.update({v['site']+'-'+v['id']:(v['name'],v) for v in expanded})
@@ -84,7 +84,8 @@ class LocalFormatTests(unittest.TestCase):
    for source in MANIFEST:(cache/(source['id']+'.html')).write_bytes((FIX/(source['id']+'.html')).read_bytes())
    scope=dict(attempted_ids=set(),candidate_failures={},ROOT=ROOT,CACHE=cache,report=report,provenance=provenance,previous=LAWS,seed=seed,
     a=SimpleNamespace(add_only=False,refresh=True,only_sites='',skip_sites='',only_laws=''),
-    PARSING=json.loads((ROOT/'data/local-parsing.json').read_text()),FORMATS=FORMATS,
+    PARSING=json.loads((ROOT/'data/local-parsing.json').read_text()),FORMATS=FORMATS,Path=Path,
+    DOCUMENTS=json.loads((ROOT/'data/documents/catalog.json').read_text()),
     parse_reviewed=parse_reviewed,validate_local_text=validate_local_text,SourceCircuitOpen=SourceCircuitOpen,
     re=re,json=json,hashlib=hashlib,unicodedata=unicodedata,urllib=urllib,html=html,deepcopy=deepcopy,
     datetime=datetime,timezone=timezone,write_report=lambda:None,
