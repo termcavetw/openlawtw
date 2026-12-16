@@ -10070,6 +10070,41 @@
       "observedAt": "2026-12-16T01:07:00+00:00",
       "fetchedBy": "Taiwan connection (urdb.tycg.gov.tw refuses foreign hosts)",
       "textMethod": "PDF 文字層（pdftotext -layout）；依「一、」分點，換行接回，款目另起一行；表格依原檔逐列整理並比對每格文字。"
+    },
+    "桃園市-GL002433": {
+      "url": "https://law.tycg.gov.tw/LawContent.aspx?id=GL002433",
+      "format": "html",
+      "sha256": "16553bac6612f06dcd7e5c17cc02031a64cf3456679548299b3bc0b99d2fabf2",
+      "hashScope": "downloaded-html-file",
+      "observedAt": "2026-12-16T01:55:54+00:00"
+    },
+    "桃園市-GL002223": {
+      "url": "https://law.tycg.gov.tw/LawContent.aspx?id=GL002223",
+      "format": "html",
+      "sha256": "bf4a2e5230f00db461db520b952472ff20b288814bcba28862a1beab2b11284d",
+      "hashScope": "downloaded-html-file",
+      "observedAt": "2026-12-16T01:55:54+00:00"
+    },
+    "桃園市-GL000625": {
+      "url": "https://law.tycg.gov.tw/LawContent.aspx?id=GL000625",
+      "format": "html",
+      "sha256": "885890fb411842ddbc7d61976b030ff69dbb2f9bbcdfe71a472da094a6e443e3",
+      "hashScope": "downloaded-html-file",
+      "observedAt": "2026-12-16T01:55:54+00:00"
+    },
+    "桃園市-GL000314": {
+      "url": "https://law.tycg.gov.tw/LawContent.aspx?id=GL000314",
+      "format": "html",
+      "sha256": "b560be09545d6894a7ad5fc8cb4efde9c3f578599bb86785cca8759f35da91e6",
+      "hashScope": "downloaded-html-file",
+      "observedAt": "2026-12-16T01:55:54+00:00"
+    },
+    "桃園市-GL002390": {
+      "url": "https://law.tycg.gov.tw/LawContent.aspx?id=GL002390",
+      "format": "html",
+      "sha256": "7be28edd6ffb7329e981182771eb1299f148ca04274c9e8cacacbb3308a040d8",
+      "hashScope": "downloaded-html-file",
+      "observedAt": "2026-12-16T01:55:54+00:00"
     }
   }
 }
