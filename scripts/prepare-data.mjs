@@ -11,6 +11,7 @@ import {recentChanges,regionSync} from './recent-changes.mjs';
 import {structuredTables} from './structured-tables.mjs';
 import {landuseUnits} from './landuse-units.mjs';
 import {urbanDesign} from './urban-design.mjs';
+import {ucm} from './ucm.mjs';
 import {buildIndex} from '../lib/inverted.ts';
 import {normalize} from '../lib/search.ts';
 import {numberKey,revocations} from './revocations.mjs';
@@ -230,7 +231,9 @@ try{const index=JSON.parse(await readFile(join(root,'public/data/attachments/ind
  // 土管要點整編 (public/data/landuse-units): current consolidated text per plan unit, flagged stale when the archive moves on.
  const units=await landuseUnits(root);if(units)manifest.landuseUnits=units;
  // 都市設計準則 (public/data/urban-design): design-guideline chapters of the plan books.
- const design=await urbanDesign(root);if(design)manifest.urbanDesign=design;}
+ const design=await urbanDesign(root);if(design)manifest.urbanDesign=design;
+ // 都委會會議紀錄 (public/data/ucm): Taoyuan urban planning committee minutes, split into cases.
+ const committee=await ucm(root);if(committee)manifest.ucm=committee;}
 provenance.sources.NLMA={url:archive.stats.feed,sha256:archive.stats.sha256,hashScope:'downloaded-json-feed',observedAt:archive.stats.retrieved};manifest.provenance=await emit('provenance',provenance);
 manifest.history=await emit('history',history);
 const universe=makeUniverseData(catalog,archive);
@@ -249,7 +252,7 @@ await writeFile(join(root,'data/runtime-citation-context.json'),JSON.stringify(e
 await writeFile(join(root,'data/runtime-citations.json'),JSON.stringify(makeCitationTargets(enriched)));
 await writeFile(join(root,'data/runtime-catalog.json'),JSON.stringify(slim));
 // The app shell embeds the runtime manifest; law versions are only for the MCP server, so leave them out of it.
-{const {lawVersions:_lawVersions,attachments:_attachments,recentChanges:_recentChanges,regionSync:_regionSync,tables:_tables,landuseUnits:_landuseUnits,urbanDesign:_urbanDesign,...runtimeManifest}=manifest;await writeFile(join(root,'data/runtime-manifest.json'),JSON.stringify(runtimeManifest));}
+{const {lawVersions:_lawVersions,attachments:_attachments,recentChanges:_recentChanges,regionSync:_regionSync,tables:_tables,landuseUnits:_landuseUnits,urbanDesign:_urbanDesign,ucm:_ucm,...runtimeManifest}=manifest;await writeFile(join(root,'data/runtime-manifest.json'),JSON.stringify(runtimeManifest));}
 await writeFile(join(root,'public/data/manifest.json'),JSON.stringify(manifest));
 await writeFile(join(root,'public/data/aliases.json'),await readFile(join(root,'data/aliases.json')));
 await writeFile(join(root,'public/data/yinxian-laws.js'),'// Generated from aliases.json and the same official catalogue.\nexport const aliases='+JSON.stringify(await read('data/aliases.json'))+';\nexport const laws='+JSON.stringify(docs.map(l=>({id:l.id,name:l.name,url:l.url})))+';\n');

@@ -52,3 +52,4 @@ public/data/article-supplements/
 data/sources/attachments/cache/
 .landuse-pdf-cache/
 .plan-book-cache
+.ucm-cache/

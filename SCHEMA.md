@@ -114,6 +114,14 @@ public/data/landuse.json 收的是每一次公告，本身不判斷哪份現行�
 - amendments：之後的部分修訂 [{id, points:[{no, text, pages}]}]，取代或新增該點（point 的 source 是修訂公告、replaces 是被取代的版本）。
 - 整編只是方便閱讀：個案仍以原公告書圖與主管機關認定為準；基地屬於哪個細部計畫要查都市計畫圖或土地使用分區證明。
 
+## 都委會會議紀錄（桃園市）
+桃園市（含改制前桃園縣）都市計畫委員會的會議紀錄，取自都發局「委員會會議紀錄」（urdb.tycg.gov.tw/News.aspx?n=10720&sms=14376），每次會議一個 PDF（發文函、紀錄、附表）。scripts/sync-ucm.py 寫成 public/data/ucm/index.json 與 public/data/ucm/<s>.json（s 是都發局網頁的參數），每週同步只抓新會議。
+- index.json：{source, sourceUrl, note, fetchedAt, stats:{meetings, pages, scanPages, cases}, failures, meetings:[{id, title, era（桃園市／桃園縣）, term（縣時期的屆）, no（次）, date（民國 yyy-mm-dd）, docNo（發文字號）, chair, posted, url（都發局網頁）, file（PDF）, sha256, bytes, pages, scanPages, ocrPages, cases}]}。
+- cases：[{kind（報告／討論／臨時動議）, no, title（案由）, pages:[起, 迄], decision（決議或決定；附表、陳情綜理表與下一節不收，超過 3000 字截斷）}]。拆法依格式：市府時期每頁頁首有「討論事項第 1 案」；縣時期較早的沒有頁首，從後面接「說明」的「第１案：」判斷；更早的決議直接寫在前面摘要，從摘要取。
+- <s>.json：{id, title, pages:[{n, text, scan?}]}。文字取自 PDF 文字層（相容漢字轉回一般碼位，行首縮排與欄位空白壓縮，換行保留）；幾乎沒有文字的頁（計畫圖、照片、掃描頁）標 scan: true、不放文字。桃園縣第 9～14 屆約 110 份是整份掃描檔，目前只有會議資料、沒有文字與案件。
+- manifest.ucm 列出 index 與各會議檔的網址、sha256、bytes，只在 public manifest，不進 App 內建 manifest 與離線包。
+- 決議多針對個案；個案的都市計畫內容以公告實施的計畫書圖為準，涉及主要計畫者以內政部都委會決議為準。
+
 ## 都委會審議原則（桃園市）
 桃園市都市計畫委員會訂的審議原則不在桃園市法規網，而是公告在都發局都市計畫科「法規」頁（urdb.tycg.gov.tw/News.aspx?n=10783&sms=14381）的 PDF。scripts/import-tycg-urban-rules.py 讀 data/formal-sources/tycg-urban/<頁面 s 參數>.pdf（臺灣網路下載後原檔保存，sha256 記在 provenance），寫成 data/tycg-urban-rules-laws.json，併入 laws.json 與目錄，每週同步照原樣保留（sync-laws.py 的獨立來源清單）。
 - id 為 桃園市-urdb-<s>，kind「地方規定」，url 是都發局公告頁，attachments 第一個是原檔 PDF（附件全文另有逐頁文字）。

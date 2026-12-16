@@ -167,6 +167,15 @@
       ]
     },
     {
+      "source": "/data/ucm/(.*)",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "no-cache, must-revalidate"
+        }
+      ]
+    },
+    {
       "source": "/data/urban-design/(.*)",
       "headers": [
         {
