@@ -117,8 +117,9 @@ public/data/landuse.json 收的是每一次公告，本身不判斷哪份現行�
 ## 都委會會議紀錄（桃園市）
 桃園市（含改制前桃園縣）都市計畫委員會的會議紀錄，取自都發局「委員會會議紀錄」（urdb.tycg.gov.tw/News.aspx?n=10720&sms=14376），每次會議一個 PDF（發文函、紀錄、附表）。scripts/sync-ucm.py 寫成 public/data/ucm/index.json 與 public/data/ucm/<s>.json（s 是都發局網頁的參數），每週同步只抓新會議。
 - index.json：{source, sourceUrl, note, fetchedAt, stats:{meetings, pages, scanPages, cases}, failures, meetings:[{id, title, era（桃園市／桃園縣）, term（縣時期的屆）, no（次）, date（民國 yyy-mm-dd）, docNo（發文字號）, chair, posted, url（都發局網頁）, file（PDF）, sha256, bytes, pages, scanPages, ocrPages, cases}]}。
-- cases：[{kind（報告／討論／臨時動議）, no, title（案由）, pages:[起, 迄], decision（決議或決定；附表、陳情綜理表與下一節不收，超過 3000 字截斷）}]。拆法依格式：市府時期每頁頁首有「討論事項第 1 案」；縣時期較早的沒有頁首，從後面接「說明」的「第１案：」判斷；更早的決議直接寫在前面摘要，從摘要取。
+- cases：[{seq（會議內流水號；原檔編號偶有重複，以 seq 為準）, kind（報告／討論／臨時動議）, no, title（案由）, pages:[起, 迄], decision（決議或決定；附表、陳情綜理表與下一節不收，超過 3000 字截斷）}]。拆法依格式：市府時期每頁頁首有「討論事項第 1 案」；縣時期較早的沒有頁首，從後面接「說明」的「第１案：」判斷；更早的決議直接寫在前面摘要，從摘要取。
 - <s>.json：{id, title, pages:[{n, text, scan?}]}。文字取自 PDF 文字層（相容漢字轉回一般碼位，行首縮排與欄位空白壓縮，換行保留）；幾乎沒有文字的頁（計畫圖、照片、掃描頁）標 scan: true、不放文字。桃園縣第 9～14 屆約 110 份是整份掃描檔，目前只有會議資料、沒有文字與案件。
+- 對應土管公告：index.landuse 是 {土管公告 id（public/data/landuse.json）: [{meeting, date, era, term, no, kind, case, seq, match, score, latest?}]}，各案也有 landuse: [{id, match}]。比對案由「」裡的計畫名稱與公告名稱：match「same」是名稱相同（只差錯字、括號、全半形，相似度 ≥ 0.9，會議在公告前 8 年內）；「likely」是同一計畫區（名稱開頭的地名＋緊接的地區括號相同）、名稱相近（字元雙字組相似度 ≥ 0.57，公告前 3 年內），用在審議後改名才公告的案子。同一案審過多次全部列出，最接近公告日的標 latest。撤銷、撤回的議案不算。內政部都委會審的主要計畫不在市都委會，對不到是正常的。
 - manifest.ucm 列出 index 與各會議檔的網址、sha256、bytes，只在 public manifest，不進 App 內建 manifest 與離線包。
 - 決議多針對個案；個案的都市計畫內容以公告實施的計畫書圖為準，涉及主要計畫者以內政部都委會決議為準。
 

@@ -157,7 +157,7 @@ def case_title(text):
     rest = re.sub(r'(?m)^\s*\d{1,3}\s*$', '', text[m.start(2):])  # page numbers
     stop = re.search(r'(?m)^\s*(說\s*明|決\s*議|辦理緣起)\s*[：:]?', rest)
     title = re.sub(r'\s+', '', rest[:stop.start()] if stop else rest.split('\n', 1)[0])
-    return title.rstrip('。')[:300]
+    return title.rstrip('。')[:1500]
 
 
 SECTION = re.compile(r'(?m)^\s*(?:[一二三四五六七八九十]+[、．.]\s*)?(報告事項|討論事項|審議事項|臨時動議)')
@@ -237,11 +237,21 @@ def split_cases(pages):
         if current:
             current['pages'][1] = p['n']
             current['text'].append(p['text'])
+    # A page whose running header is misnumbered starts no case of its own: without「第 N 案：」it joins the case before.
+    merged = []
+    for c in cases:
+        if merged and not OPEN.search('\n'.join(c['text'])):
+            merged[-1]['pages'][1] = c['pages'][1]
+            merged[-1]['text'] += c['text']
+        else:
+            merged.append(c)
+    cases = merged
     if not cases:
         cases = split_by_openings(pages)
     if not cases:
         cases = split_summary(pages)
-    for c in cases:
+    for seq, c in enumerate(cases, 1):
+        c['seq'] = seq  # numbers repeat in some minutes (two series of 討論事項); seq is unique within a meeting
         body = '\n'.join(c.pop('text'))
         c['title'] = case_title(body)
         m = DECISION.search(body)
@@ -289,6 +299,95 @@ def build_meeting(row, url, posted, pdf, ocr=False):
     return meeting, {'id': row['id'], 'title': row['title'], 'pages': pages}
 
 
+# ---- links to 土管公告 (public/data/landuse.json) ----
+def plan_norm(t):
+    t = unicodedata.normalize('NFKC', t).replace('​', '')
+    t = re.sub(r'\s+', '', t).replace('臺', '台')
+    t = re.sub(r'【[^】]*洽[^】]*】', '', t)
+    t = re.sub(r'^(再|重新)?(審議|審查|報告|撤銷|撤回)', '', t).strip('「」')
+    return re.sub(r'(案)?(計畫書|計畫|書)?$', '', re.sub(r'案(計畫書|計畫|書)$', '', t)).rstrip('案')
+
+
+PLAN_WORDS = r'都市擴大修訂主要計畫|都市擴大修訂計畫|特定區主要計畫|特定區細部計畫|特定區計畫|特定區|都市計畫|主要計畫|細部計畫'
+
+
+def plan_key(t):
+    """Place of a plan title: its leading name and the area in brackets right after (楊梅｜富岡豐野)."""
+    t = re.sub(r'^(變更|擬定|修訂|訂定|修正|擴大)+', '', plan_norm(t))
+    head = re.match(rf'(.*?)(?:{PLAN_WORDS}|計畫|\(|$)', t).group(1)
+    rest = re.sub(rf'^({PLAN_WORDS})', '', t[len(head):])
+    q = re.match(r'\(([^()]*(?:地區|側|附近|交界處)[^()]*)\)', rest)
+    return re.sub(r'(鎮|鄉|市)$', '', head) + '|' + (re.sub(r'地區$', '', q.group(1)).replace('、', '') if q else '')
+
+
+def bigrams(t):
+    t = re.sub(r'[()「」、；,，]', '', t)
+    return {t[i:i + 2] for i in range(len(t) - 1)}
+
+
+def similarity(a, b):
+    if a == b:
+        return 1.0
+    A, B = bigrams(a), bigrams(b)
+    return len(A & B) / max(1, len(A | B))
+
+
+def ad(roc_date):
+    y, m, d = roc_date.split('-')
+    return f'{int(y) + 1911:04d}-{m}-{d}'
+
+
+def link_landuse(meetings, landuse_path):
+    """Each 土管公告 gets the committee cases that decided it: same plan name (match 'same'; typos and brackets
+    aside), or same place and a close name (match 'likely', for plans renamed between review and promulgation).
+    Only meetings up to 8 years ('same') or 3 years ('likely') before the promulgation count."""
+    if not landuse_path.exists():
+        return {}
+    items = json.loads(landuse_path.read_text(encoding='utf-8'))['items']
+    segments = []
+    for m in meetings:
+        if not m['date']:
+            continue
+        for c in m['cases']:
+            if re.match(r'\s*(撤銷|撤回)', c['title']):  # withdrawing a case is not deciding it
+                continue
+            for seg in re.findall(r'「([^「」]{6,})」', c['title']) or [c['title']]:
+                seg = plan_norm(seg)
+                segments.append((seg, plan_key(seg), ad(m['date']), m, c))
+    links = {}
+    for it in items:
+        title, place, date = plan_norm(it['title']), plan_key(it['title']), it['date']
+        found = []
+        for seg, key, mdate, m, c in segments:
+            if mdate > date:
+                continue
+            years = int(date[:4]) - int(mdate[:4])
+            score = similarity(seg, title)
+            if score >= 0.9 and years <= 8:
+                found.append(('same', score, mdate, m, c))
+            elif key == place and score >= 0.57 and years <= 3:
+                found.append(('likely', score, mdate, m, c))
+        if not found:
+            continue
+        if any(f[0] == 'same' for f in found):
+            found = [f for f in found if f[0] == 'same']
+        else:
+            top = max(f[1] for f in found)
+            found = [f for f in found if f[1] >= top - 0.05]
+        found.sort(key=lambda f: f[2], reverse=True)
+        seen, out = set(), []
+        for match, score, mdate, m, c in found:
+            if (m['id'], c['seq']) in seen:
+                continue
+            seen.add((m['id'], c['seq']))
+            out.append({'meeting': m['id'], 'date': m['date'], 'era': m['era'], 'term': m['term'], 'no': m['no'],
+                        'kind': c['kind'], 'case': c['no'], 'seq': c['seq'], 'match': match, 'score': round(score, 2)})
+            c.setdefault('landuse', []).append({'id': it['id'], 'match': match})
+        out[0]['latest'] = True
+        links[it['id']] = out
+    return links
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument('--cache', default='.ucm-cache')
@@ -331,11 +430,16 @@ def main():
             if prev:
                 meetings.append(prev)
     meetings.sort(key=lambda m: (m['era'] == '桃園市', m['date'] or '', m['term'] or 0, m['no'] or 0), reverse=True)
+    for m in meetings:
+        for c in m['cases']:
+            c.pop('landuse', None)
+    landuse = link_landuse(meetings, ROOT / 'public/data/landuse.json')
     index = {'source': SOURCE, 'sourceUrl': LIST.split('&page')[0], 'note': NOTE, 'region': '桃園市',
              'fetchedAt': datetime.now(timezone.utc).isoformat(timespec='seconds'),
              'stats': {'meetings': len(meetings), 'pages': sum(m['pages'] for m in meetings),
-                       'scanPages': sum(m['scanPages'] for m in meetings), 'cases': sum(len(m['cases']) for m in meetings)},
-             'failures': failures, 'meetings': meetings}
+                       'scanPages': sum(m['scanPages'] for m in meetings), 'cases': sum(len(m['cases']) for m in meetings),
+                       'landuseLinked': len(landuse)},
+             'failures': failures, 'landuse': landuse, 'meetings': meetings}
     index_path.write_text(json.dumps(index, ensure_ascii=False, separators=(',', ':')), encoding='utf-8')
     print(json.dumps(index['stats'], ensure_ascii=False), len(failures), 'failures')
     return 0

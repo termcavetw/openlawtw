@@ -62,6 +62,7 @@ class Archive(unittest.TestCase):
         self.assertGreaterEqual(len(city), 113)
         self.assertTrue(all(m['cases'] and m['date'] for m in city))  # every city meeting is split and dated
         for m in meetings:
+            self.assertEqual([c['seq'] for c in m['cases']], list(range(1, len(m['cases']) + 1)))
             self.assertTrue((OUT / f"{m['id']}.json").exists(), m['id'])
             self.assertTrue(m['url'].startswith('https://urdb.tycg.gov.tw/News_Content.aspx?n=10720&s='))
             self.assertRegex(m['sha256'], '^[0-9a-f]{64}$')
@@ -75,6 +76,29 @@ class Archive(unittest.TestCase):
                          [('報告', 1, '洽悉。'), ('討論', 1, '照專案小組建議意見通過。')])
         pages = json.loads((OUT / f"{m['id']}.json").read_text(encoding='utf-8'))['pages']
         self.assertEqual(len(pages), m['pages'])
+
+    def test_landuse_links(self):
+        links = self.index['landuse']
+        self.assertGreaterEqual(len(links), 200)
+        self.assertEqual(self.index['stats']['landuseLinked'], len(links))
+        cases = {(m['id'], c['seq']): c for m in self.index['meetings'] for c in m['cases']}
+        for item, found in links.items():
+            self.assertTrue(found[0].get('latest'))
+            self.assertEqual(sorted((f['date'] for f in found), key=lambda d: [int(x) for x in d.split('-')], reverse=True),
+                             [f['date'] for f in found])
+            for f in found:
+                case = cases[(f['meeting'], f['seq'])]
+                self.assertIn({'id': item, 'match': f['match']}, case['landuse'])
+                self.assertNotRegex(case['title'], r'^\s*(撤銷|撤回)')
+        # renamed between review and promulgation: 「…土地使用分區管制要點(修正開挖率規定)」 → 「…(修訂土地使用分區管制要點)」
+        landuse = json.loads((ROOT / 'public/data/landuse.json').read_text(encoding='utf-8'))['items']
+        longtan = next(x for x in landuse if x['title'].startswith('變更龍潭都市計畫細部計畫(修訂土地使用分區管制要點)'))
+        self.assertEqual([(f['no'], f['match']) for f in links[longtan['id']]], [(96, 'likely')])
+
+    def test_plan_keys(self):
+        self.assertEqual(ucm.plan_key('變更楊梅鎮(富岡、豐野地區)細部計畫(修訂土地使用分區管制要點)案'), '楊梅|富岡豐野')
+        self.assertEqual(ucm.plan_key('審議「變更楊梅(富岡、豐野地區)都市計畫細部計畫土地使用分區管制要點」'), '楊梅|富岡豐野')
+        self.assertNotEqual(ucm.plan_key('變更八德(八德地區)細部計畫'), ucm.plan_key('變更八德(大湳地區)細部計畫'))
 
 
 if __name__ == '__main__':
