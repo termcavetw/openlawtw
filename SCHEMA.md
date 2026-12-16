@@ -114,6 +114,13 @@ public/data/landuse.json 收的是每一次公告，本身不判斷哪份現行�
 - amendments：之後的部分修訂 [{id, points:[{no, text, pages}]}]，取代或新增該點（point 的 source 是修訂公告、replaces 是被取代的版本）。
 - 整編只是方便閱讀：個案仍以原公告書圖與主管機關認定為準；基地屬於哪個細部計畫要查都市計畫圖或土地使用分區證明。
 
+## 都委會審議原則（桃園市）
+桃園市都市計畫委員會訂的審議原則不在桃園市法規網，而是公告在都發局都市計畫科「法規」頁（urdb.tycg.gov.tw/News.aspx?n=10783&sms=14381）的 PDF。scripts/import-tycg-urban-rules.py 讀 data/formal-sources/tycg-urban/<頁面 s 參數>.pdf（臺灣網路下載後原檔保存，sha256 記在 provenance），寫成 data/tycg-urban-rules-laws.json，併入 laws.json 與目錄，每週同步照原樣保留（sync-laws.py 的獨立來源清單）。
+- id 為 桃園市-urdb-<s>，kind「地方規定」，url 是都發局公告頁，attachments 第一個是原檔 PDF（附件全文另有逐頁文字）。
+- 收錄：土地變更負擔回饋審議原則（112.12.25 第 85 次）、宗教專用區檢討變更審議原則（114.10.21 修正）、工業區變更規範、工業區變更為醫療專用區回饋原則（106.6.2 第 15 次）、案件審議事項處理原則（114.03.28 第 94 次）。
+- 文字取自 PDF 文字層（相容漢字轉回一般碼位），依「一、」分點，款目另起一行；表格（回饋比例表、目的事業主管機關表、案件審議事項處理原則表 1、表 2）依原檔逐列整理成「A → B：比例」等一行一列，並逐格比對原檔文字。流程圖與附圖不轉文字。
+- 這些是都委會的審議原則，不是法規命令；個案回饋比例與方式以都市計畫書、都委會決議為準。都發局網站拒絕國外連線，有新版時要從臺灣下載原檔、更新 import 程式的頁面參數後重跑。
+
 ## 都市設計準則（桃園市）
 都市設計準則（或都市設計管制要點、管制準則）寫在各案的都市計畫書（urplanning.tycg.gov.tw 的 PF000002 檔），不在土管要點檔裡。data/urban-design/<id>.json 是人工設定：哪一份計畫書（book、sha256）、第幾頁到第幾頁（pages）、名稱（name）、原書標題（heading）、適用範圍（scope）、對應的土管整編單元（units）、取代哪一筆（supersedes）。scripts/sync-urban-design.py 下載該計畫書、核對 sha256（市府換檔就停下，要重看頁碼），逐頁取文字層，沒有文字層的頁用 PaddleOCR（ocr: true，圖面頁只留圖說並標 figure: true，空白頁不收），寫到 public/data/urban-design/<id>.json 與 index.json。
 - 每筆：{id, area, name, heading, scope, note, units, supersedes, plan:{caseId, area, title, kind, type, docNo, date, book, url, sha256}, pages:[{n（計畫書 PDF 頁碼）, text, ocr, figure}], ocrChecked, corrections}。
