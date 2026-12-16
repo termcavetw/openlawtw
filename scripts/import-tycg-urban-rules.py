@@ -8,7 +8,7 @@ byte in data/formal-sources/tycg-urban/<頁面 s 參數>.pdf.
 
 Text: the PDFs' own text layer (Word exports, no OCR). Points are split at 「一、」…; wrapped lines are joined and
 sub-items 「(一)」 start a new line. Tables (回饋比例表、目的事業主管機關表、自我檢核表、專案小組審查項目表) are
-transcribed by hand row by row; every cell is checked to occur in the PDF text. Flow charts are not transcribed.
+transcribed by hand, one numbered row per line (a reader joins wrapped lines unless they start like 「1.」); every cell is checked to occur in the PDF text. Flow charts are not transcribed.
 Idempotent: re-running rebuilds the same records.
 """
 import hashlib, json, re, subprocess, unicodedata
@@ -29,28 +29,28 @@ DL = {
 }
 NUMS = '一二三四五六七八九十'
 FEEDBACK_TABLE = '''回饋比例表（變更前使用分區或用地 → 變更後使用分區：回饋比例下限；備註）：
-住宅區 → 商業區：百分之十
-住宅區 → 工業區：百分之三十
-住宅區 → 文教區：百分之三十
-農業區 → 產業專用：百分之三十；應就個案商業使用強度，酌予提高回饋比例。
-農業區 → 住宅區：百分之四十
-農業區 → 商業區：百分之四十五
-公共設施用地 → 工業區：百分之二十五
-公共設施用地 → 住宅區：百分之三十
-公共設施用地 → 商業區：百分之四十
-電信用地（專用區） → 工業區：百分之二十
-電信用地（專用區） → 產業專用：百分之十五；應就個案商業使用強度，酌予提高回饋比例。
-電信用地（專用區） → 住宅區：百分之三十
-電信用地（專用區） → 旅館區：百分之三十五
-電信用地（專用區） → 商業區：百分之四十'''
+1.住宅區 → 商業區：百分之十
+2.住宅區 → 工業區：百分之三十
+3.住宅區 → 文教區：百分之三十
+4.農業區 → 產業專用：百分之三十；應就個案商業使用強度，酌予提高回饋比例。
+5.農業區 → 住宅區：百分之四十
+6.農業區 → 商業區：百分之四十五
+7.公共設施用地 → 工業區：百分之二十五
+8.公共設施用地 → 住宅區：百分之三十
+9.公共設施用地 → 商業區：百分之四十
+10.電信用地（專用區） → 工業區：百分之二十
+11.電信用地（專用區） → 產業專用：百分之十五；應就個案商業使用強度，酌予提高回饋比例。
+12.電信用地（專用區） → 住宅區：百分之三十
+13.電信用地（專用區） → 旅館區：百分之三十五
+14.電信用地（專用區） → 商業區：百分之四十'''
 AGENCY_TABLE = '''目的事業主管機關表（變更後土地使用分區：目的事業主管機關）：
-住宅區：住宅發展處
-商業區：經濟發展局
-工業區：經濟發展局
-文教區：教育局、文化局、社會局、體育局、民政局（視個案變更內容而定）
-產業專用區：經濟發展局
-旅館區：觀光旅遊局
-醫療專用區：衛生局'''
+1.住宅區：住宅發展處
+2.商業區：經濟發展局
+3.工業區：經濟發展局
+4.文教區：教育局、文化局、社會局、體育局、民政局（視個案變更內容而定）
+5.產業專用區：經濟發展局
+6.旅館區：觀光旅遊局
+7.醫療專用區：衛生局'''
 CHECKLIST = '''表1 申請辦理都市計畫個案變更自我檢核表（項目；評估結果、說明由申請人填寫）：
 1. 檢視法定程序是否完備(座談會、公聽會)
 2. 是否依都市計畫書圖製作要點製作並檢送都市計畫書圖文件
@@ -180,7 +180,7 @@ def tables_in_pdf(table, pdf):
     plain = squash(pdf)
     # Row-group labels printed vertically (適法性、必要性及急迫性…) and the column headings are not checked.
     for line in table.splitlines()[1:]:
-        for cell in re.split(r'：|；| → |（|）|，|、', re.sub(r'^[^：]{2,8}：(?=.)', '', re.sub(r'^\d+\. ', '', line))):
+        for cell in re.split(r'：|；| → |（|）|，|、', re.sub(r'^[^：]{2,8}：(?=.)', '', re.sub(r'^\d+\. ?', '', line))):
             cell = squash(cell)
             if len(cell) >= 2 and cell not in plain and not in_order(cell, plain):
                 raise AssertionError(f'table cell not in PDF: {cell}')
