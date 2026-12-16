@@ -55,8 +55,10 @@ export async function regionSync(root,laws){
   // Sites that refuse connections from abroad are refreshed afterwards through a browser in Taiwan (--import);
   // a law retrieved after the weekly run is current even though the run itself could not reach it.
   if(laws[f.id])present[region]=(present[region]||0)+1;
-  if(run&&(laws[f.id]?.retrieved||'')>run)refreshed[region]=(refreshed[region]||0)+1;
-  if(!reason[region]&&f.reason)reason[region]=String(f.reason).replace(/^https?:\/\/\S+?: /,'').slice(0,300);
+  const caughtUp=run&&(laws[f.id]?.retrieved||'')>run;
+  if(caughtUp)refreshed[region]=(refreshed[region]||0)+1;
+  // The reason describes what is still outstanding: a law refreshed from Taiwan since the run no longer gives one.
+  if(!caughtUp&&laws[f.id]&&!reason[region]&&f.reason)reason[region]=String(f.reason).replace(/^https?:\/\/\S+?: /,'').slice(0,300);
  }
  const regions={};
  for(const law of Object.values(laws)){
@@ -66,7 +68,7 @@ export async function regionSync(root,laws){
  }
  for(const [region,r] of Object.entries(regions)){
   r.failedLastWeeklyRun=failed[region]||0;
-  if(r.failedLastWeeklyRun){r.refreshedSinceRun=refreshed[region]||0;r.notRefreshed=(present[region]||0)-r.refreshedSinceRun;r.failureReason=reason[region]||'';}
+  if(r.failedLastWeeklyRun){r.refreshedSinceRun=refreshed[region]||0;r.notRefreshed=(present[region]||0)-r.refreshedSinceRun;if(r.notRefreshed>0)r.failureReason=reason[region]||'';}
  }
- return {lastWeeklyRun:run,note:'newestRetrieved／oldestRetrieved 是該地區法規最近／最久一次向官方核對的時間；failedLastWeeklyRun 是最近一次每週同步（GitHub，在國外）連不到或需人工確認的法規數，其中 refreshedSinceRun 是之後已從臺灣補抓核對的數量，notRefreshed 才是仍未核對的（不含已不在本庫的法規）；failureReason 是一則失敗原因。',regions};
+ return {lastWeeklyRun:run,note:'newestRetrieved／oldestRetrieved 是該地區法規最近／最久一次向官方核對的時間；failedLastWeeklyRun 是最近一次每週同步（GitHub，在國外）連不到或需人工確認的法規數，其中 refreshedSinceRun 是之後已從臺灣補抓核對的數量，notRefreshed 才是仍未核對的（不含已不在本庫的法規）；failureReason 是仍未核對的法規的一則失敗原因（全部補抓後不列）。',regions};
 }
